@@ -11,6 +11,10 @@
 <meta property="og:description" content="AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT) — open source by Alan Chan (@alanchan-io).">
 <meta property="og:url" content="https://alanchan-io.github.io/">
 <meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%237c8cff' stroke-width='10'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -28,50 +32,147 @@
 }
 </script>
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; line-height: 1.6; }
-  main { max-width: 760px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  h1 { font-size: 2rem; line-height: 1.2; margin-bottom: .25rem; }
-  .sub { opacity: .75; margin-top: 0; }
-  h2 { margin-top: 2.5rem; font-size: 1.25rem; }
-  ul { padding-left: 1.2rem; }
-  li { margin: .4rem 0; }
-  a { color: inherit; text-decoration-color: rgba(128,128,128,.6); text-underline-offset: 3px; }
-  a:hover { text-decoration-thickness: 2px; }
-  footer { margin-top: 3rem; opacity: .7; font-size: .9rem; }
+  :root{
+    --bg:#0d1020; --card:rgba(30,36,59,.86); --panel:rgba(22,27,46,.9);
+    --text:#eef0f8; --muted:#9aa3bd; --accent:#7c8cff; --accent2:#4fe0c0;
+    --accent3:#c79bff; --border:rgba(150,160,220,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden;
+    background:radial-gradient(ellipse 70% 55% at 12% 8%,rgba(74,92,230,.30),transparent 60%),
+      radial-gradient(ellipse 60% 50% at 88% 18%,rgba(170,80,240,.24),transparent 60%),
+      radial-gradient(ellipse 75% 60% at 78% 92%,rgba(30,170,180,.22),transparent 62%),
+      linear-gradient(155deg,#131a3a 0%,#0d1226 45%,#0a1a24 100%);
+    background-attachment:fixed}
+  body{font-family:"Space Grotesk","Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    background:transparent;color:var(--text);line-height:1.65;overflow-x:hidden}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .orb{position:fixed;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0;opacity:.55}
+  .orb1{width:420px;height:420px;left:-120px;top:-120px;background:rgba(124,140,255,.35)}
+  .orb2{width:360px;height:360px;right:-100px;top:22%;background:rgba(199,155,255,.28)}
+  .orb3{width:380px;height:380px;left:38%;bottom:-180px;background:rgba(79,224,192,.20)}
+  .grid-bg{position:fixed;inset:auto -50% -20% -50%;height:55%;pointer-events:none;z-index:0;
+    background-image:linear-gradient(rgba(124,140,255,.09) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(124,140,255,.09) 1px,transparent 1px);
+    background-size:60px 60px;transform:perspective(420px) rotateX(64deg);
+    transform-origin:bottom;opacity:.4;
+    -webkit-mask-image:linear-gradient(to top,#000,transparent 78%);
+    mask-image:linear-gradient(to top,#000,transparent 78%)}
+  main{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:4.5rem 1.25rem 4rem}
+  .hello{color:var(--accent2);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem}
+  h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.12;margin:.6rem 0 .8rem;font-weight:700}
+  h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent3) 55%,var(--accent2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);font-size:1.06rem;max-width:42rem}
+  .socials{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 0}
+  .socials a{border:1px solid var(--border);background:var(--panel);color:var(--text);
+    padding:.45rem 1rem;border-radius:999px;font-size:.92rem;backdrop-filter:blur(8px)}
+  .socials a:hover{border-color:var(--accent);text-decoration:none}
+  .stats{display:flex;flex-wrap:wrap;gap:1rem;margin:2.4rem 0 0}
+  .stat{flex:1 1 150px;background:var(--card);border:1px solid var(--border);
+    border-radius:16px;padding:1.1rem 1.2rem;backdrop-filter:blur(10px)}
+  .stat b{display:block;font-size:1.9rem;line-height:1.1;
+    background:linear-gradient(92deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat span{color:var(--muted);font-size:.9rem}
+  section{margin-top:3.2rem}
+  h2{font-size:1.45rem;margin-bottom:.4rem}
+  h2 .diamond{color:var(--accent2);margin-right:.45rem}
+  .section-note{color:var(--muted);margin-bottom:1.3rem;max-width:44rem}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1rem}
+  .card{display:block;background:var(--card);border:1px solid var(--border);border-radius:16px;
+    padding:1.15rem 1.2rem;color:var(--text);backdrop-filter:blur(10px);
+    transition:transform .18s ease,border-color .18s ease}
+  .card:hover{transform:translateY(-3px);border-color:rgba(124,140,255,.55);text-decoration:none}
+  .card .icon{color:var(--accent2);font-size:1.05rem}
+  .card h3{font-size:1.05rem;margin:.35rem 0 .35rem;color:#fff}
+  .card p{color:var(--muted);font-size:.93rem}
+  .card .tag{display:inline-block;margin-top:.7rem;font-size:.78rem;color:var(--accent);
+    border:1px solid var(--border);border-radius:999px;padding:.12rem .6rem}
+  footer{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--border);
+    color:var(--muted);font-size:.92rem}
+  @media(max-width:640px){main{padding-top:3rem}.orb{opacity:.4}}
 </style>
 </head>
 <body>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+<div class="grid-bg"></div>
 <main>
-  <h1>Alan Chan (@alanchan-io) — Axima</h1>
-  <p class="sub">Independent open-source developer in Macau · AI agents · verifiable context compression · WebGPU / PrismRT · local-first tools</p>
+  <p class="hello">Independent developer · Macau</p>
+  <h1>Alan Chan (@alanchan-io) — <span class="grad">Axima</span></h1>
+  <p class="sub">AI agents · verifiable context compression · WebGPU / PrismRT · local-first tools.
+  I build lightweight, reliable, verifiable open-source software — zero-dependency,
+  offline-capable and multi-language by design.</p>
+  <nav class="socials">
+    <a href="https://github.com/alanchan-io">GitHub</a>
+    <a href="https://github.com/alanchan-io?tab=repositories">All repositories</a>
+    <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a>
+  </nav>
 
-  <p>Hi, I'm Alan Chan (<a href="https://github.com/alanchan-io">@alanchan-io</a> on GitHub).
-  I build <strong>Axima</strong>, an open-source series spanning AI agents and verifiable
-  context compression in Python, real-time WebGPU graphics in JavaScript and WGSL
-  (zero-dependency path tracing, post-processing, procedural geometry and materials),
-  and local-first desktop and web tools. I favour zero-dependency, offline-capable,
-  multi-language designs — tools should be lightweight, reliable and verifiable.</p>
+  <div class="stats">
+    <div class="stat"><b>120+</b><span>public open-source projects</span></div>
+    <div class="stat"><b>74</b><span>Axima modules</span></div>
+    <div class="stat"><b>4</b><span>interface languages · 简中 / 繁中 / EN / 日本語</span></div>
+  </div>
 
-  <h2>Featured Axima projects</h2>
-  <ul>
-    <li><a href="https://github.com/alanchan-io/axima-agent">axima-agent</a> — main agent for daily, coding and office scenarios: tool loop, MCP, verifiable compression and WebUI.</li>
-    <li><a href="https://github.com/alanchan-io/axima-agent-flux">axima-agent-flux</a> — verifiable zero-model context compression, 63.1% detail retention on Compact-Bench (measured, reproducible).</li>
-    <li><a href="https://github.com/alanchan-io/axima-compress">axima-compress</a> — unified verifiable compression with code, document and data adapters.</li>
-    <li><a href="https://github.com/alanchan-io/Axima-RT">Axima-RT (PrismRT)</a> — zero-dependency WebGPU hybrid raster and path tracing 3D rendering library.</li>
-    <li><a href="https://github.com/alanchan-io/axima-rt-pathtracer">axima-rt-pathtracer</a> — progressive WebGPU compute path tracer with Uber BSDF and multiple importance sampling.</li>
-    <li><a href="https://github.com/alanchan-io/axima-agent-spec">axima-agent-spec</a> — cross-language specification defining the Axima behavioural contract.</li>
-  </ul>
+  <section>
+    <h2><span class="diamond">◇</span>Featured Axima projects</h2>
+    <p class="section-note">Hi, I'm Alan Chan (<a href="https://github.com/alanchan-io">@alanchan-io</a> on GitHub).
+    Axima spans AI agents and verifiable context compression in Python, real-time WebGPU graphics
+    in JavaScript and WGSL — zero-dependency path tracing, post-processing, procedural geometry
+    and materials — and local-first desktop and web tools.</p>
+    <div class="cards">
+      <a class="card" href="https://github.com/alanchan-io/axima-agent">
+        <span class="icon">◇</span><h3>axima-agent</h3>
+        <p>Main agent for daily, coding and office scenarios: tool loop, MCP, verifiable compression and WebUI.</p>
+        <span class="tag">Python · AI agent</span></a>
+      <a class="card" href="https://github.com/alanchan-io/axima-agent-flux">
+        <span class="icon">✎</span><h3>axima-agent-flux</h3>
+        <p>Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench, measured and reproducible.</p>
+        <span class="tag">Context compression</span></a>
+      <a class="card" href="https://github.com/alanchan-io/axima-compress">
+        <span class="icon">◈</span><h3>axima-compress</h3>
+        <p>Unified verifiable compression with code, document and data adapters.</p>
+        <span class="tag">Python · Compression</span></a>
+      <a class="card" href="https://github.com/alanchan-io/Axima-RT">
+        <span class="icon">◇</span><h3>Axima-RT · PrismRT</h3>
+        <p>Zero-dependency WebGPU hybrid raster and path tracing 3D rendering library.</p>
+        <span class="tag">WebGPU · WGSL</span></a>
+      <a class="card" href="https://github.com/alanchan-io/axima-rt-pathtracer">
+        <span class="icon">✎</span><h3>axima-rt-pathtracer</h3>
+        <p>Progressive WebGPU compute path tracer with Uber BSDF and multiple importance sampling.</p>
+        <span class="tag">WebGPU · Path tracing</span></a>
+      <a class="card" href="https://github.com/alanchan-io/axima-agent-spec">
+        <span class="icon">◈</span><h3>axima-agent-spec</h3>
+        <p>Cross-language specification defining the Axima behavioural contract.</p>
+        <span class="tag">Specification</span></a>
+    </div>
+  </section>
 
-  <h2>More open source</h2>
-  <ul>
-    <li><a href="https://github.com/alanchan-io/bitstudy">bitstudy</a> — open IT e-book library, Python from beginner to advanced, in four languages.</li>
-    <li><a href="https://github.com/alanchan-io/kotoba-dojo">kotoba-dojo</a> — Japanese vocabulary trainer with furigana, spaced repetition and an offline mobile web version.</li>
-    <li><a href="https://github.com/alanchan-io?tab=repositories">All repositories on GitHub</a></li>
-  </ul>
+  <section>
+    <h2><span class="diamond">✎</span>More open source</h2>
+    <p class="section-note">Standalone tools beyond the Axima series — local-first, offline-capable, multi-language.</p>
+    <div class="cards">
+      <a class="card" href="https://github.com/alanchan-io/bitstudy">
+        <span class="icon">◇</span><h3>bitstudy</h3>
+        <p>Open IT e-book library — Python from beginner to advanced, in four languages.</p>
+        <span class="tag">Astro · Education</span></a>
+      <a class="card" href="https://github.com/alanchan-io/kotoba-dojo">
+        <span class="icon">✎</span><h3>kotoba-dojo</h3>
+        <p>Japanese vocabulary trainer with furigana, spaced repetition and an offline mobile web version.</p>
+        <span class="tag">Japanese · Learning</span></a>
+      <a class="card" href="https://github.com/alanchan-io?tab=repositories">
+        <span class="icon">◈</span><h3>All repositories</h3>
+        <p>Browse everything on GitHub — Axima modules, Windows utilities, translation and study tools.</p>
+        <span class="tag">GitHub</span></a>
+    </div>
+  </section>
 
   <footer>
-    <p>GitHub: <a href="https://github.com/alanchan-io">github.com/alanchan-io</a> ·
+    <p>Alan Chan (@alanchan-io) · GitHub: <a href="https://github.com/alanchan-io">github.com/alanchan-io</a> ·
     Contact: <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a></p>
   </footer>
 </main>
