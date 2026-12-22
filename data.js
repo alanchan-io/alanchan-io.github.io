@@ -3939,7 +3939,13 @@ const DATA = {
       "zh-TW": {
         "title": "開源小工具點樣開始：由一個細問題做起",
         "excerpt": "由一個細問題開始做本地優先小工具、學習項目同 AI/WebGPU 實驗嘅筆記。",
-        "content": "<p>完整內容見文章頁。</p>"
+        "content": "<p>完整內容見文章頁。</p>",
+      "ja": {"title": "GitとGitHubの活用法：初心者向け実践ガイド", "excerpt": "GitとGitHubの活用法：初心者向け実践ガイド", "content": "<p></p>"},
+      "ko": {"title": "Git과 GitHub를 효과적으로 활용하는 법: 초보자를 위한 실용 가이드", "excerpt": "Git과 GitHub를 효과적으로 활용하는 법: 초보자를 위한 실용 가이드", "content": "<p></p>"},
+      "es": {"title": "Cómo sacar el máximo partido a Git y GitHub: guía práctica para principiantes", "excerpt": "Cómo sacar el máximo partido a Git y GitHub: guía práctica para principiantes", "content": "<p></p>"},
+      "ja": {"title": "AIエージェントを活用したプロジェクトで暴走を防ぐ：実用的なガイドライン", "excerpt": "AIエージェントを活用したプロジェクトで暴走を防ぐ：実用的なガイドライン", "content": "<p></p>"},
+      "ko": {"title": "AI 에이전트를 활용해 프로젝트를 진행할 때 통제력을 잃지 않는 법: 실용적인 지침", "excerpt": "AI 에이전트를 활용해 프로젝트를 진행할 때 통제력을 잃지 않는 법: 실용적인 지침", "content": "<p></p>"},
+      "es": {"title": "Cómo evitar que el uso de agentes de IA en los proyectos se salga de control: consejos prácticos", "excerpt": "Cómo evitar que el uso de agentes de IA en los proyectos se salga de control: consejos prácticos", "content": "<p></p>"}
       },
       "zh-CN": {
         "title": "开源小工具怎样开始：由一个小问题做起",
@@ -3949,7 +3955,10 @@ const DATA = {
       "en": {
         "title": "Starting an open-source tool from one small problem",
         "excerpt": "Notes on starting local-first tools, learning projects and AI/WebGPU experiments from one small problem.",
-        "content": "<p>See the article page for the full text.</p>"
+        "content": "<p>See the article page for the full text.</p>",
+      "ja": {"title": "オープンソースのガジェットを始めるには：小さな問題から始めよう", "excerpt": "オープンソースのガジェットを始めるには：小さな問題から始めよう", "content": "<p></p>"},
+      "ko": {"title": "오픈소스 도구 시작하기: 사소한 문제부터 시작하기", "excerpt": "오픈소스 도구 시작하기: 사소한 문제부터 시작하기", "content": "<p></p>"},
+      "es": {"title": "Cómo iniciarse en las herramientas de código abierto: empieza por un pequeño problema", "excerpt": "Cómo iniciarse en las herramientas de código abierto: empieza por un pequeño problema", "content": "<p></p>"}
       }
     }
   },
@@ -3971,7 +3980,10 @@ const DATA = {
       "en": {
         "title": "WebGPU notes: real-time graphics in the browser",
         "excerpt": "Notes on WGSL, compute shaders and real-time graphics basics in the browser.",
-        "content": "<p>See the article page for the full text.</p>"
+        "content": "<p>See the article page for the full text.</p>",
+      "ja": {"title": "WebGPU 入門ノート：ブラウザ内のリアルタイムグラフィックス", "excerpt": "WebGPU 入門ノート：ブラウザ内のリアルタイムグラフィックス", "content": "<p></p>"},
+      "ko": {"title": "WebGPU 입문 노트: 브라우저 내의 실시간 그래픽", "excerpt": "WebGPU 입문 노트: 브라우저 내의 실시간 그래픽", "content": "<p></p>"},
+      "es": {"title": "Notas introductorias sobre WebGPU: gráficos en tiempo real en el navegador", "excerpt": "Notas introductorias sobre WebGPU: gráficos en tiempo real en el navegador", "content": "<p></p>"}
       }
     }
   },
@@ -3993,7 +4005,10 @@ const DATA = {
       "en": {
         "title": "What is Axima? Context compression, AI agents and WebGPU experiments",
         "excerpt": "Axima is my experiment in context compression, AI agents and PrismRT WebGPU rendering — one project among many.",
-        "content": "<p>See the article page for the full text.</p>"
+        "content": "<p>See the article page for the full text.</p>",
+      "ja": {"title": "Aximaとは？コンテキスト圧縮、AIエージェント、WebGPUの実験", "excerpt": "Aximaとは？コンテキスト圧縮、AIエージェント、WebGPUの実験", "content": "<p></p>"},
+      "ko": {"title": "Axima란 무엇인가? 컨텍스트 압축, AI 에이전트 및 WebGPU 실험", "excerpt": "Axima란 무엇인가? 컨텍스트 압축, AI 에이전트 및 WebGPU 실험", "content": "<p></p>"},
+      "es": {"title": "¿Qué es Axima? Compresión contextual, agentes de IA y experimentos con WebGPU", "excerpt": "¿Qué es Axima? Compresión contextual, agentes de IA y experimentos con WebGPU", "content": "<p></p>"}
       }
     }
   }

@@ -88,5 +88,8 @@ git push origin v1.0.0</code></pre>
 <script src="../data.js"></script>
 <script src="../i18n.js"></script>
 <script src="../layout.js"></script>
+<script>
+(function(){var lang=(typeof LANG!=="undefined")?LANG:"zh-TW";if(lang==="zh-TW")return;var slug=location.pathname.split("/").pop().replace(".html","");fetch("i18n/"+slug+"."+lang+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){document.querySelector("h1").textContent=d.title;document.title=d.title+" | Alan Chan (alanchan-io)";document.querySelector(".detail-body").innerHTML=d.body;var b=document.querySelector(".back");if(b&&typeof T==="function")b.textContent=T("backArticles");}).catch(function(){});})();
+</script>
 </body>
 </html>
