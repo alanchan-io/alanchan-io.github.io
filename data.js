@@ -3894,7 +3894,7 @@ const DATA = {
   "i18n": {
     "zh-TW": {
       "title": "如何使用 AI agent 做項目而不失控：實用守則",
-      "excerpt": "拆細任務、講清限制、Git 做安全網、自己驗證：用 AI 幫手寫 code 而唔失控嘅守則。",
+      "excerpt": "拆小任務、講清限制、Git 做安全網、自己驗證：用 AI 幫手寫 code 而不失控的守則。",
       "content": "<p>完整內容見文章頁。</p>"
     },
     "zh-CN": {
@@ -3916,7 +3916,7 @@ const DATA = {
   "i18n": {
     "zh-TW": {
       "title": "如何用好 Git 和 GitHub：初學者實用教學",
-      "excerpt": "Git 同 GitHub 嘅分別、日常流程、commit 習慣、branch 同 PR、.gitignore、README、Actions 同 Pages。",
+      "excerpt": "Git 和 GitHub 的分別、日常流程、commit 習慣、branch 和 PR、.gitignore、README、Actions 和 Pages。",
       "content": "<p>完整內容見文章頁。</p>"
     },
     "zh-CN": {
@@ -3938,7 +3938,7 @@ const DATA = {
     "i18n": {
       "zh-TW": {
         "title": "開源小工具如何開始：從一個小問題做起",
-        "excerpt": "由一個細問題開始做本地優先小工具、學習項目同 AI/WebGPU 實驗嘅筆記。",
+        "excerpt": "由一個小問題開始做本地優先小工具、學習項目和 AI/WebGPU 實驗的筆記。",
         "content": "<p>完整內容見文章頁。</p>",
       "ja": {"title": "GitとGitHubの活用法：初心者向け実践ガイド", "excerpt": "GitとGitHubの活用法：初心者向け実践ガイド", "content": "<p></p>"},
       "ko": {"title": "Git과 GitHub를 효과적으로 활용하는 법: 초보자를 위한 실용 가이드", "excerpt": "Git과 GitHub를 효과적으로 활용하는 법: 초보자를 위한 실용 가이드", "content": "<p></p>"},
@@ -3969,7 +3969,7 @@ const DATA = {
     "i18n": {
       "zh-TW": {
         "title": "WebGPU 入門筆記：瀏覽器中的即時圖形",
-        "excerpt": "WGSL、compute shader 同瀏覽器即時圖形嘅基礎概念筆記。",
+        "excerpt": "WGSL、compute shader 和瀏覽器即時圖形的基礎概念筆記。",
         "content": "<p>完整內容見文章頁。</p>"
       },
       "zh-CN": {
@@ -3994,7 +3994,7 @@ const DATA = {
     "i18n": {
       "zh-TW": {
         "title": "Axima 是什麼？上下文壓縮、AI agent 與 WebGPU 實驗",
-        "excerpt": "Axima 係上下文壓縮、AI agent 同 PrismRT WebGPU 渲染嘅實驗，只係我眾多項目其中一個。",
+        "excerpt": "Axima 是上下文壓縮、AI agent 和 PrismRT WebGPU 渲染的實驗，只是我眾多項目其中一個。",
         "content": "<p>完整內容見文章頁。</p>"
       },
       "zh-CN": {

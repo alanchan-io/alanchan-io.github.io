@@ -22,21 +22,21 @@
 <div class="date">2026-12-22 · Alan Chan (@alanchan-io)</div>
 <h1>如何用好 Git 和 GitHub：初學者實用教學</h1>
 <div class="detail-body">
-<p>很多人學程式的時候都聽過 Git 與 GitHub，但分不清兩者關是，亦不知道日常應該點用。本文由最基本說起：兩者分別、第一次設定、日常流程、分支與合併、如何與人協作、以及常見錯誤點處理。作者仍在學習、只有基礎，本文是整理出來的教學筆記。</p>
+<p>很多人學程式的時候都聽過 Git 與 GitHub，但分不清兩者的關係，也不知道日常應該如何使用。本文由最基本說起：兩者分別、第一次設定、日常流程、分支與合併、如何與人協作、以及常見錯誤如何處理。作者仍在學習、只有基礎，本文是整理出來的教學筆記。</p>
 
 <h2>Git 與 GitHub 的分別</h2>
-<p>Git 是版本控制工具，安裝喺自己部電腦，負責記錄檔案每一次修改，哪個改、改了乜、幾時改，全部有記錄，沒有網絡都用到。GitHub 是網站服務，將 Git 倉庫（repository）放上網，加埋協作功能：Pull Request、Issues、Actions、Pages 等等。</p>
-<p>簡單說：Git 管版本，GitHub 管分享與協作。不用 GitHub 都可以用 Git；用 GitHub 就一定要懂少少 Git。</p>
+<p>Git 是版本控制工具，安裝在自己的電腦上，負責記錄檔案每一次修改：誰改的、改了什麼、什麼時候改，全部有記錄，沒有網絡也可以使用。GitHub 是網站服務，將 Git 倉庫（repository）放上網，再加上協作功能：Pull Request、Issues、Actions、Pages 等等。</p>
+<p>簡單說：Git 管版本，GitHub 管分享與協作。不用 GitHub 都可以用 Git；用 GitHub 就一定要懂一點 Git。</p>
 
 <h2>第一次設定</h2>
 <p>安裝 Git 之後，先設定名與電郵，這些會寫入每一次 commit 記錄：</p>
 <pre><code>git config --global user.name "Alan Chan"
 git config --global user.email "you@example.com"</code></pre>
-<p>跟住有兩個開始方法。由零開始一個新項目：</p>
+<p>接著有兩個開始方法。由零開始一個新項目：</p>
 <pre><code>mkdir my-project
 cd my-project
 git init</code></pre>
-<p>或者將 GitHub 上面現有項目複製落來：</p>
+<p>或者將 GitHub 上現有的項目複製下來：</p>
 <pre><code>git clone https://github.com/用戶名/倉庫名.git</code></pre>
 
 <h2>日常流程：看、選、提交、上傳</h2>
@@ -45,49 +45,49 @@ git init</code></pre>
 git diff            # 看實際改了哪幾行
 git add .           # 選全部改動準備提交
 git commit -m "fix: 修正登入按鈕無反應"
-git push            # 上傳去 GitHub</code></pre>
+git push            # 上傳到 GitHub</code></pre>
 <p>開工之前先 <code>git pull</code> 取得最新版本。這個習慣可以避免大部分衝突，比任何技巧都重要。看歷史記錄用 <code>git log --oneline</code>，一行一個 commit，清清楚楚。</p>
 
 <h2>Commit 要小、訊息要清楚</h2>
-<p>一個 commit 只做一件事。改了三樣東西，就分三次 commit，不要一次過塞完。訊息寫「改了乜」，不要寫「update」「fix bug」這些沒有資訊的字。常用前綴：<code>feat:</code> 新功能、<code>fix:</code> 修 bug、<code>docs:</code> 文件、<code>chore:</code> 雜務。</p>
-<p>為什麼要這樣？因為出事的時候，你要靠 commit 記錄找返哪次改動出問題。記錄清楚，幾分鐘找到；記錄求其，找半日。</p>
+<p>一個 commit 只做一件事。改了三樣東西，就分三次 commit，不要一次塞完。訊息寫明「改了什麼」，不要寫「update」「fix bug」這些沒有資訊的字。常用前綴：<code>feat:</code> 新功能、<code>fix:</code> 修 bug、<code>docs:</code> 文件、<code>chore:</code> 雜務。</p>
+<p>為什麼要這樣？因為出事的時候，你要靠 commit 記錄找出哪次改動出了問題。記錄清楚，幾分鐘找到；記錄隨便，找半天。</p>
 
-<h2>改錯了點算：三種退路</h2>
-<p>未 commit 的改動想放棄：<code>git restore 檔案名</code>。已經 add 了想取消選選：<code>git restore --staged 檔案名</code>。已經 commit 了想退返：<code>git revert HEAD</code> 會新增一個反向 commit，安全又保留記錄，適合已經 push 的情況。</p>
-<p>記住一個原則：已經 push 上 GitHub 的記錄，不要用強制改寫歷史的方法處理，用 revert 先穩陣。</p>
+<h2>改錯了怎麼辦：三種退路</h2>
+<p>未 commit 的改動想放棄：<code>git restore 檔案名</code>。已經 add 了想取消選取：<code>git restore --staged 檔案名</code>。已經 commit 了想退回：<code>git revert HEAD</code> 會新增一個反向 commit，安全又保留記錄，適合已經 push 的情況。</p>
+<p>記住一個原則：已經 push 上 GitHub 的記錄，不要用強制改寫歷史的方法處理，用 revert 才穩妥。</p>
 
 <h2>Branch：試新東西不要直接改 main</h2>
-<p>Branch 即是平行版本，試新功能或者改大事，先開 branch：</p>
+<p>Branch 就是平行版本，試新功能或者改大事，先開 branch：</p>
 <pre><code>git switch -c feature/new-page
 # 改完、commit 之後
 git push -u origin feature/new-page</code></pre>
-<p>推上 GitHub 之後開 Pull Request（PR），合併之前可以看清楚全部改動，亦方便其他人給意見。自己一個人做項目都值得用 PR，當是給自己檢查一次先合併。合併完記得刪走用完的 branch，保持倉庫整齊。</p>
+<p>推上 GitHub 之後開 Pull Request（PR），合併之前可以看清楚全部改動，也方便其他人給意見。自己一個人做項目都值得用 PR，當作給自己檢查一次再合併。合併完記得刪除用完的 branch，保持倉庫整齊。</p>
 
-<h2>合併衝突點處理</h2>
-<p>兩個人（或者兩個 branch）改了與一行，合併的時候就會衝突。Git 會喺檔案裡面標記哪裡撞了，要人手選保留哪個版本，改好之後再 add 與 commit。避免衝突的方法：開工前 pull、任務拆小、不要長時間不合併。衝突不可怕，可怕的是不看清楚就亂選。</p>
+<h2>合併衝突如何處理</h2>
+<p>兩個人（或者兩個 branch）改了同一行，合併的時候就會衝突。Git 會在檔案裡標記衝突位置，需要手動選擇保留哪個版本，改好之後再 add 與 commit。避免衝突的方法：開工前 pull、任務拆小、不要長時間不合併。衝突不可怕，可怕的是不看清楚就亂選。</p>
 
 <h2>.gitignore 與密碼安全</h2>
-<p>密碼、API key、<code>.env</code> 檔案、編譯產物、大型暫存檔，不應該入倉庫。項目一開始就寫好 <code>.gitignore</code>，列明不上傳的檔案。</p>
-<p>最重要一條：key 一旦 push 了上 GitHub，就算之後刪走都當已經洩露，要立即去服務商那度換新。Git 歷史裡面刪檔案好麻煩，預防永遠好過補救。</p>
+<p>密碼、API key、<code>.env</code> 檔案、編譯產物、大型暫存檔，不應該放入倉庫。項目一開始就寫好 <code>.gitignore</code>，列明不上傳的檔案。</p>
+<p>最重要一條：key 一旦 push 到 GitHub，就算之後刪除也應視為已經洩露，要立即到服務商那裡換新。在 Git 歷史裡刪除檔案很麻煩，預防永遠好過補救。</p>
 
 <h2>README、Issues 與 Releases</h2>
-<p>README 是項目門面：這個項目是乜、點安裝、點用，三樣說清楚就合格，再加一張截圖或者範例更好。Issues 不只是報 bug，仍可以用來記錄待辦與想法。做到一個穩定版本，就用 tag 標記與出 Release，給人知道哪個版本可以用：</p>
+<p>README 是項目門面：這個項目是什麼、如何安裝、如何使用，三樣說清楚就合格，再加一張截圖或者範例更好。Issues 不只是報 bug，也可以用來記錄待辦與想法。做到一個穩定版本，就用 tag 標記與出 Release，給人知道哪個版本可以用：</p>
 <pre><code>git tag v1.0.0
 git push origin v1.0.0</code></pre>
 
 <h2>Actions 與 Pages</h2>
-<p>GitHub Actions 可以自動跑測試、自動更新檔案，設定檔放喺 <code>.github/workflows/</code>。每次 push 自動檢查，紅燈就知道哪裡壞，不用等人發現。GitHub Pages 可以免費將靜態網站上線，倉庫名用 <code>用戶名.github.io</code> 就是個人站，其他倉庫亦可以開 Pages 做項目網站。</p>
+<p>GitHub Actions 可以自動跑測試、自動更新檔案，設定檔放在 <code>.github/workflows/</code>。每次 push 自動檢查，紅燈就知道哪裡壞，不用等人發現。GitHub Pages 可以免費將靜態網站上線，倉庫名用 <code>用戶名.github.io</code> 就是個人站，其他倉庫也可以開 Pages 做項目網站。</p>
 
 <h2>常見錯誤</h2>
-<p><strong>改了很多東西先一次過 commit。</strong>出事的時候分不清哪裡壞。改少少就 commit 一次。</p>
+<p><strong>改了很多東西才一次 commit。</strong>出事的時候分不清哪裡壞。改一點就 commit 一次。</p>
 <p><strong>不 pull 就 push，經常撞衝突。</strong>開工前 pull，是最平的保險。</p>
-<p><strong>將密碼 commit 了。</strong>立即換 key，不要以為刪走就沒有事。</p>
-<p><strong>直接改 main 試新功能。</strong>開 branch 試，不適合就成條刪走，main 保持乾淨。</p>
+<p><strong>將密碼 commit 了。</strong>立即換 key，不要以為刪除就沒有事。</p>
+<p><strong>直接改 main 試新功能。</strong>開 branch 試，不適合就整條刪除，main 保持乾淨。</p>
 
 <h2>總結清單</h2>
-<p>開工前 pull；改完看 status 與 diff；commit 小而清楚；新功能開 branch；合併前開 PR 檢查；密碼永遠不入倉庫。做到這六項，Git 與 GitHub 就由「聽過」變成「用得順」。</p>
+<p>開工前 pull；改完看 status 與 diff；commit 小而清楚；新功能開 branch；合併前開 PR 檢查；密碼永遠不放入倉庫。做到這六項，Git 與 GitHub 就由「聽過」變成「用得順」。</p>
 
-<p>作者 Alan Chan（<a href="https://github.com/alanchan-io">@alanchan-io</a>）。想系統這樣學電腦知道懂，可以看教學網站<a href="https://bitstudy.plaid-seeker.workers.dev">位元書房 BitStudy</a>：開放的資訊科技電子書庫，有分級教材與測驗。</p>
+<p>作者 Alan Chan（<a href="https://github.com/alanchan-io">@alanchan-io</a>）。想系統地學習電腦知識，可以看教學網站<a href="https://bitstudy.plaid-seeker.workers.dev">位元書房 BitStudy</a>：開放的資訊科技電子書庫，有分級教材與測驗。</p>
 </div>
 </div>
 </div></div>
