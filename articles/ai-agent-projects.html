@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>點用 AI agent 做項目唔好失控：實用守則 | Alan Chan (alanchan-io)</title>
+<meta name="description" content="Alan Chan（@alanchan-io）嘅 AI agent 使用筆記：拆細任務、講清限制、自己驗證、Git 做安全網，點樣用 AI 幫手寫 code 而唔失控。">
+<link rel="canonical" href="https://alanchan-io.github.io/articles/ai-agent-projects.html">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body data-active="articles">
+<div class="sidebar" id="sidebar"></div>
+<div class="main"><div class="wrap detail-page">
+<a class="back" href="../index.html#articles">← 返回文章列表</a>
+<div class="card-detail">
+<div class="date">2026-12-22 · Alan Chan (@alanchan-io)</div>
+<h1>點用 AI agent 做項目唔好失控：實用守則</h1>
+<div class="detail-body">
+<p>AI agent 寫 code 好快，但快唔等於啱。失控通常唔係因為 AI 唔夠叻，而係任務太大、限制唔清楚、同埋冇人驗證。以下係幾條實用守則，作者仲學習緊、只有基礎，呢篇係筆記唔係專家教學。</p>
+<h2>一、拆細任務，一次做一樣</h2>
+<p>唔好叫 AI「幫我寫成個網站」。拆做細步：先整版面，再加功能，再修 bug。每步完成就檢查，錯咗都知邊步出事。任務越細，AI 越唔易走偏。</p>
+<h2>二、講清楚限制同唔好做乜</h2>
+<p>開始之前講明：用邊種語言、唔好改邊啲檔案、唔好加新依賴、風格跟邊度。AI 唔知你嘅限制，就會自己估，估錯就係失控嘅開始。</p>
+<h2>三、Git 做安全網</h2>
+<p>俾 AI 改之前先 commit 一次，改完睇 diff 先再 commit。咁樣任何一步改壞咗，都可以退返去。冇版本控制就俾 AI 大改，等於冇安全帶開車。</p>
+<h2>四、自己驗證，唔好信「完成咗」</h2>
+<p>AI 話做完，唔代表真係做啱。要自己跑一次、開嚟睇、跑測試。尤其係佢聲稱修好嘅 bug，要親眼見到唔再出現，先算修好。</p>
+<h2>五、重要決定自己做</h2>
+<p>揀做乜功能、架構點分、邊啲資料可以公開，呢啲決定唔好交俾 AI。AI 適合執行同俾選項，方向要自己揸。唔明佢寫嘅 code 就叫佢解釋，解釋唔到就唔好合併。</p>
+<h2>六、記錄低決定</h2>
+<p>將重要決定同原因寫低，放入項目文件。下次開新對話，AI 先知之前點解咁做，唔會推翻重來。記錄係俾 AI 睇，亦係俾自己睇。</p>
+<p>作者 Alan Chan（<a href="https://github.com/alanchan-io">@alanchan-io</a>）。想系統咁學電腦知識，可以睇教學網站<a href="https://bitstudy.plaid-seeker.workers.dev">位元書房 BitStudy</a>：開放嘅資訊科技電子書庫，有分級教材同測驗。</p>
+</div>
+</div>
+</div></div>
+<script src="../data.js"></script>
+<script src="../i18n.js"></script>
+<script src="../layout.js"></script>
+</body>
+</html>

@@ -3890,6 +3890,28 @@ const DATA = {
 {
   "date": "2026-12-22",
   "cat": "tutorial",
+  "detail": "articles/ai-agent-projects.html",
+  "i18n": {
+    "zh-TW": {
+      "title": "點用 AI agent 做項目唔好失控：實用守則",
+      "excerpt": "拆細任務、講清限制、Git 做安全網、自己驗證：用 AI 幫手寫 code 而唔失控嘅守則。",
+      "content": "<p>完整內容見文章頁。</p>"
+    },
+    "zh-CN": {
+      "title": "怎样用 AI agent 做项目不失控：实用守则",
+      "excerpt": "拆细任务、讲清限制、Git 做安全网、自己验证：用 AI 帮忙写 code 而不失控的守则。",
+      "content": "<p>完整内容见文章页。</p>"
+    },
+    "en": {
+      "title": "Using AI agents on projects without losing control",
+      "excerpt": "Small tasks, clear limits, Git as a safety net, and verifying everything yourself.",
+      "content": "<p>See the article page for the full text.</p>"
+    }
+  }
+},
+{
+  "date": "2026-12-22",
+  "cat": "tutorial",
   "detail": "articles/git-and-github.html",
   "i18n": {
     "zh-TW": {
