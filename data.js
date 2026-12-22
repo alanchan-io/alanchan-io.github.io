@@ -3912,21 +3912,21 @@ const DATA = {
   {
     "date": "2026-12-22",
     "cat": "notes",
-    "detail": "articles/learning-japanese.html",
+    "detail": "articles/webgpu-notes.html",
     "i18n": {
       "zh-TW": {
-        "title": "日語生字點溫先記得：間隔重複同振假名",
-        "excerpt": "間隔重複、振假名同離線網頁版點樣幫手溫 N5–N4 生字，包括 kotoba-dojo。",
+        "title": "WebGPU 入門筆記：瀏覽器入面嘅即時圖形",
+        "excerpt": "WGSL、compute shader 同瀏覽器即時圖形嘅基礎概念筆記。",
         "content": "<p>完整內容見文章頁。</p>"
       },
       "zh-CN": {
-        "title": "日语生词怎样背才记得：间隔重复和振假名",
-        "excerpt": "间隔重复、振假名和离线网页版怎样帮忙背 N5–N4 生词，包括 kotoba-dojo。",
+        "title": "WebGPU 入门笔记：浏览器里面的即时图形",
+        "excerpt": "WGSL、compute shader 和浏览器即时图形的基础概念笔记。",
         "content": "<p>完整内容见文章页。</p>"
       },
       "en": {
-        "title": "Remembering Japanese words: spaced repetition and furigana",
-        "excerpt": "How spaced repetition, furigana and an offline web app help review N5–N4 words, including kotoba-dojo.",
+        "title": "WebGPU notes: real-time graphics in the browser",
+        "excerpt": "Notes on WGSL, compute shaders and real-time graphics basics in the browser.",
         "content": "<p>See the article page for the full text.</p>"
       }
     }

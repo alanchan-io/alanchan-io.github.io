@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WebGPU 入門筆記：瀏覽器入面嘅即時圖形 | Alan Chan (alanchan-io)</title>
+<meta name="description" content="Alan Chan（@alanchan-io）嘅 WebGPU 筆記：WGSL、compute shader 同瀏覽器即時圖形嘅基礎概念，仲學習緊、只有基礎。">
+<link rel="canonical" href="https://alanchan-io.github.io/articles/webgpu-notes.html">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body data-active="articles">
+<div class="sidebar" id="sidebar"></div>
+<div class="main"><div class="wrap detail-page">
+<a class="back" href="../index.html#articles">← 返回文章列表</a>
+<div class="card-detail">
+<div class="date">2026-12-22 · Alan Chan (@alanchan-io)</div>
+<h1>WebGPU 入門筆記：瀏覽器入面嘅即時圖形</h1>
+<div class="detail-body">
+<p>WebGPU 係瀏覽器新一代圖形 API，俾網頁直接用 GPU 做渲染同運算。比起 WebGL，佢嘅設計更接近現代圖形 API，仲多咗 compute shader，可以將一般運算交俾 GPU 並行處理。</p>
+<p>寫 WebGPU 要學 WGSL，佢嘅 shader 語言。入門最難嘅唔係語法，而係概念：buffer、bind group、pipeline 點樣夾埋。將呢三樣搞清楚，先寫到第一個三角形之後嘅嘢。</p>
+<p>學習方法好簡單：由最細嘅例子開始，逐樣加。先畫三角形，再加顏色，再試 compute shader 做簡單運算。每一步都睇到結果，先唔會迷失喺設定入面。</p>
+<p>呢篇係學習筆記，作者 Alan Chan（<a href="https://github.com/alanchan-io">@alanchan-io</a>）仲學習緊、只有基礎。相關實驗可以睇 <a href="https://github.com/alanchan-io/Axima-RT">Axima-RT</a>。</p>
+</div>
+</div>
+</div></div>
+<script src="../data.js"></script>
+<script src="../i18n.js"></script>
+<script src="../layout.js"></script>
+</body>
+</html>
