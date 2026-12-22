@@ -1,180 +1,432 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alan Chan (alanchan-io) — Axima: AI Agents, Verifiable Context Compression &amp; WebGPU</title>
-<meta name="description" content="Alan Chan (@alanchan-io) is an independent developer in Macau building Axima: verifiable context compression, AI agents and zero-dependency WebGPU rendering (PrismRT). Python, JavaScript and WGSL.">
-<link rel="canonical" href="https://alanchan-io.github.io/">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Alan Chan (alanchan-io) — Axima">
-<meta property="og:description" content="AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT) — open source by Alan Chan (@alanchan-io).">
-<meta property="og:url" content="https://alanchan-io.github.io/">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%237c8cff' stroke-width='10'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Alan Chan (alanchan-io) — Axima: AI Agents, Verifiable Context Compression & WebGPU</title>
+<meta name="description" content="Alan Chan (@alanchan-io) is an independent developer in Macau building Axima: verifiable context compression, AI agents and zero-dependency WebGPU rendering (PrismRT). Portfolio of 120+ open-source projects, articles and local-first tools." />
+<link rel="canonical" href="https://alanchan-io.github.io/" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Alan Chan (alanchan-io) — Axima" />
+<meta property="og:description" content="AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT) — open source by Alan Chan (@alanchan-io)." />
+<meta property="og:url" content="https://alanchan-io.github.io/" />
+<meta name="twitter:card" content="summary" />
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Alan Chan",
-  "alternateName": "alanchan-io",
-  "url": "https://alanchan-io.github.io/",
-  "sameAs": [
-    "https://github.com/alanchan-io",
-    "https://twitter.com/alanchan_io"
-  ],
-  "jobTitle": "Independent open-source developer",
-  "homeLocation": { "@type": "Place", "name": "Macau" },
-  "knowsAbout": ["AI agents", "verifiable context compression", "WebGPU", "WGSL", "Python", "JavaScript"]
-}
+{"@context":"https://schema.org","@type":"Person","name":"Alan Chan","alternateName":"alanchan-io","url":"https://alanchan-io.github.io/","sameAs":["https://github.com/alanchan-io"],"jobTitle":"Independent open-source developer","homeLocation":{"@type":"Place","name":"Macau"},"knowsAbout":["AI agents","verifiable context compression","WebGPU","WGSL","Python","JavaScript"]}
 </script>
-<style>
-  :root{
-    --bg:#0d1020; --card:rgba(30,36,59,.86); --panel:rgba(22,27,46,.9);
-    --text:#eef0f8; --muted:#9aa3bd; --accent:#7c8cff; --accent2:#4fe0c0;
-    --accent3:#c79bff; --border:rgba(150,160,220,.16);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;overflow-x:hidden;
-    background:radial-gradient(ellipse 70% 55% at 12% 8%,rgba(74,92,230,.30),transparent 60%),
-      radial-gradient(ellipse 60% 50% at 88% 18%,rgba(170,80,240,.24),transparent 60%),
-      radial-gradient(ellipse 75% 60% at 78% 92%,rgba(30,170,180,.22),transparent 62%),
-      linear-gradient(155deg,#131a3a 0%,#0d1226 45%,#0a1a24 100%);
-    background-attachment:fixed}
-  body{font-family:"Space Grotesk","Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-    background:transparent;color:var(--text);line-height:1.65;overflow-x:hidden}
-  a{color:var(--accent);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .orb{position:fixed;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0;opacity:.55}
-  .orb1{width:420px;height:420px;left:-120px;top:-120px;background:rgba(124,140,255,.35)}
-  .orb2{width:360px;height:360px;right:-100px;top:22%;background:rgba(199,155,255,.28)}
-  .orb3{width:380px;height:380px;left:38%;bottom:-180px;background:rgba(79,224,192,.20)}
-  .grid-bg{position:fixed;inset:auto -50% -20% -50%;height:55%;pointer-events:none;z-index:0;
-    background-image:linear-gradient(rgba(124,140,255,.09) 1px,transparent 1px),
-      linear-gradient(90deg,rgba(124,140,255,.09) 1px,transparent 1px);
-    background-size:60px 60px;transform:perspective(420px) rotateX(64deg);
-    transform-origin:bottom;opacity:.4;
-    -webkit-mask-image:linear-gradient(to top,#000,transparent 78%);
-    mask-image:linear-gradient(to top,#000,transparent 78%)}
-  main{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:4.5rem 1.25rem 4rem}
-  .hello{color:var(--accent2);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem}
-  h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.12;margin:.6rem 0 .8rem;font-weight:700}
-  h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent3) 55%,var(--accent2));
-    -webkit-background-clip:text;background-clip:text;color:transparent}
-  .sub{color:var(--muted);font-size:1.06rem;max-width:42rem}
-  .socials{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 0}
-  .socials a{border:1px solid var(--border);background:var(--panel);color:var(--text);
-    padding:.45rem 1rem;border-radius:999px;font-size:.92rem;backdrop-filter:blur(8px)}
-  .socials a:hover{border-color:var(--accent);text-decoration:none}
-  .stats{display:flex;flex-wrap:wrap;gap:1rem;margin:2.4rem 0 0}
-  .stat{flex:1 1 150px;background:var(--card);border:1px solid var(--border);
-    border-radius:16px;padding:1.1rem 1.2rem;backdrop-filter:blur(10px)}
-  .stat b{display:block;font-size:1.9rem;line-height:1.1;
-    background:linear-gradient(92deg,var(--accent),var(--accent2));
-    -webkit-background-clip:text;background-clip:text;color:transparent}
-  .stat span{color:var(--muted);font-size:.9rem}
-  section{margin-top:3.2rem}
-  h2{font-size:1.45rem;margin-bottom:.4rem}
-  h2 .diamond{color:var(--accent2);margin-right:.45rem}
-  .section-note{color:var(--muted);margin-bottom:1.3rem;max-width:44rem}
-  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1rem}
-  .card{display:block;background:var(--card);border:1px solid var(--border);border-radius:16px;
-    padding:1.15rem 1.2rem;color:var(--text);backdrop-filter:blur(10px);
-    transition:transform .18s ease,border-color .18s ease}
-  .card:hover{transform:translateY(-3px);border-color:rgba(124,140,255,.55);text-decoration:none}
-  .card .icon{color:var(--accent2);font-size:1.05rem}
-  .card h3{font-size:1.05rem;margin:.35rem 0 .35rem;color:#fff}
-  .card p{color:var(--muted);font-size:.93rem}
-  .card .tag{display:inline-block;margin-top:.7rem;font-size:.78rem;color:var(--accent);
-    border:1px solid var(--border);border-radius:999px;padding:.12rem .6rem}
-  footer{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--border);
-    color:var(--muted);font-size:.92rem}
-  @media(max-width:640px){main{padding-top:3rem}.orb{opacity:.4}}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%237c8cff' stroke-width='10'/></svg>" />
+<link rel="stylesheet" href="site.css" />
 </head>
-<body>
+<body data-active="home">
+
+<div class="intro-curtain" id="introCurtain"></div>
+
+<div class="progress" id="progress"></div>
 <div class="orb orb1"></div>
 <div class="orb orb2"></div>
 <div class="orb orb3"></div>
-<div class="grid-bg"></div>
-<main>
-  <p class="hello">Independent developer · Macau</p>
-  <h1>Alan Chan (@alanchan-io) — <span class="grad">Axima</span></h1>
-  <p class="sub">AI agents · verifiable context compression · WebGPU / PrismRT · local-first tools.
-  I build lightweight, reliable, verifiable open-source software — zero-dependency,
-  offline-capable and multi-language by design.</p>
-  <nav class="socials">
-    <a href="https://github.com/alanchan-io">GitHub</a>
-    <a href="https://github.com/alanchan-io?tab=repositories">All repositories</a>
-    <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a>
-  </nav>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="transition" id="transition"></div>
 
-  <div class="stats">
-    <div class="stat"><b>120+</b><span>public open-source projects</span></div>
-    <div class="stat"><b>74</b><span>Axima modules</span></div>
-    <div class="stat"><b>4</b><span>interface languages · 简中 / 繁中 / EN / 日本語</span></div>
+<div class="sidebar" id="sidebar"></div>
+
+<div class="main">
+  <div class="wrap">
+
+    <section class="page hero" id="home">
+      <div class="hello" id="hello"></div>
+      <h1><span id="heroName">Alan Chan (@alanchan-io) — Axima</span></h1>
+      <p class="hero-bio" id="heroBio">Independent developer building Axima — AI agents, verifiable context compression and zero-dependency WebGPU (PrismRT). 120+ open-source projects on GitHub.</p>
+      <div class="socials" id="socials"></div>
+
+      <div class="stats" id="stats">
+        <div class="stat"><b data-count="0" id="countProjects">0</b><span id="statProjects"></span></div>
+        <div class="stat"><b data-count="0" id="countLangs">0</b><span id="statLangs"></span></div>
+        <div class="stat"><b data-count="0" id="countArticles">0</b><span id="statArticles"></span></div>
+      </div>
+
+      <div class="entry-cards" id="entryCards">
+        <button class="entry-card" data-target="projects" type="button">
+          <span class="entry-icon">◇</span>
+          <span class="entry-title" id="entryProjectsTitle"></span>
+          <span class="entry-desc" id="entryProjectsDesc"></span>
+        </button>
+        <button class="entry-card" data-target="articles" type="button">
+          <span class="entry-icon">✎</span>
+          <span class="entry-title" id="entryArticlesTitle"></span>
+          <span class="entry-desc" id="entryArticlesDesc"></span>
+        </button>
+        <button class="entry-card" data-target="about" type="button">
+          <span class="entry-icon">◈</span>
+          <span class="entry-title" id="entryAboutTitle"></span>
+          <span class="entry-desc" id="entryAboutDesc"></span>
+        </button>
+      </div>
+
+      <div class="scroll-hint" id="scrollHint">
+        <span id="scrollText"></span><span class="arrow">↓</span>
+      </div>
+    </section>
+
+    <section class="page" id="projects">
+      <h2 id="hProjects" class="reveal"></h2>
+      <p class="section-note reveal" id="noteProjects"></p>
+      <div class="grid" id="projectGrid"></div>
+      <div class="pagination" id="projectPagination" aria-label="分页"></div>
+    </section>
+
+    <section class="page" id="articles">
+      <h2 id="hArticles" class="reveal"></h2>
+      <p class="section-note reveal" id="noteArticles"></p>
+      <div class="article-tools reveal">
+        <input id="articleSearch" class="article-search" type="search" autocomplete="off" />
+        <div class="filter-group">
+          <span class="filter-label" id="filterTopicLabel"></span>
+          <div class="chips" id="topicChips"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label" id="filterTimeLabel"></span>
+          <select id="timeFilter" class="article-select"></select>
+        </div>
+      </div>
+      <div class="articles" id="articleList"></div>
+      <p class="no-result" id="noResult"></p>
+    </section>
+
+    <section class="page" id="about">
+      <h2 id="hAbout" class="reveal"></h2>
+      <p style="color:var(--muted);max-width:700px" class="reveal" id="aboutText"></p>
+      <footer>© <span id="year"></span> <span id="footerName">Alan Chan (@alanchan-io)</span> <span id="copyright"></span></footer>
+      <noscript><p>Alan Chan (@alanchan-io) — Axima: AI agents, verifiable context compression and WebGPU. Featured: <a href="https://github.com/alanchan-io/axima-agent">axima-agent</a>, <a href="https://github.com/alanchan-io/axima-agent-flux">axima-agent-flux</a>, <a href="https://github.com/alanchan-io/axima-compress">axima-compress</a>, <a href="https://github.com/alanchan-io/Axima-RT">Axima-RT</a>. GitHub: <a href="https://github.com/alanchan-io">github.com/alanchan-io</a></p></noscript>
+    </section>
+
   </div>
+</div>
 
-  <section>
-    <h2><span class="diamond">◇</span>Featured Axima projects</h2>
-    <p class="section-note">Hi, I'm Alan Chan (<a href="https://github.com/alanchan-io">@alanchan-io</a> on GitHub).
-    Axima spans AI agents and verifiable context compression in Python, real-time WebGPU graphics
-    in JavaScript and WGSL — zero-dependency path tracing, post-processing, procedural geometry
-    and materials — and local-first desktop and web tools.</p>
-    <div class="cards">
-      <a class="card" href="https://github.com/alanchan-io/axima-agent">
-        <span class="icon">◇</span><h3>axima-agent</h3>
-        <p>Main agent for daily, coding and office scenarios: tool loop, MCP, verifiable compression and WebUI.</p>
-        <span class="tag">Python · AI agent</span></a>
-      <a class="card" href="https://github.com/alanchan-io/axima-agent-flux">
-        <span class="icon">✎</span><h3>axima-agent-flux</h3>
-        <p>Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench, measured and reproducible.</p>
-        <span class="tag">Context compression</span></a>
-      <a class="card" href="https://github.com/alanchan-io/axima-compress">
-        <span class="icon">◈</span><h3>axima-compress</h3>
-        <p>Unified verifiable compression with code, document and data adapters.</p>
-        <span class="tag">Python · Compression</span></a>
-      <a class="card" href="https://github.com/alanchan-io/Axima-RT">
-        <span class="icon">◇</span><h3>Axima-RT · PrismRT</h3>
-        <p>Zero-dependency WebGPU hybrid raster and path tracing 3D rendering library.</p>
-        <span class="tag">WebGPU · WGSL</span></a>
-      <a class="card" href="https://github.com/alanchan-io/axima-rt-pathtracer">
-        <span class="icon">✎</span><h3>axima-rt-pathtracer</h3>
-        <p>Progressive WebGPU compute path tracer with Uber BSDF and multiple importance sampling.</p>
-        <span class="tag">WebGPU · Path tracing</span></a>
-      <a class="card" href="https://github.com/alanchan-io/axima-agent-spec">
-        <span class="icon">◈</span><h3>axima-agent-spec</h3>
-        <p>Cross-language specification defining the Axima behavioural contract.</p>
-        <span class="tag">Specification</span></a>
-    </div>
-  </section>
+<button class="to-top" id="toTop" title="Top">↑</button>
 
-  <section>
-    <h2><span class="diamond">✎</span>More open source</h2>
-    <p class="section-note">Standalone tools beyond the Axima series — local-first, offline-capable, multi-language.</p>
-    <div class="cards">
-      <a class="card" href="https://github.com/alanchan-io/bitstudy">
-        <span class="icon">◇</span><h3>bitstudy</h3>
-        <p>Open IT e-book library — Python from beginner to advanced, in four languages.</p>
-        <span class="tag">Astro · Education</span></a>
-      <a class="card" href="https://github.com/alanchan-io/kotoba-dojo">
-        <span class="icon">✎</span><h3>kotoba-dojo</h3>
-        <p>Japanese vocabulary trainer with furigana, spaced repetition and an offline mobile web version.</p>
-        <span class="tag">Japanese · Learning</span></a>
-      <a class="card" href="https://github.com/alanchan-io?tab=repositories">
-        <span class="icon">◈</span><h3>All repositories</h3>
-        <p>Browse everything on GitHub — Axima modules, Windows utilities, translation and study tools.</p>
-        <span class="tag">GitHub</span></a>
-    </div>
-  </section>
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="layout.js"></script>
+<script>
+/* 开场：页面一就绪就丝滑淡出，无停顿 */
+addEventListener("DOMContentLoaded", () => requestAnimationFrame(() => document.getElementById("introCurtain").classList.add("open")));
 
-  <footer>
-    <p>Alan Chan (@alanchan-io) · GitHub: <a href="https://github.com/alanchan-io">github.com/alanchan-io</a> ·
-    Contact: <a href="mailto:alanchan-io@muse.ai">alanchan-io@muse.ai</a></p>
-  </footer>
-</main>
+const $ = id => document.getElementById(id);
+$("footerName").textContent = DATA.heroName;
+$("heroBio").textContent = S("heroBio");
+$("aboutText").textContent = S("about");
+$("year").textContent = new Date().getFullYear();
+$("hello").textContent = T("hello");
+$("scrollText").textContent = T("scrollHint");
+$("statProjects").textContent = T("statProjects");
+$("statLangs").textContent = T("statLangs");
+$("statArticles").textContent = T("articles");
+// 首页直达入口
+$("entryProjectsTitle").textContent = T("projects");
+$("entryProjectsDesc").textContent = T("entryProjectsDesc");
+$("entryArticlesTitle").textContent = T("articles");
+$("entryArticlesDesc").textContent = T("entryArticlesDesc");
+$("entryAboutTitle").textContent = T("about");
+$("entryAboutDesc").textContent = T("entryAboutDesc");
+// 标题：包一层渐变文字（保证文字一定显示）
+function setTitle(id, text) {
+  $(id).innerHTML = '<span class="h2text"></span>';
+  $(id).querySelector(".h2text").textContent = text;
+}
+setTitle("hProjects", T("sectionProjects"));
+$("noteProjects").textContent = T("projectsNote");
+setTitle("hArticles", T("sectionArticles"));
+$("noteArticles").textContent = T("articlesNote");
+setTitle("hAbout", T("sectionAbout"));
+$("copyright").textContent = T("copyright");
+
+$("socials").innerHTML = DATA.socials.map(s =>
+  `<a href="${s.url}" target="_blank" rel="noopener">${s.label}</a>`).join("");
+
+/* 项目分页：每页 9 个，翻页显示其余项目 */
+const PAGE_SIZE = 9;
+let projPage = 0;
+const totalPages = () => Math.max(1, Math.ceil(DATA.projects.length / PAGE_SIZE));
+
+function renderProjects(page) {
+  const total = totalPages();
+  projPage = Math.max(0, Math.min(page, total - 1));
+  const list = DATA.projects.slice(projPage * PAGE_SIZE, (projPage + 1) * PAGE_SIZE);
+  $("projectGrid").innerHTML = list.map((p, idx) => `
+    <article class="card reveal in" data-href="${L(p.detail)}" style="transition-delay:${Math.min(idx,9)*50}ms">
+      <h3>${C(p,"title")}</h3>
+      <p>${C(p,"desc")}</p>
+      <div class="tags">${C(p,"tags").map(t=>`<span>${t}</span>`).join("")}</div>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="button">${T("viewDetail")}</button>
+        <a class="btn btn-ghost" href="${p.download}" target="_blank" rel="noopener" data-noroute>${T("download")}</a>
+      </div>
+    </article>`).join("");
+
+  // 分页控件：上一页 + 页码 + 下一页
+  const pag = $("projectPagination");
+  if (total <= 1) { pag.innerHTML = ""; return; }
+  let html = `<button class="page-btn" data-page="prev" ${projPage === 0 ? "disabled" : ""}>←</button>`;
+  for (let i = 0; i < total; i++) {
+    html += `<button class="page-btn ${i === projPage ? "active" : ""}" data-page="${i}">${i + 1}</button>`;
+  }
+  html += `<button class="page-btn" data-page="next" ${projPage === total - 1 ? "disabled" : ""}>→</button>`;
+  pag.innerHTML = html;
+  pag.querySelectorAll(".page-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const v = btn.dataset.page;
+      const next = v === "prev" ? projPage - 1 : v === "next" ? projPage + 1 : parseInt(v, 10);
+      renderProjects(next);
+      $("projects").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+}
+renderProjects(0);
+
+/* 文章搜索 + 筛选 */
+const articleSearch = $("articleSearch");
+const topicChips = $("topicChips");
+const timeFilter = $("timeFilter");
+let activeCat = "all";
+let activeTime = "all";
+
+// 分类标签
+$("filterTopicLabel").textContent = T("filterTopic") + "：";
+$("filterTimeLabel").textContent = T("filterTime") + "：";
+articleSearch.placeholder = T("searchPlaceholder");
+$("noResult").textContent = T("noResult");
+
+const cats = [...new Set(DATA.articles.map(a => a.cat))];
+const catLabel = c => T(c === "notes" ? "catNotes" : "catTutorial");
+topicChips.innerHTML =
+  `<button class="chip active" data-cat="all">${T("filterAll")}</button>` +
+  cats.map(c => `<button class="chip" data-cat="${c}">${catLabel(c)}</button>`).join("");
+
+// 时间筛选：按年份
+const years = [...new Set(DATA.articles.map(a => a.date.slice(0, 4)))].sort().reverse();
+timeFilter.innerHTML =
+  `<option value="all">${T("filterAll")}</option>` +
+  `<option value="newest">${T("sortNewest")}</option>` +
+  `<option value="oldest">${T("sortOldest")}</option>` +
+  years.map(y => `<option value="${y}">${y}</option>`).join("");
+
+function renderArticles() {
+  const q = articleSearch.value.trim().toLowerCase();
+  let list = DATA.articles.map((a, i) => ({ a, i }));
+
+  // 关键字搜索：标题/摘要/正文
+  if (q) {
+    list = list.filter(({ a }) => {
+      const text = (C(a, "title") + " " + C(a, "excerpt") + " " + C(a, "content")).toLowerCase();
+      return text.includes(q);
+    });
+  }
+  // 主题筛选
+  if (activeCat !== "all") list = list.filter(({ a }) => a.cat === activeCat);
+  // 时间筛选 / 排序
+  if (activeTime === "newest") list.sort((x, y) => y.a.date.localeCompare(x.a.date));
+  else if (activeTime === "oldest") list.sort((x, y) => x.a.date.localeCompare(y.a.date));
+  else if (activeTime !== "all") list = list.filter(({ a }) => a.date.startsWith(activeTime));
+
+  $("articleList").innerHTML = list.map(({ a, i }) => `
+    <article class="article reveal in" data-href="${L(a.detail)}">
+      <div class="date">${a.date}</div>
+      <div>
+        <h3>${C(a, "title")}</h3>
+        <div class="excerpt">${C(a, "excerpt")}</div>
+        <span class="article-cat">${catLabel(a.cat)}</span>
+      </div>
+    </article>`).join("");
+
+  $("noResult").style.display = list.length ? "none" : "block";
+}
+
+articleSearch.addEventListener("input", renderArticles);
+topicChips.addEventListener("click", e => {
+  const chip = e.target.closest(".chip");
+  if (!chip) return;
+  activeCat = chip.dataset.cat;
+  topicChips.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c === chip));
+  renderArticles();
+});
+timeFilter.addEventListener("change", () => { activeTime = timeFilter.value; renderArticles(); });
+renderArticles();
+
+/* 整框点击：点卡片任意位置进入详情（下载按钮除外） */
+document.addEventListener("click", e => {
+  const box = e.target.closest("[data-href]");
+  if (!box) return;
+  if (e.target.closest("[data-noroute]")) return;
+  location.href = box.dataset.href;
+});
+
+/* 数字跳动 */
+function countUp(el) {
+  const target = Number(el.dataset.count) || 0;
+  let n = 0;
+  const step = Math.max(1, Math.ceil(target / 16));
+  const timer = setInterval(() => {
+    n += step;
+    if (n >= target) { n = target; clearInterval(timer); }
+    el.textContent = n;
+  }, 50);
+}
+$("countProjects").dataset.count = DATA.projects.length;
+$("countLangs").dataset.count = LANGS.length;
+$("countArticles").dataset.count = DATA.articles.length;
+
+/* 逐字打出 */
+const nameEl = $("heroName"), fullName = DATA.heroName;
+nameEl.textContent = "";
+const caret = document.createElement("span");
+caret.className = "caret";
+nameEl.appendChild(caret);
+setTimeout(() => $("hello").classList.add("in"), 80);
+setTimeout(function () {
+  let i = 0;
+  (function step() {
+    if (i < fullName.length) {
+      caret.insertAdjacentText("beforebegin", fullName[i]);
+      i++;
+      setTimeout(step, 140);
+    } else {
+      $("heroBio").classList.add("in");
+      $("socials").classList.add("in");
+      $("stats").classList.add("in");
+      $("entryCards").classList.add("in");
+      $("scrollHint").classList.add("in");
+      document.querySelectorAll(".stat b").forEach(countUp);
+    }
+  })();
+}, 250);
+
+/* 滚动淡入：基于 scroll 位置检测，保证每张卡片滚到就一定显示 */
+const revealEls = [...document.querySelectorAll(".reveal")];
+function revealCheck() {
+  const line = innerHeight * 0.92; // 视口下方 92% 处为触发线
+  for (const el of revealEls) {
+    if (el.classList.contains("in")) continue;
+    if (el.getBoundingClientRect().top <= line) el.classList.add("in");
+  }
+}
+addEventListener("scroll", revealCheck, { passive: true });
+addEventListener("load", revealCheck);
+revealCheck();
+
+/* 导航高亮：scroll 位置直接计算（最可靠，支持超高区块） */
+const pagesEls = [...document.querySelectorAll(".main section.page")];
+const navLinks = [...document.querySelectorAll("#sidebar nav a")];
+let currentPage = "";
+function markPage(id) {
+  if (id === currentPage) return;
+  currentPage = id;
+  navLinks.forEach(a => a.classList.toggle("active", a.dataset.sec === id));
+  pagesEls.forEach(p => p.classList.toggle("active", p.id === id));
+}
+function detectPage() {
+  // 取视口顶部往下 1/3 处的扫描线，看它落在哪个区块内（用视口坐标，最可靠）
+  const line = innerHeight * 0.33;
+  let active = pagesEls[0];
+  for (const p of pagesEls) {
+    const r = p.getBoundingClientRect();
+    if (r.top <= line && r.bottom > line) { active = p; break; }
+    // 兜底：若扫描线已越过某区块底部，继续往后找
+    if (r.bottom <= line) active = p;
+  }
+  markPage(active.id);
+}
+
+/* 顶部进度条 + 回到顶部 + 背景视差 + 导航高亮 */
+function onScroll() {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  $("progress").style.width = (max > 0 ? (scrollY / max) * 100 : 0) + "%";
+  $("toTop").classList.toggle("show", scrollY > 400);
+  // 不移动背景层：fixed 背景一旦 translateY 会在顶部露出空隙形成黑带
+  detectPage();
+}
+addEventListener("scroll", onScroll, { passive: true });
+onScroll();
+$("toTop").onclick = () => scrollTo({ top: 0, behavior: "smooth" });
+
+/* 平滑滚动到区块（公共） */
+function goToSection(id) {
+  const target = document.getElementById(id);
+  if (!target) return;
+  const top = target.getBoundingClientRect().top + scrollY;
+  window.scrollTo({ top: top, behavior: "smooth" });
+  history.replaceState(null, "", "#" + id);
+  const t = $("transition");
+  t.classList.remove("play");
+  void t.offsetWidth;
+  t.classList.add("play");
+}
+/* 导航链接 */
+navLinks.forEach(a => a.addEventListener("click", e => {
+  e.preventDefault();
+  goToSection(a.dataset.sec);
+}));
+/* 首页直达入口卡片 */
+document.querySelectorAll(".entry-card").forEach(card =>
+  card.addEventListener("click", () => goToSection(card.dataset.target)));
+
+/* 网址深链接：带 #xxx 打开时定位到对应区块（等布局稳定） */
+function goToHash() {
+  const id = location.hash.slice(1);
+  if (id && document.getElementById(id)) {
+    const top = document.getElementById(id).getBoundingClientRect().top + scrollY;
+    window.scrollTo({ top: top, behavior: "auto" });
+  }
+}
+addEventListener("load", () => setTimeout(goToHash, 100));
+addEventListener("hashchange", goToHash);
+
+/* 每个页面加超大序号 */
+document.querySelectorAll(".main section.page").forEach((sec, i) => {
+  const num = document.createElement("span");
+  num.className = "page-num";
+  num.textContent = String(i + 1).padStart(2, "0");
+  sec.appendChild(num);
+});
+
+/* 鼠标跟随光晕（带平滑延迟） */
+const glow = $("cursorGlow");
+let mouseX = innerWidth / 2, mouseY = innerHeight / 2;
+let glowX = mouseX, glowY = mouseY;
+if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
+  addEventListener("pointermove", e => { mouseX = e.clientX; mouseY = e.clientY; }, { passive: true });
+  (function follow() {
+    glowX += (mouseX - glowX) * 0.12;
+    glowY += (mouseY - glowY) * 0.12;
+    glow.style.left = glowX + "px";
+    glow.style.top = glowY + "px";
+    requestAnimationFrame(follow);
+  })();
+}
+
+/* 卡片 3D 倾斜 + 内部发光跟随鼠标：事件委托到容器，翻页后依然有效，且只绑定一次（低开销） */
+if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
+  const tiltGrid = $("projectGrid");
+  tiltGrid.addEventListener("mousemove", e => {
+    const card = e.target.closest(".card");
+    if (!card) return;
+    const r = card.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width;
+    const py = (e.clientY - r.top) / r.height;
+    const x = px - 0.5, y = py - 0.5;
+    card.style.setProperty("--rx", (-y * 12).toFixed(2) + "deg");
+    card.style.setProperty("--ry", (x * 16).toFixed(2) + "deg");
+    card.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
+    card.style.setProperty("--my", (py * 100).toFixed(1) + "%");
+  });
+  tiltGrid.addEventListener("mouseout", e => {
+    const card = e.target.closest(".card");
+    if (card) { card.style.setProperty("--rx", "0deg"); card.style.setProperty("--ry", "0deg"); }
+  });
+}
+</script>
 </body>
 </html>
