@@ -3887,6 +3887,28 @@ const DATA = {
     }
   ],
   "articles": [
+{
+  "date": "2026-12-22",
+  "cat": "tutorial",
+  "detail": "articles/git-and-github.html",
+  "i18n": {
+    "zh-TW": {
+      "title": "如何用好 Git 和 GitHub：初學者實用教學",
+      "excerpt": "Git 同 GitHub 嘅分別、日常流程、commit 習慣、branch 同 PR、.gitignore、README、Actions 同 Pages。",
+      "content": "<p>完整內容見文章頁。</p>"
+    },
+    "zh-CN": {
+      "title": "如何用好 Git 和 GitHub：初学者实用教学",
+      "excerpt": "Git 和 GitHub 的分别、日常流程、commit 习惯、branch 和 PR、.gitignore、README、Actions 和 Pages。",
+      "content": "<p>完整内容见文章页。</p>"
+    },
+    "en": {
+      "title": "Using Git and GitHub well: a practical beginner tutorial",
+      "excerpt": "Git vs GitHub, the daily workflow, commit habits, branches and PRs, .gitignore, README, Actions and Pages.",
+      "content": "<p>See the article page for the full text.</p>"
+    }
+  }
+},
   {
     "date": "2026-12-22",
     "cat": "notes",
