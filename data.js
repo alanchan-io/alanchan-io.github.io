@@ -3893,18 +3893,18 @@ const DATA = {
     "detail": "articles/about-alan-chan.html",
     "i18n": {
       "zh-TW": {
-        "title": "我係 Alan Chan：澳門學生放學後做開源項目嘅記錄",
-        "excerpt": "澳門學生，仲學習緊、只有基礎。放學同假期用 AI agent 幫手做開源小工具、學習項目同 AI/WebGPU 實驗。",
+        "title": "開源小工具點樣開始：由一個細問題做起",
+        "excerpt": "由一個細問題開始做本地優先小工具、學習項目同 AI/WebGPU 實驗嘅筆記。",
         "content": "<p>完整內容見文章頁。</p>"
       },
       "zh-CN": {
-        "title": "我是 Alan Chan：澳门学生放学后做开源项目的记录",
-        "excerpt": "澳门学生，还在学习中、只有基础。放学和假期用 AI agent 帮忙做开源小工具、学习项目和 AI/WebGPU 实验。",
+        "title": "开源小工具怎样开始：由一个小问题做起",
+        "excerpt": "由一个小问题开始做本地优先小工具、学习项目和 AI/WebGPU 实验的笔记。",
         "content": "<p>完整内容见文章页。</p>"
       },
       "en": {
-        "title": "I'm Alan Chan: a Macau student building open source after school",
-        "excerpt": "A student in Macau, still learning with just the basics, building open-source tools and learning projects after school with help from AI agents.",
+        "title": "Starting an open-source tool from one small problem",
+        "excerpt": "Notes on starting local-first tools, learning projects and AI/WebGPU experiments from one small problem.",
         "content": "<p>See the article page for the full text.</p>"
       }
     }
@@ -3915,18 +3915,18 @@ const DATA = {
     "detail": "articles/learning-japanese.html",
     "i18n": {
       "zh-TW": {
-        "title": "自學日文到 N5–N4：我點樣用自己寫嘅工具溫習",
-        "excerpt": "自學日文大約 N5 至 N4：考 JLPT、睇動畫唔使字幕、去日本，同用 kotoba-dojo 溫生字。",
+        "title": "日語生字點溫先記得：間隔重複同振假名",
+        "excerpt": "間隔重複、振假名同離線網頁版點樣幫手溫 N5–N4 生字，包括 kotoba-dojo。",
         "content": "<p>完整內容見文章頁。</p>"
       },
       "zh-CN": {
-        "title": "自学日文到 N5–N4：我怎样用自己写的工具复习",
-        "excerpt": "自学日文大约 N5 至 N4：考 JLPT、看动画不用字幕、去日本，和用 kotoba-dojo 背生词。",
+        "title": "日语生词怎样背才记得：间隔重复和振假名",
+        "excerpt": "间隔重复、振假名和离线网页版怎样帮忙背 N5–N4 生词，包括 kotoba-dojo。",
         "content": "<p>完整内容见文章页。</p>"
       },
       "en": {
-        "title": "Self-studying Japanese to N5–N4 with a tool I wrote",
-        "excerpt": "Learning Japanese on my own (about N5–N4) for JLPT, anime without subtitles, and a trip to Japan — using my own kotoba-dojo to review words.",
+        "title": "Remembering Japanese words: spaced repetition and furigana",
+        "excerpt": "How spaced repetition, furigana and an offline web app help review N5–N4 words, including kotoba-dojo.",
         "content": "<p>See the article page for the full text.</p>"
       }
     }
@@ -3937,17 +3937,17 @@ const DATA = {
     "detail": "articles/what-is-axima.html",
     "i18n": {
       "zh-TW": {
-        "title": "Axima 係乜？一個初學者嘅 AI / WebGPU 實驗記錄",
+        "title": "Axima 係乜？上下文壓縮、AI agent 同 WebGPU 實驗",
         "excerpt": "Axima 係上下文壓縮、AI agent 同 PrismRT WebGPU 渲染嘅實驗，只係我眾多項目其中一個。",
         "content": "<p>完整內容見文章頁。</p>"
       },
       "zh-CN": {
-        "title": "Axima 是什么？一个初学者的 AI / WebGPU 实验记录",
+        "title": "Axima 是什么？上下文压缩、AI agent 和 WebGPU 实验",
         "excerpt": "Axima 是上下文压缩、AI agent 和 PrismRT WebGPU 渲染的实验，只是我众多项目其中一个。",
         "content": "<p>完整内容见文章页。</p>"
       },
       "en": {
-        "title": "What is Axima? A beginner's AI / WebGPU experiment log",
+        "title": "What is Axima? Context compression, AI agents and WebGPU experiments",
         "excerpt": "Axima is my experiment in context compression, AI agents and PrismRT WebGPU rendering — one project among many.",
         "content": "<p>See the article page for the full text.</p>"
       }
