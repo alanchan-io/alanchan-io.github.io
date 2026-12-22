@@ -435,14 +435,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-Agent",
-          "desc": "Axima-Agent",
+          "desc": "Axima AI agent 核心模块",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "Axima-Agent",
-          "desc": "Axima-Agent",
+          "desc": "Axima AI agent 核心模組",
           "tags": [
             "Python"
           ]
@@ -484,14 +484,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
+          "desc": "RGBA8 纹理图集：shelf 打包、CPU mip 链和手动 4-tap 双线性 WGSL 采样（零依赖 JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
+          "desc": "RGBA8 紋理圖集：shelf 打包、CPU mip 鏈同手動 4-tap 雙線性 WGSL 採樣（零依賴 JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
@@ -533,14 +533,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
+          "desc": "PrismRT M18：渐进路径追踪的时间重投影（历史 UBO、世界坐标重投影、深度拒绝、启发式混合，WGSL + JS）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
+          "desc": "PrismRT M18：漸進路徑追蹤嘅時間重投影（歷史 UBO、世界座標重投影、深度拒絕、啟發式混合，WGSL + JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -582,14 +582,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-single-file-bundler",
-          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
+          "desc": "WebGPU ES 模块应用的零依赖单文件打包器：import 图拓扑排序、WGSL 内嵌、独立 HTML 输出。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-single-file-bundler",
-          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
+          "desc": "WebGPU ES 模組應用嘅零依賴單檔打包器：import 圖拓撲排序、WGSL 內嵌、獨立 HTML 輸出。",
           "tags": [
             "JavaScript"
           ]
@@ -631,14 +631,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-scene-tools",
-          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
+          "desc": "场景图工具包：射线检测（BVH 缓存）、视锥剔除、碰撞（AABB／球／胶囊）、距离 LOD 和 OrbitControls（零依赖 JS）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-scene-tools",
-          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
+          "desc": "場景圖工具包：射線檢測（BVH 快取）、視錐剔除、碰撞（AABB／球／膠囊）、距離 LOD 同 OrbitControls（零依賴 JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -680,14 +680,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
+          "desc": "Uber PBR 材质系统 + 13 个程序化微纹理 WGSL shader + 3D 噪声体积 + 风化参数（零依赖 JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
+          "desc": "Uber PBR 材質系統 + 13 個程序化微紋理 WGSL shader + 3D 噪聲體積 + 風化參數（零依賴 JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
@@ -729,14 +729,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-procedural-geometry",
-          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
+          "desc": "WebGPU 场景参数化几何生成器：斜角盒、车削、扫掠／管道、带孔斜角挤出、地形、曲率和切线工具（零依赖 JS）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-procedural-geometry",
-          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
+          "desc": "WebGPU 場景參數化幾何生成器：斜角盒、車削、掃掠／管道、帶孔斜角擠出、地形、曲率同切線工具（零依賴 JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -778,14 +778,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-procedural-builders",
-          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
+          "desc": "程序化场景生成器：建筑凉亭／楼梯／窗／墙、植物树木／樱花／叶、东亚宝塔／鸟居／桥、城市高楼／街灯、山景（零依赖 JS）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-procedural-builders",
-          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
+          "desc": "程序化場景生成器：建築涼亭／樓梯／窗／牆、植物樹木／櫻花／葉、東亞寶塔／鳥居／橋、城市高樓／街燈、山景（零依賴 JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -827,14 +827,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-postfx",
-          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
+          "desc": "统一后期处理 WGSL：AgX／Khronos PBR Neutral 色调映射 + sRGB、柔边 bloom（可分离高斯）、屏幕空间镜头光晕。",
           "tags": [
             "WGSL"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-postfx",
-          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
+          "desc": "統一後期處理 WGSL：AgX／Khronos PBR Neutral 色調映射 + sRGB、柔邊 bloom（可分離高斯）、螢幕空間鏡頭光暈。",
           "tags": [
             "WGSL"
           ]
@@ -876,14 +876,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-pathtracer",
-          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "desc": "渐进式 WebGPU compute 路径追踪器：Uber BSDF、NEE+MIS、解析天空和太阳盘、薄透镜景深（WGSL + 零依赖 JS）。",
           "tags": [
             "WGSL"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-pathtracer",
-          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "desc": "漸進式 WebGPU compute 路徑追蹤器：Uber BSDF、NEE+MIS、解析天空同太陽盤、薄透鏡景深（WGSL + 零依賴 JS）。",
           "tags": [
             "WGSL"
           ]
@@ -925,14 +925,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "desc": "PrismRT M21：功率加权 Light CDF，O(log n) 二分搜索选择，最多 256 盏解析灯光（WGSL + JS）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "desc": "PrismRT M21：功率加權 Light CDF，O(log n) 二分搜尋揀選，最多 256 盞解析燈光（WGSL + JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -974,14 +974,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-ibl-prefilter",
-          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "desc": "等距柱状 GGX 镜面预过滤（多 mip）+ 解析天空余弦辐照度（WGSL compute，零依赖）。",
           "tags": [
             "WGSL"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-ibl-prefilter",
-          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "desc": "等距柱狀 GGX 鏡面預過濾（多 mip）+ 解析天空餘弦輻照度（WGSL compute，零依賴）。",
           "tags": [
             "WGSL"
           ]
@@ -1023,14 +1023,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "desc": "GPU 实例化前向 WebGPU 渲染器：阴影贴图（PCF）、聚光灯透视阴影、SSAO、视锥剔除、MSAA HDR、共用 Uber BSDF。",
           "tags": [
             "WGSL"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "desc": "GPU 實例化前向 WebGPU 渲染器：陰影貼圖（PCF）、聚光燈透視陰影、SSAO、視錐剔除、MSAA HDR、共用 Uber BSDF。",
           "tags": [
             "WGSL"
           ]
@@ -1072,14 +1072,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "desc": "PrismRT M17：路径追踪的噪声调制非均匀雾（3D 噪声密度、数值透射率和自由飞行反演，WGSL）。",
           "tags": [
             "WGSL"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "desc": "PrismRT M17：路徑追蹤嘅噪聲調制非均勻霧（3D 噪聲密度、數值透射率同自由飛行反演，WGSL）。",
           "tags": [
             "WGSL"
           ]
@@ -1121,14 +1121,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "desc": "PrismRT M16：Radiance .hdr（RGBE）解码器 + 半浮点转换，用于 WebGPU HDRI 天空／IBL（零依赖 ESM）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "desc": "PrismRT M16：Radiance .hdr（RGBE）解碼器 + 半浮點轉換，用於 WebGPU HDRI 天空／IBL（零依賴 ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1170,14 +1170,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "desc": "PrismRT GPU 内存布局合约：字节精确的 CPU／WGSL 结构步幅、偏移、BufferWriter 和 buffer 注册表（零依赖 ESM）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "desc": "PrismRT GPU 記憶體佈局合約：位元組精確嘅 CPU／WGSL 結構步幅、偏移、BufferWriter 同 buffer 登記表（零依賴 ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1219,14 +1219,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M24：FFT 海洋波浪高度场（Phillips 谱 + radix-2 二维逆 FFT，纯 CPU，零依赖 ESM）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M24：FFT 海洋波浪高度場（Phillips 譜 + radix-2 二維逆 FFT，純 CPU，零依賴 ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1268,14 +1268,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "desc": "PrismRT M20：双模式纹理加载——同一场景开发时加载外部图片，单文件构建时内嵌 data URI（ESM）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "desc": "PrismRT M20：雙模式紋理載入——同一場景開發時載入外部圖片，單檔建置時內嵌 data URI（ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1317,14 +1317,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M22：三角形网格的 Catmull-Clark 细分曲面（纯 CPU，零依赖 ESM）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M22：三角形網格嘅 Catmull-Clark 細分曲面（純 CPU，零依賴 ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1366,14 +1366,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "desc": "CPU binned-SAH BVH + TLAS，节点布局与 GPU 一致，WGSL 堆栈遍历（零依赖 JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "desc": "CPU binned-SAH BVH + TLAS，節點佈局同 GPU 一致，WGSL 堆疊遍歷（零依賴 JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
@@ -1415,14 +1415,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M23：用 Ulichney void-and-cluster 生成可平铺蓝噪声抖动图块（纯 CPU，零依赖 ESM）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M23：用 Ulichney void-and-cluster 生成可平鋪藍噪聲抖動圖塊（純 CPU，零依賴 ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1464,14 +1464,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-atrous-denoiser",
-          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "desc": "路径追踪图像的保边 À-Trous 小波降噪器（WGSL compute；世界法线 + 线性深度 + albedo + 方差引导）。",
           "tags": [
             "WGSL"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-atrous-denoiser",
-          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "desc": "路徑追蹤影像嘅保邊 À-Trous 小波降噪器（WGSL compute；世界法線 + 線性深度 + albedo + 方差引導）。",
           "tags": [
             "WGSL"
           ]
@@ -1513,14 +1513,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "desc": "glTF 2.0 GLB 解析／写入 + OBJ／MTL 加载，支持纹理、动画、蒙皮、变形目标和 KHR 扩展（零依赖 JS）。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "desc": "glTF 2.0 GLB 解析／寫入 + OBJ／MTL 載入，支援紋理、動畫、蒙皮、變形目標同 KHR 擴充（零依賴 JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -1562,14 +1562,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "desc": "PrismRT——零依赖 WebGPU 混合光栅 + 路径追踪 3D 渲染库。",
           "tags": [
             "JavaScript"
           ]
         },
         "zh-TW": {
           "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "desc": "PrismRT——零依賴 WebGPU 混合光柵 + 路徑追蹤 3D 渲染庫。",
           "tags": [
             "JavaScript"
           ]
@@ -2180,14 +2180,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "claude-notify",
-          "desc": "claude-notify",
+          "desc": "Claude 完成任务时发出通知的小工具。",
           "tags": [
             "PowerShell"
           ]
         },
         "zh-TW": {
           "title": "claude-notify",
-          "desc": "claude-notify",
+          "desc": "Claude 完成任務時發出通知嘅小工具。",
           "tags": [
             "PowerShell"
           ]
@@ -2577,14 +2577,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "desc": "本地文件元数据检查和清理工具，支持 JPG、PNG、WebP 和 PDF；Python CLI + Tkinter GUI，不联网、无遥测。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "desc": "本地檔案元數據檢查同清理工具，支援 JPG、PNG、WebP 同 PDF；Python CLI + Tkinter GUI，唔連網、冇遙測。",
           "tags": [
             "Python"
           ]
@@ -2739,14 +2739,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "FileBox",
-          "desc": "FileBox",
+          "desc": "本地文件整理工具。",
           "tags": [
             "C#"
           ]
         },
         "zh-TW": {
           "title": "FileBox",
-          "desc": "FileBox",
+          "desc": "本地檔案整理工具。",
           "tags": [
             "C#"
           ]
@@ -3029,14 +3029,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "desc": "安全的 Windows 下载文件夹整理工具，Typer CLI + PySide6 GUI。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "desc": "安全嘅 Windows 下載資料夾整理工具，Typer CLI + PySide6 GUI。",
           "tags": [
             "Python"
           ]
@@ -3078,14 +3078,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "KeyVault",
-          "desc": "KeyVault",
+          "desc": "本地密钥保管工具。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "KeyVault",
-          "desc": "KeyVault",
+          "desc": "本地金鑰保管工具。",
           "tags": [
             "Python"
           ]
@@ -3127,14 +3127,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "LocalPicPress",
-          "desc": "LocalPicPress",
+          "desc": "本地图片压缩工具。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "LocalPicPress",
-          "desc": "LocalPicPress",
+          "desc": "本地圖片壓縮工具。",
           "tags": [
             "Python"
           ]
@@ -3353,14 +3353,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "desc": "Axima 工具包模块。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "desc": "Axima 工具包模組。",
           "tags": [
             "Python"
           ]
@@ -3402,14 +3402,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "desc": "Axima 规格文档模块。",
           "tags": [
             "Tool"
           ]
         },
         "zh-TW": {
           "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "desc": "Axima 規格文件模組。",
           "tags": [
             "Tool"
           ]
@@ -3451,14 +3451,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "desc": "Axima 演化／迭代模块。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "desc": "Axima 演化／迭代模組。",
           "tags": [
             "Python"
           ]
@@ -3500,14 +3500,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "desc": "Axima 记忆模块。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "desc": "Axima 記憶模組。",
           "tags": [
             "Python"
           ]
@@ -3549,14 +3549,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "desc": "Axima 通讯协议模块。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "desc": "Axima 通訊協議模組。",
           "tags": [
             "Python"
           ]
@@ -3598,14 +3598,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "desc": "Axima 性能基准测试模块。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "desc": "Axima 效能基準測試模組。",
           "tags": [
             "Python"
           ]
@@ -3647,14 +3647,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "desc": "Axima 安全防护模块。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "desc": "Axima 安全防護模組。",
           "tags": [
             "Python"
           ]
@@ -3696,14 +3696,14 @@ const DATA = {
       "i18n": {
         "zh-CN": {
           "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "desc": "Axima 映射模块。",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
           "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "desc": "Axima 映射模組。",
           "tags": [
             "Python"
           ]
