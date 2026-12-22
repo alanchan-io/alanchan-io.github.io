@@ -442,3 +442,9 @@ footer{border-top:1px solid var(--border);padding-top:30px;margin-top:60px;
 /* 粒子画布默认隐藏（Canvas 2D 每帧绘制也占 GPU）；需要时用 ?particles=1 开启 */
 .particle-canvas{display:none}
 body.show-particles .particle-canvas{display:block}
+
+/* article code blocks: scroll inside the box instead of overflowing the page */
+.detail-body pre{overflow-x:auto;max-width:100%;padding:14px 16px;border-radius:12px;background:rgba(10,14,35,.55);border:1px solid rgba(255,255,255,.08);font-size:13.5px;line-height:1.6}
+.detail-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.detail-body p code{padding:1px 6px;border-radius:6px;background:rgba(255,255,255,.08);font-size:.92em;word-break:break-word}
+.detail-body{overflow-wrap:break-word}
