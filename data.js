@@ -3893,7 +3893,7 @@ const DATA = {
   "detail": "articles/ai-agent-projects.html",
   "i18n": {
     "zh-TW": {
-      "title": "點用 AI agent 做項目唔好失控：實用守則",
+      "title": "如何使用 AI agent 做項目而不失控：實用守則",
       "excerpt": "拆細任務、講清限制、Git 做安全網、自己驗證：用 AI 幫手寫 code 而唔失控嘅守則。",
       "content": "<p>完整內容見文章頁。</p>"
     },
@@ -3937,7 +3937,7 @@ const DATA = {
     "detail": "articles/about-alan-chan.html",
     "i18n": {
       "zh-TW": {
-        "title": "開源小工具點樣開始：由一個細問題做起",
+        "title": "開源小工具如何開始：從一個小問題做起",
         "excerpt": "由一個細問題開始做本地優先小工具、學習項目同 AI/WebGPU 實驗嘅筆記。",
         "content": "<p>完整內容見文章頁。</p>",
       "ja": {"title": "GitとGitHubの活用法：初心者向け実践ガイド", "excerpt": "GitとGitHubの活用法：初心者向け実践ガイド", "content": "<p></p>"},
@@ -3968,7 +3968,7 @@ const DATA = {
     "detail": "articles/webgpu-notes.html",
     "i18n": {
       "zh-TW": {
-        "title": "WebGPU 入門筆記：瀏覽器入面嘅即時圖形",
+        "title": "WebGPU 入門筆記：瀏覽器中的即時圖形",
         "excerpt": "WGSL、compute shader 同瀏覽器即時圖形嘅基礎概念筆記。",
         "content": "<p>完整內容見文章頁。</p>"
       },
@@ -3993,7 +3993,7 @@ const DATA = {
     "detail": "articles/what-is-axima.html",
     "i18n": {
       "zh-TW": {
-        "title": "Axima 係乜？上下文壓縮、AI agent 同 WebGPU 實驗",
+        "title": "Axima 是什麼？上下文壓縮、AI agent 與 WebGPU 實驗",
         "excerpt": "Axima 係上下文壓縮、AI agent 同 PrismRT WebGPU 渲染嘅實驗，只係我眾多項目其中一個。",
         "content": "<p>完整內容見文章頁。</p>"
       },
