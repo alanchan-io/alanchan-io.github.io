@@ -2823,7 +2823,7 @@ const DATA = {
           ]
         },
         "ko": {
-          "title": "区网快传 File Transfer",
+          "title": "LAN Quick Share",
           "desc": "같은 Wi-Fi에서 PC 간에 글자와 파일을 주고받습니다. 로그인도 클라우드도 필요 없습니다. 모바일 브라우저로 주소를 열어 업로드·수신할 수 있고, UDP 검색·수동 IP·드래그 앤 드롭·기록 기능을 갖췄습니다.",
           "tags": [
             "Python",
