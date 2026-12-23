@@ -365,14 +365,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-flux",
-          "desc": "Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)",
+          "desc": "검증 가능한 제로 모델 컨텍스트 압축 — Compact-Bench 공식 데이터 기본 설정에서 세부 정보 63.1% 유지 실측 (5888/9330, 재현 가능)",
           "tags": [
             "HTML"
           ]
         },
         "es": {
           "title": "axima-agent-flux",
-          "desc": "Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)",
+          "desc": "Compresión de contexto sin modelo verificable — 63.1% de retención de detalles en Compact-Bench con la configuración predeterminada (medido 5888/9330, reproducible)",
           "tags": [
             "HTML"
           ]
@@ -393,14 +393,14 @@ const DATA = {
         },
         "zh-TW": {
           "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "desc": "Axima 系列綜合入口 — 可驗證上下文壓縮技術棧與 Agent 生態",
           "tags": [
             "Tool"
           ]
         },
         "ja": {
           "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "desc": "Axima シリーズの総合入口 — 検証可能なコンテキスト圧縮技術スタックと Agent エコシステム",
           "tags": [
             "Tool"
           ]
@@ -414,14 +414,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "desc": "Axima 시리즈 종합 입구 — 검증 가능한 컨텍스트 압축 기술 스택과 Agent 생태계",
           "tags": [
             "Tool"
           ]
         },
         "es": {
           "title": "Axima",
-          "desc": "Axima 系列综合入口 — 可验证上下文压缩技术栈与 Agent 生态 / Umbrella repo for the Axima verifiable compression stack",
+          "desc": "Entrada general de la serie Axima — pila de compresión de contexto verificable y ecosistema de agentes",
           "tags": [
             "Tool"
           ]
@@ -449,7 +449,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-Agent",
-          "desc": "Axima-Agent",
+          "desc": "Axima AI エージェントのコアモジュール",
           "tags": [
             "Python"
           ]
@@ -463,14 +463,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-Agent",
-          "desc": "Axima-Agent",
+          "desc": "Axima AI 에이전트 핵심 모듈",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-Agent",
-          "desc": "Axima-Agent",
+          "desc": "Módulo principal del agente de IA de Axima",
           "tags": [
             "Python"
           ]
@@ -498,7 +498,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
+          "desc": "RGBA8 テクスチャアトラス：shelf パッキング、CPU mip チェーン、手動 4-tap バイリニア WGSL サンプリング（依存なし JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
@@ -512,14 +512,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
+          "desc": "RGBA8 텍스처 아틀라스: shelf 패킹, CPU mip 체인, 수동 4-tap 바이리니어 WGSL 샘플링 (의존성 없는 JS + WGSL).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
+          "desc": "Atlas de texturas RGBA8: empaquetado shelf, cadena mip en CPU y muestreo WGSL bilineal manual de 4 taps (JS + WGSL sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -547,7 +547,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
+          "desc": "PrismRT M18：プログレッシブ・パストレーシングの時間的再投影（履歴 UBO、ワールド座標再投影、深度棄却、ヒューリスティック合成、WGSL + JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -561,14 +561,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
+          "desc": "PrismRT M18: 프로그레시브 패스 트레이싱의 시간적 재투영 (히스토리 UBO, 월드 좌표 재투영, 깊이 거부, 휴리스틱 블렌드, WGSL + JS).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
+          "desc": "PrismRT M18: reproyección temporal para trazado de caminos progresivo (UBO de historial, reproyección en coordenadas del mundo, rechazo por profundidad, mezcla heurística, WGSL + JS).",
           "tags": [
             "JavaScript"
           ]
@@ -596,7 +596,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-single-file-bundler",
-          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
+          "desc": "WebGPU ES モジュールアプリ向け依存なし単一ファイルバンドラ：import グラフのトポロジカルソート、WGSL インライン化、単体 HTML 出力。",
           "tags": [
             "JavaScript"
           ]
@@ -610,14 +610,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-single-file-bundler",
-          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
+          "desc": "WebGPU ES 모듈 앱용 의존성 없는 단일 파일 번들러: import 그래프 위상 정렬, WGSL 인라인, 독립 HTML 출력.",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-single-file-bundler",
-          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
+          "desc": "Empaquetador de archivo único sin dependencias para apps WebGPU con módulos ES: orden topológico del grafo de imports, WGSL en línea, HTML independiente.",
           "tags": [
             "JavaScript"
           ]
@@ -645,7 +645,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-scene-tools",
-          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
+          "desc": "シーングラフ・ツールキット：レイキャスト（BVH キャッシュ）、視錐台カリング、衝突判定（AABB／球／カプセル）、距離 LOD、OrbitControls（依存なし JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -659,14 +659,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-scene-tools",
-          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
+          "desc": "씬 그래프 툴킷: 레이캐스트(BVH 캐시), 절두체 컬링, 충돌(AABB/구/캡슐), 거리 LOD, OrbitControls (의존성 없는 JS).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-scene-tools",
-          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
+          "desc": "Kit de grafo de escena: raycasting (caché BVH), culling de frustum, colisiones (AABB/esfera/cápsula), LOD por distancia y OrbitControls (JS sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -694,7 +694,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
+          "desc": "Uber PBR マテリアルシステム + 13 種のプロシージャル・マイクロテクスチャ WGSL シェーダ + 3D ノイズボリューム + 風化パラメータ（依存なし JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
@@ -708,14 +708,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
+          "desc": "Uber PBR 머티리얼 시스템 + 13가지 프로시저럴 마이크로 텍스처 WGSL 셰이더 + 3D 노이즈 볼륨 + 풍화 파라미터 (의존성 없는 JS + WGSL).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
+          "desc": "Sistema de materiales Uber PBR + 13 shaders WGSL de microtexturas procedurales + volumen de ruido 3D + parámetros de envejecimiento (JS + WGSL sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -743,7 +743,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-procedural-geometry",
-          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
+          "desc": "WebGPU シーン向けパラメトリック形状生成：面取りボックス、旋盤、スイープ／チューブ、穴付き面取り押し出し、地形、曲率・接線ツール（依存なし JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -757,14 +757,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-procedural-geometry",
-          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
+          "desc": "WebGPU 씬용 파라메트릭 지오메트리 생성기: 베벨 박스, 선반, 스윕/튜브, 구멍 있는 베벨 돌출, 지형, 곡률·접선 도구 (의존성 없는 JS).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-procedural-geometry",
-          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
+          "desc": "Generadores de geometría paramétrica para escenas WebGPU: caja biselada, torno, barrido/tubo, extrusión biselada con agujeros, terreno, utilidades de curvatura y tangentes (JS sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -792,7 +792,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-procedural-builders",
-          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
+          "desc": "プロシージャル・シーンビルダー：建築（東屋／階段／窓／壁）、植物（木／桜／葉）、東アジア（塔／鳥居／橋）、都市（高層ビル／街灯）、山の景観（依存なし JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -806,14 +806,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-procedural-builders",
-          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
+          "desc": "프로시저럴 씬 빌더: 건축(정자/계단/창문/벽), 식물(나무/벚꽃/잎), 동아시아(탑/도리이/다리), 도시(고층 건물/가로등), 산 풍경 (의존성 없는 JS).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-procedural-builders",
-          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
+          "desc": "Constructores procedurales de escenas: arquitectura (pabellón/escaleras/ventanas/muros), botánica (árboles/sakura/hojas), Asia oriental (pagoda/torii/puente), ciudad (torres/farolas), paisaje montañoso (JS sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -841,7 +841,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-postfx",
-          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
+          "desc": "統一ポストプロセス WGSL：AgX／Khronos PBR Neutral トーンマッピング + sRGB、ソフトニー bloom（分離ガウス）、スクリーンスペース・レンズフレア。",
           "tags": [
             "WGSL"
           ]
@@ -855,14 +855,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-postfx",
-          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
+          "desc": "통합 후처리 WGSL: AgX/Khronos PBR Neutral 톤 매핑 + sRGB, 소프트 니 bloom(분리 가우스), 스크린 공간 렌즈 플레어.",
           "tags": [
             "WGSL"
           ]
         },
         "es": {
           "title": "axima-rt-postfx",
-          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
+          "desc": "Postprocesado WGSL unificado: mapeo de tonos AgX / Khronos PBR Neutral + sRGB, bloom de rodilla suave (gaussiano separable), destello de lente en espacio de pantalla.",
           "tags": [
             "WGSL"
           ]
@@ -890,7 +890,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-pathtracer",
-          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "desc": "プログレッシブ WebGPU compute パストレーサ：Uber BSDF、NEE+MIS、解析的空と太陽円盤、薄レンズ被写界深度（WGSL + 依存なし JS）。",
           "tags": [
             "WGSL"
           ]
@@ -904,14 +904,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-pathtracer",
-          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "desc": "프로그레시브 WebGPU compute 패스 트레이서: Uber BSDF, NEE+MIS, 해석적 하늘과 태양 원반, 얇은 렌즈 피사계 심도 (WGSL + 의존성 없는 JS).",
           "tags": [
             "WGSL"
           ]
         },
         "es": {
           "title": "axima-rt-pathtracer",
-          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
+          "desc": "Trazador de caminos progresivo con compute de WebGPU: Uber BSDF, NEE+MIS, cielo analítico y disco solar, profundidad de campo de lente delgada (WGSL + JS sin dependencias).",
           "tags": [
             "WGSL"
           ]
@@ -939,7 +939,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "desc": "PrismRT M21：電力加重 Light CDF、O(log n) 二分探索選択、最大 256 個の解析ライト（WGSL + JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -953,14 +953,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "desc": "PrismRT M21: 전력 가중 Light CDF, O(log n) 이진 탐색 선택, 최대 256개의 해석적 라이트 (WGSL + JS).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
+          "desc": "PrismRT M21: CDF de luces ponderada por potencia, selección por búsqueda binaria O(log n), hasta 256 luces analíticas (WGSL + JS).",
           "tags": [
             "JavaScript"
           ]
@@ -988,7 +988,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-ibl-prefilter",
-          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "desc": "正距円筒 GGX スペキュラ・プリフィルタ（マルチ mip）+ 解析的空からのコサイン放射照度（WGSL compute、依存なし）。",
           "tags": [
             "WGSL"
           ]
@@ -1002,14 +1002,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-ibl-prefilter",
-          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "desc": "정거원통 GGX 스페큘러 프리필터(멀티 mip) + 해석적 하늘의 코사인 복사조도 (WGSL compute, 의존성 없음).",
           "tags": [
             "WGSL"
           ]
         },
         "es": {
           "title": "axima-rt-ibl-prefilter",
-          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
+          "desc": "Prefiltro especular GGX equirrectangular (multi-mip) + irradiancia coseno desde cielo analítico (compute WGSL, sin dependencias).",
           "tags": [
             "WGSL"
           ]
@@ -1037,7 +1037,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "desc": "GPU インスタンシング前方 WebGPU レンダラ：シャドウマップ（PCF）、スポット透視シャドウ、SSAO、視錐台カリング、MSAA HDR、共有 Uber BSDF。",
           "tags": [
             "WGSL"
           ]
@@ -1051,14 +1051,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "desc": "GPU 인스턴싱 포워드 WebGPU 렌더러: 섀도우 맵(PCF), 스포트 원근 그림자, SSAO, 절두체 컬링, MSAA HDR, 공유 Uber BSDF.",
           "tags": [
             "WGSL"
           ]
         },
         "es": {
           "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
+          "desc": "Renderizador WebGPU forward con instancing en GPU: mapas de sombras (PCF), sombras de foco en perspectiva, SSAO, culling de frustum, MSAA HDR, Uber BSDF compartido.",
           "tags": [
             "WGSL"
           ]
@@ -1086,7 +1086,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "desc": "PrismRT M17：パストレーシング向けノイズ変調の不均一フォグ（3D ノイズ密度、数値透過率、自由行程反転、WGSL）。",
           "tags": [
             "WGSL"
           ]
@@ -1100,14 +1100,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "desc": "PrismRT M17: 패스 트레이싱용 노이즈 변조 비균질 안개 (3D 노이즈 밀도, 수치 투과율, 자유 비행 역산, WGSL).",
           "tags": [
             "WGSL"
           ]
         },
         "es": {
           "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
+          "desc": "PrismRT M17: niebla heterogénea modulada por ruido para trazado de caminos (densidad de ruido 3D, transmitancia numérica e inversión de vuelo libre, WGSL).",
           "tags": [
             "WGSL"
           ]
@@ -1135,7 +1135,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "desc": "PrismRT M16：Radiance .hdr（RGBE）デコーダ + 半精度浮動小数点変換、WebGPU HDRI 空／IBL 用（依存なし ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1149,14 +1149,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "desc": "PrismRT M16: Radiance .hdr(RGBE) 디코더 + 반정밀도 변환, WebGPU HDRI 하늘/IBL용 (의존성 없는 ESM).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
+          "desc": "PrismRT M16: decodificador Radiance .hdr (RGBE) + conversión a media precisión para cielo HDRI/IBL en WebGPU (ESM sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -1184,7 +1184,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "desc": "PrismRT GPU メモリレイアウト契約：バイト正確な CPU／WGSL 構造体ストライド、オフセット、BufferWriter、バッファレジストリ（依存なし ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1198,14 +1198,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "desc": "PrismRT GPU 메모리 레이아웃 계약: 바이트 정확한 CPU/WGSL 구조체 스트라이드, 오프셋, BufferWriter, 버퍼 레지스트리 (의존성 없는 ESM).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
+          "desc": "Contrato de diseño de memoria GPU de PrismRT: strides de estructuras CPU/WGSL exactos al byte, offsets, BufferWriter y registro de buffers (ESM sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -1233,7 +1233,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M24：FFT 海洋波高さ場（Phillips スペクトル + radix-2 二次元逆 FFT、純 CPU、依存なし ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1247,14 +1247,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M24: FFT 해양 파도 높이 필드 (Phillips 스펙트럼 + radix-2 2D 역 FFT, 순수 CPU, 의존성 없는 ESM).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M24: campo de altura de olas oceánicas por FFT (espectro de Phillips + FFT inversa 2D radix-2, CPU puro, ESM sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -1282,7 +1282,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "desc": "PrismRT M20：デュアルモード・テクスチャ読み込み——同じシーンが開発時は外部画像、単一ファイルビルド時は data URI 内嵌（ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1296,14 +1296,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "desc": "PrismRT M20: 듀얼 모드 텍스처 로딩 — 같은 씬이 개발 시 외부 이미지, 단일 파일 빌드 시 data URI 내장 (ESM).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
+          "desc": "PrismRT M20: carga de texturas en modo dual — la misma escena carga imágenes externas en desarrollo y data URI integrados en compilaciones de un solo archivo (ESM).",
           "tags": [
             "JavaScript"
           ]
@@ -1331,7 +1331,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M22：三角形メッシュの Catmull-Clark 細分割曲面（純 CPU、依存なし ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1345,14 +1345,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M22: 삼각형 메시의 Catmull-Clark 세분화 곡면 (순수 CPU, 의존성 없는 ESM).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M22: superficie de subdivisión Catmull-Clark para mallas de triángulos (CPU puro, ESM sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -1380,7 +1380,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "desc": "CPU binned-SAH BVH + TLAS、GPU と一致するノードレイアウト、WGSL スタック走査（依存なし JS + WGSL）。",
           "tags": [
             "JavaScript"
           ]
@@ -1394,14 +1394,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "desc": "CPU binned-SAH BVH + TLAS, GPU와 동일한 노드 레이아웃, WGSL 스택 순회 (의존성 없는 JS + WGSL).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
+          "desc": "BVH binned-SAH en CPU + TLAS, diseño de nodos idéntico al de GPU, recorrido con pila en WGSL (JS + WGSL sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -1429,7 +1429,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M23：Ulichney void-and-cluster によるタイル可能なブルーノイズ・ディザタイル生成（純 CPU、依存なし ESM）。",
           "tags": [
             "JavaScript"
           ]
@@ -1443,14 +1443,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M23: Ulichney void-and-cluster로 타일링 가능한 블루 노이즈 디더 타일 생성 (순수 CPU, 의존성 없는 ESM).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
+          "desc": "PrismRT M23: mosaicos de dithering de ruido azul repetibles mediante Ulichney void-and-cluster (CPU puro, ESM sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -1478,7 +1478,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-atrous-denoiser",
-          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "desc": "パストレーシング画像向けエッジ保持 À-Trous ウェーブレット・デノイザ（WGSL compute；ワールド法線 + 線形深度 + albedo + 分散ガイド）。",
           "tags": [
             "WGSL"
           ]
@@ -1492,14 +1492,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-atrous-denoiser",
-          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "desc": "패스 트레이싱 이미지용 에지 보존 À-Trous 웨이블릿 디노이저 (WGSL compute; 월드 노멀 + 선형 깊이 + albedo + 분산 가이드).",
           "tags": [
             "WGSL"
           ]
         },
         "es": {
           "title": "axima-rt-atrous-denoiser",
-          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
+          "desc": "Reductor de ruido wavelet À-Trous que preserva bordes para imágenes de trazado de caminos (compute WGSL; normal del mundo + profundidad lineal + albedo + guía de varianza).",
           "tags": [
             "WGSL"
           ]
@@ -1527,7 +1527,7 @@ const DATA = {
         },
         "ja": {
           "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "desc": "glTF 2.0 GLB パーサ／ライタ + OBJ／MTL ローダ、テクスチャ、アニメーション、スキニング、モーフターゲット、KHR 拡張対応（依存なし JS）。",
           "tags": [
             "JavaScript"
           ]
@@ -1541,14 +1541,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "desc": "glTF 2.0 GLB 파서/라이터 + OBJ/MTL 로더, 텍스처·애니메이션·스키닝·모프 타깃·KHR 확장 지원 (의존성 없는 JS).",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
+          "desc": "Analizador/escritor GLB de glTF 2.0 + cargador OBJ/MTL con texturas, animaciones, skinning, morph targets y extensiones KHR (JS sin dependencias).",
           "tags": [
             "JavaScript"
           ]
@@ -1576,7 +1576,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "desc": "PrismRT——依存なし WebGPU ハイブリッド・ラスタ + パストレーシング 3D レンダリングライブラリ。",
           "tags": [
             "JavaScript"
           ]
@@ -1590,14 +1590,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "desc": "PrismRT — 의존성 없는 WebGPU 하이브리드 래스터 + 패스 트레이싱 3D 렌더링 라이브러리.",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "Axima-RT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "desc": "PrismRT — biblioteca de renderizado 3D WebGPU híbrida ráster + trazado de caminos, sin dependencias.",
           "tags": [
             "JavaScript"
           ]
@@ -1639,14 +1639,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-spec",
-          "desc": "Cross-language specification — docs only, zero code, defining the behavioral contract of the Axima series",
+          "desc": "언어 간 사양서 — 문서만, 코드 없음, Axima 시리즈의 행동 계약 정의",
           "tags": [
             "Tool"
           ]
         },
         "es": {
           "title": "axima-agent-spec",
-          "desc": "Cross-language specification — docs only, zero code, defining the behavioral contract of the Axima series",
+          "desc": "Especificación entre lenguajes — solo documentación, sin código, que define el contrato de comportamiento de la serie Axima",
           "tags": [
             "Tool"
           ]
@@ -1667,14 +1667,14 @@ const DATA = {
         },
         "zh-TW": {
           "title": "axima-agent-bench",
-          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "desc": "可重放軌跡評測 — Token/正確率基準，證明壓縮真的有效",
           "tags": [
             "Python"
           ]
         },
         "ja": {
           "title": "axima-agent-bench",
-          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "desc": "再生可能な軌跡評価 — Token／正確率ベンチマーク、圧縮が本当に効くことを示す",
           "tags": [
             "Python"
           ]
@@ -1688,14 +1688,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-bench",
-          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "desc": "재생 가능한 궤적 평가 — Token/정확도 벤치마크, 압축이 실제로 효과 있음을 보여줌",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "axima-agent-bench",
-          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
+          "desc": "Evaluación de trayectorias reproducibles — referencia de tokens/precisión que muestra que la compresión funciona de verdad",
           "tags": [
             "Python"
           ]
@@ -1716,14 +1716,14 @@ const DATA = {
         },
         "zh-TW": {
           "title": "axima-agent-guard",
-          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "desc": "隔離、安全與容錯層 — 路徑沙箱、命令黑名單、權限確認、白名單",
           "tags": [
             "Python"
           ]
         },
         "ja": {
           "title": "axima-agent-guard",
-          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "desc": "隔離・安全・フォールトトレランス層 — パスサンドボックス、コマンドブラックリスト、権限確認、ホワイトリスト",
           "tags": [
             "Python"
           ]
@@ -1737,14 +1737,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-guard",
-          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "desc": "격리·안전·내결함성 계층 — 경로 샌드박스, 명령 블랙리스트, 권한 확인, 화이트리스트",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "axima-agent-guard",
-          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
+          "desc": "Capa de aislamiento, seguridad y tolerancia a fallos — sandbox de rutas, lista negra de comandos, confirmación de permisos, lista blanca",
           "tags": [
             "Python"
           ]
@@ -1765,14 +1765,14 @@ const DATA = {
         },
         "zh-TW": {
           "title": "axima-agent-map",
-          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "desc": "代碼理解層 — 讓 Agent 看懂代碼結構與依賴關係",
           "tags": [
             "Python"
           ]
         },
         "ja": {
           "title": "axima-agent-map",
-          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "desc": "コード理解層 — Agent がコード構造と依存関係を理解できるようにする",
           "tags": [
             "Python"
           ]
@@ -1786,14 +1786,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-map",
-          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "desc": "코드 이해 계층 — Agent가 코드 구조와 의존 관계를 이해하도록 도움",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "axima-agent-map",
-          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
+          "desc": "Capa de comprensión de código — ayuda al agente a entender la estructura y las dependencias del código",
           "tags": [
             "Python"
           ]
@@ -1814,14 +1814,14 @@ const DATA = {
         },
         "zh-TW": {
           "title": "axima-agent-evolve",
-          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "desc": "AI 自動進化與 Skill 自創建 — 從成功軌跡沉澱可重用技能",
           "tags": [
             "Python"
           ]
         },
         "ja": {
           "title": "axima-agent-evolve",
-          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "desc": "AI 自動進化と Skill 自己作成 — 成功軌跡から再利用可能なスキルを蓄積",
           "tags": [
             "Python"
           ]
@@ -1835,14 +1835,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-evolve",
-          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "desc": "AI 자동 진화와 Skill 자체 생성 — 성공 궤적에서 재사용 가능한 스킬 축적",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "axima-agent-evolve",
-          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
+          "desc": "Autoevolución de IA y creación propia de Skills — acumula habilidades reutilizables desde trayectorias exitosas",
           "tags": [
             "Python"
           ]
@@ -1863,14 +1863,14 @@ const DATA = {
         },
         "zh-TW": {
           "title": "axima-agent-kit",
-          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "desc": "通用工具與 MCP 插槽 — 工具註冊表、SSRF 防護、並發調度",
           "tags": [
             "Python"
           ]
         },
         "ja": {
           "title": "axima-agent-kit",
-          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "desc": "汎用ツールと MCP スロット — ツールレジストリ、SSRF 防護、並行スケジューリング",
           "tags": [
             "Python"
           ]
@@ -1884,14 +1884,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-kit",
-          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "desc": "범용 도구와 MCP 슬롯 — 도구 레지스트리, SSRF 방어, 동시성 스케줄링",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "axima-agent-kit",
-          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
+          "desc": "Herramientas generales y ranuras MCP — registro de herramientas, protección SSRF, planificación concurrente",
           "tags": [
             "Python"
           ]
@@ -1912,14 +1912,14 @@ const DATA = {
         },
         "zh-TW": {
           "title": "axima-agent-mem",
-          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "desc": "跨項目長期記憶庫 — 語義搜索、分層記憶、持久化為 JSON",
           "tags": [
             "Python"
           ]
         },
         "ja": {
           "title": "axima-agent-mem",
-          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "desc": "プロジェクト横断の長期記憶庫 — 意味検索、階層記憶、JSON への永続化",
           "tags": [
             "Python"
           ]
@@ -1933,14 +1933,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-mem",
-          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "desc": "프로젝트 간 장기 기억 저장소 — 의미 검색, 계층 기억, JSON 영속화",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "axima-agent-mem",
-          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
+          "desc": "Memoria a largo plazo entre proyectos — búsqueda semántica, memoria por capas, persistencia en JSON",
           "tags": [
             "Python"
           ]
@@ -1961,14 +1961,14 @@ const DATA = {
         },
         "zh-TW": {
           "title": "axima-agent-wire",
-          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "desc": "模型 API 統一封裝 — 格式差異、串流解析、超時重試、速率限制",
           "tags": [
             "Python"
           ]
         },
         "ja": {
           "title": "axima-agent-wire",
-          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "desc": "モデル API 統一ラッパー — 形式差異、ストリーミング解析、タイムアウト再試行、レート制限",
           "tags": [
             "Python"
           ]
@@ -1982,14 +1982,14 @@ const DATA = {
         },
         "ko": {
           "title": "axima-agent-wire",
-          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "desc": "모델 API 통합 래퍼 — 형식 차이, 스트리밍 파싱, 타임아웃 재시도, 속도 제한",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "axima-agent-wire",
-          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
+          "desc": "Envoltura unificada de API de modelos — diferencias de formato, análisis en streaming, reintentos por timeout, límites de velocidad",
           "tags": [
             "Python"
           ]
@@ -2095,14 +2095,14 @@ const DATA = {
         },
         "ko": {
           "title": "kotoba-dojo",
-          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "desc": "일본어 단어 연습 도구: 한자에 후리가나, 4지선다, 간격 반복, 단어장, 오프라인 사용 가능한 모바일 웹 버전 포함",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "kotoba-dojo",
-          "desc": "Japanese Kanji Practice Tool: Kanji with Reading, Multiple Choice (4 options), Interval Repetition, Vocabulary List, includes a mobile web version for offline use",
+          "desc": "Herramienta de práctica de vocabulario japonés: kanji con furigana, opción múltiple de 4, repetición espaciada, lista de vocabulario, con versión web móvil sin conexión",
           "tags": [
             "Python"
           ]
@@ -2194,7 +2194,7 @@ const DATA = {
         },
         "ja": {
           "title": "claude-notify",
-          "desc": "claude-notify",
+          "desc": "Claude がタスクを完了したときに通知する小さなツール。",
           "tags": [
             "PowerShell"
           ]
@@ -2208,14 +2208,14 @@ const DATA = {
         },
         "ko": {
           "title": "claude-notify",
-          "desc": "claude-notify",
+          "desc": "Claude가 작업을 완료하면 알림을 보내는 작은 도구.",
           "tags": [
             "PowerShell"
           ]
         },
         "es": {
           "title": "claude-notify",
-          "desc": "claude-notify",
+          "desc": "Pequeña herramienta que avisa cuando Claude termina una tarea.",
           "tags": [
             "PowerShell"
           ]
@@ -2257,14 +2257,14 @@ const DATA = {
         },
         "ko": {
           "title": "bitstudy",
-          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
+          "desc": "비트서재 BitStudy — 열린 정보기술 전자책 도서관: Python 입문/심화, 4개 언어(번체·간체·영어·일본어), L1–L4.",
           "tags": [
             "Astro"
           ]
         },
         "es": {
           "title": "bitstudy",
-          "desc": "BitStudy — An open information technology e-book library: Python: Introduction / Advanced, four languages (Traditional Chinese, Simplified Chinese, English, Japanese), L1–L4.",
+          "desc": "BitStudy — biblioteca abierta de libros electrónicos de tecnología de la información: Python introductorio/avanzado, cuatro idiomas (chino tradicional, chino simplificado, inglés, japonés), L1–L4.",
           "tags": [
             "Astro"
           ]
@@ -2556,14 +2556,14 @@ const DATA = {
         },
         "ko": {
           "title": "ModelWorkbench",
-          "desc": "Train a small character-level GPT from scratch with a polished GUI.",
+          "desc": "깔끔한 GUI로 작은 문자 단위 GPT를 처음부터 훈련합니다.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "ModelWorkbench",
-          "desc": "Train a small character-level GPT from scratch with a polished GUI.",
+          "desc": "Entrena desde cero un GPT pequeño a nivel de caracteres con una GUI cuidada.",
           "tags": [
             "Python"
           ]
@@ -2591,7 +2591,7 @@ const DATA = {
         },
         "ja": {
           "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "desc": "ローカルファイルのメタデータ検査・クリーニングツール、JPG・PNG・WebP・PDF 対応；Python CLI + Tkinter GUI、ネットワーク接続なし、テレメトリなし。",
           "tags": [
             "Python"
           ]
@@ -2605,14 +2605,14 @@ const DATA = {
         },
         "ko": {
           "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "desc": "로컬 파일 메타데이터 검사·정리 도구, JPG·PNG·WebP·PDF 지원; Python CLI + Tkinter GUI, 네트워크 없음, 텔레메트리 없음.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "LocalMetaClean",
-          "desc": "Local-only metadata inspector and cleaner for JPG, PNG, WebP and PDF files. Python CLI + Tkinter GUI; no network access, no telemetry.",
+          "desc": "Herramienta local de inspección y limpieza de metadatos para JPG, PNG, WebP y PDF; CLI en Python + GUI Tkinter, sin red ni telemetría.",
           "tags": [
             "Python"
           ]
@@ -2718,14 +2718,14 @@ const DATA = {
         },
         "ko": {
           "title": "GestureOS",
-          "desc": "GestureOS - local gesture control with custom models",
+          "desc": "GestureOS - 커스텀 모델을 이용한 로컬 제스처 제어",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "GestureOS",
-          "desc": "GestureOS - local gesture control with custom models",
+          "desc": "GestureOS - control por gestos local con modelos personalizados",
           "tags": [
             "Python"
           ]
@@ -2753,7 +2753,7 @@ const DATA = {
         },
         "ja": {
           "title": "FileBox",
-          "desc": "FileBox",
+          "desc": "ローカルファイル整理ツール。",
           "tags": [
             "C#"
           ]
@@ -2767,14 +2767,14 @@ const DATA = {
         },
         "ko": {
           "title": "FileBox",
-          "desc": "FileBox",
+          "desc": "로컬 파일 정리 도구.",
           "tags": [
             "C#"
           ]
         },
         "es": {
           "title": "FileBox",
-          "desc": "FileBox",
+          "desc": "Herramienta local de organización de archivos.",
           "tags": [
             "C#"
           ]
@@ -2880,14 +2880,14 @@ const DATA = {
         },
         "ko": {
           "title": "CustomTrigger",
-          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
+          "desc": "반복 작업을 대체하는 로컬 자동화 규칙을 만듭니다; 완전히 기기에서 실행되며 네트워크가 필요 없습니다.",
           "tags": [
             "C#"
           ]
         },
         "es": {
           "title": "CustomTrigger",
-          "desc": "Build local automation rules to replace repetitive actions; runs entirely on-device with no network access.",
+          "desc": "Crea reglas de automatización locales para sustituir acciones repetitivas; funciona totalmente en el dispositivo, sin red.",
           "tags": [
             "C#"
           ]
@@ -3043,7 +3043,7 @@ const DATA = {
         },
         "ja": {
           "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "desc": "安全な Windows ダウンロードフォルダ整理ツール、Typer CLI + PySide6 GUI。",
           "tags": [
             "Python"
           ]
@@ -3057,14 +3057,14 @@ const DATA = {
         },
         "ko": {
           "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "desc": "안전한 Windows 다운로드 폴더 정리 도구, Typer CLI + PySide6 GUI.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "downloads-organizer",
-          "desc": "Safe Windows Downloads folder organizer with Typer CLI and PySide6 GUI",
+          "desc": "Organizador seguro de la carpeta Descargas de Windows con CLI Typer y GUI PySide6.",
           "tags": [
             "Python"
           ]
@@ -3092,7 +3092,7 @@ const DATA = {
         },
         "ja": {
           "title": "KeyVault",
-          "desc": "KeyVault",
+          "desc": "ローカル鍵保管ツール。",
           "tags": [
             "Python"
           ]
@@ -3106,14 +3106,14 @@ const DATA = {
         },
         "ko": {
           "title": "KeyVault",
-          "desc": "KeyVault",
+          "desc": "로컬 키 보관 도구.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "KeyVault",
-          "desc": "KeyVault",
+          "desc": "Herramienta local de custodia de claves.",
           "tags": [
             "Python"
           ]
@@ -3141,7 +3141,7 @@ const DATA = {
         },
         "ja": {
           "title": "LocalPicPress",
-          "desc": "LocalPicPress",
+          "desc": "ローカル画像圧縮ツール。",
           "tags": [
             "Python"
           ]
@@ -3155,14 +3155,14 @@ const DATA = {
         },
         "ko": {
           "title": "LocalPicPress",
-          "desc": "LocalPicPress",
+          "desc": "로컬 이미지 압축 도구.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "LocalPicPress",
-          "desc": "LocalPicPress",
+          "desc": "Herramienta local de compresión de imágenes.",
           "tags": [
             "Python"
           ]
@@ -3332,14 +3332,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-Flux",
-          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "desc": "AI 에이전트용 검증 가능한 제로 모델 컨텍스트 압축. Compact-Bench 공식 데이터(9330개 원자)에서 세부 정보 유지율 81.6%.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-Flux",
-          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "desc": "Compresión de contexto sin modelo verificable para agentes de IA. 81.6% de retención de detalles en los datos oficiales de Compact-Bench (9330 átomos).",
           "tags": [
             "Python"
           ]
@@ -3367,7 +3367,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "desc": "Axima ツールキットモジュール。",
           "tags": [
             "Python"
           ]
@@ -3381,14 +3381,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "desc": "Axima 툴킷 모듈.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-KIT",
-          "desc": "Axima-KIT",
+          "desc": "Módulo de herramientas de Axima.",
           "tags": [
             "Python"
           ]
@@ -3416,7 +3416,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "desc": "Axima 仕様ドキュメントモジュール。",
           "tags": [
             "Tool"
           ]
@@ -3430,14 +3430,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "desc": "Axima 사양 문서 모듈.",
           "tags": [
             "Tool"
           ]
         },
         "es": {
           "title": "Axima-SPEC",
-          "desc": "Axima-SPEC",
+          "desc": "Módulo de documentación de especificaciones de Axima.",
           "tags": [
             "Tool"
           ]
@@ -3465,7 +3465,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "desc": "Axima 進化／反復モジュール。",
           "tags": [
             "Python"
           ]
@@ -3479,14 +3479,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "desc": "Axima 진화/반복 모듈.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-EVOLVE",
-          "desc": "Axima-EVOLVE",
+          "desc": "Módulo de evolución/iteración de Axima.",
           "tags": [
             "Python"
           ]
@@ -3514,7 +3514,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "desc": "Axima 記憶モジュール。",
           "tags": [
             "Python"
           ]
@@ -3528,14 +3528,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "desc": "Axima 기억 모듈.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-MEM",
-          "desc": "Axima-MEM",
+          "desc": "Módulo de memoria de Axima.",
           "tags": [
             "Python"
           ]
@@ -3563,7 +3563,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "desc": "Axima 通信プロトコルモジュール。",
           "tags": [
             "Python"
           ]
@@ -3577,14 +3577,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "desc": "Axima 통신 프로토콜 모듈.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-WIRE",
-          "desc": "Axima-WIRE",
+          "desc": "Módulo de protocolo de comunicación de Axima.",
           "tags": [
             "Python"
           ]
@@ -3612,7 +3612,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "desc": "Axima 性能ベンチマークモジュール。",
           "tags": [
             "Python"
           ]
@@ -3626,14 +3626,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "desc": "Axima 성능 벤치마크 모듈.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-BENCH",
-          "desc": "Axima-BENCH",
+          "desc": "Módulo de referencia de rendimiento de Axima.",
           "tags": [
             "Python"
           ]
@@ -3661,7 +3661,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "desc": "Axima 安全防護モジュール。",
           "tags": [
             "Python"
           ]
@@ -3675,14 +3675,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "desc": "Axima 안전 보호 모듈.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-GUARD",
-          "desc": "Axima-GUARD",
+          "desc": "Módulo de protección de seguridad de Axima.",
           "tags": [
             "Python"
           ]
@@ -3710,7 +3710,7 @@ const DATA = {
         },
         "ja": {
           "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "desc": "Axima マッピングモジュール。",
           "tags": [
             "Python"
           ]
@@ -3724,14 +3724,14 @@ const DATA = {
         },
         "ko": {
           "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "desc": "Axima 매핑 모듈.",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "Axima-MAP",
-          "desc": "Axima-MAP",
+          "desc": "Módulo de mapeo de Axima.",
           "tags": [
             "Python"
           ]
@@ -3773,14 +3773,14 @@ const DATA = {
         },
         "ko": {
           "title": "context-compress",
-          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "desc": "AI 에이전트용 검증 가능한 제로 모델 컨텍스트 압축. Compact-Bench 공식 데이터에서 세부 정보 81.6% 유지 (9330개 원자).",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "context-compress",
-          "desc": "Verifiable zero-model context compression for AI agents. 81.6% detail retention on Compact-Bench official data (9330 atoms).",
+          "desc": "Compresión de contexto sin modelo verificable para agentes de IA. Retiene el 81.6% de los detalles en los datos oficiales de Compact-Bench (9330 átomos).",
           "tags": [
             "Python"
           ]
@@ -3822,14 +3822,14 @@ const DATA = {
         },
         "ko": {
           "title": "PrismRT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "desc": "PrismRT — 의존성 없는 WebGPU 하이브리드 래스터+패스 트레이싱 3D 렌더링 라이브러리",
           "tags": [
             "JavaScript"
           ]
         },
         "es": {
           "title": "PrismRT",
-          "desc": "PrismRT — zero-dependency WebGPU hybrid raster + path tracing 3D rendering library",
+          "desc": "PrismRT — biblioteca de renderizado 3D WebGPU híbrida ráster+trazado de caminos, sin dependencias",
           "tags": [
             "JavaScript"
           ]
@@ -3857,7 +3857,7 @@ const DATA = {
         },
         "ja": {
           "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
+          "desc": "プロジェクトコレクション：全オープンソースプロジェクトの索引、GitHub Actions で自動同期",
           "tags": [
             "Python"
           ]
@@ -3871,14 +3871,14 @@ const DATA = {
         },
         "ko": {
           "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
+          "desc": "프로젝트 모음: 모든 오픈소스 프로젝트 색인, GitHub Actions로 자동 동기화",
           "tags": [
             "Python"
           ]
         },
         "es": {
           "title": "alanchan20121201-prog",
-          "desc": "我的專案合集：所有開源專案索引，由 GitHub Actions 自動同步",
+          "desc": "Colección de proyectos: índice de todos los proyectos de código abierto, sincronizado automáticamente con GitHub Actions",
           "tags": [
             "Python"
           ]
@@ -3887,132 +3887,192 @@ const DATA = {
     }
   ],
   "articles": [
-{
-  "date": "2026-12-22",
-  "cat": "tutorial",
-  "detail": "articles/ai-agent-projects.html",
-  "i18n": {
-    "zh-TW": {
-      "title": "如何使用 AI agent 做項目而不失控：實用守則",
-      "excerpt": "拆小任務、講清限制、Git 做安全網、自己驗證：用 AI 幫手寫 code 而不失控的守則。",
-      "content": "<p>完整內容見文章頁。</p>"
+    {
+      "date": "2026-12-22",
+      "cat": "tutorial",
+      "detail": "articles/ai-agent-projects.html",
+      "i18n": {
+        "zh-CN": {
+          "title": "怎样用 AI agent 做项目不失控：实用守则",
+          "excerpt": "拆细任务、讲清限制、Git 做安全网、自己验证：用 AI 帮忙写 code 而不失控的守则。",
+          "content": "<p>完整内容见文章页。</p>"
+        },
+        "zh-TW": {
+          "title": "如何使用 AI agent 做項目而不失控：實用守則",
+          "excerpt": "拆小任務、講清限制、Git 做安全網、自己驗證：用 AI 幫手寫 code 而不失控的守則。",
+          "content": "<p>完整內容見文章頁。</p>"
+        },
+        "ja": {
+          "title": "AIエージェントでプロジェクトを進めて暴走させないための実用ルール",
+          "excerpt": "タスクを小さく分け、制限を明確にし、Gitを安全網にして、自分で検証する：AIにコードを手伝わせても制御を失わないためのルール。",
+          "content": "<p>全文は記事ページをご覧ください。</p>"
+        },
+        "en": {
+          "title": "Using AI agents on projects without losing control",
+          "excerpt": "Small tasks, clear limits, Git as a safety net, and verifying everything yourself.",
+          "content": "<p>See the article page for the full text.</p>"
+        },
+        "ko": {
+          "title": "AI 에이전트로 프로젝트를 진행하며 통제력을 잃지 않는 실용 수칙",
+          "excerpt": "작업을 작게 나누고, 제한을 명확히 하고, Git을 안전망으로 삼고, 직접 검증하기: AI의 코딩 도움을 받으면서도 통제력을 잃지 않는 수칙.",
+          "content": "<p>전체 내용은 기사 페이지를 참조하세요.</p>"
+        },
+        "es": {
+          "title": "Usar agentes de IA en proyectos sin perder el control: reglas prácticas",
+          "excerpt": "Tareas pequeñas, límites claros, Git como red de seguridad y verificarlo todo uno mismo.",
+          "content": "<p>Consulta la página del artículo para ver el texto completo.</p>"
+        }
+      }
     },
-    "zh-CN": {
-      "title": "怎样用 AI agent 做项目不失控：实用守则",
-      "excerpt": "拆细任务、讲清限制、Git 做安全网、自己验证：用 AI 帮忙写 code 而不失控的守则。",
-      "content": "<p>完整内容见文章页。</p>"
+    {
+      "date": "2026-12-22",
+      "cat": "tutorial",
+      "detail": "articles/git-and-github.html",
+      "i18n": {
+        "zh-CN": {
+          "title": "如何用好 Git 和 GitHub：初学者实用教学",
+          "excerpt": "Git 和 GitHub 的分别、日常流程、commit 习惯、branch 和 PR、.gitignore、README、Actions 和 Pages。",
+          "content": "<p>完整内容见文章页。</p>"
+        },
+        "zh-TW": {
+          "title": "如何用好 Git 和 GitHub：初學者實用教學",
+          "excerpt": "Git 和 GitHub 的分別、日常流程、commit 習慣、branch 和 PR、.gitignore、README、Actions 和 Pages。",
+          "content": "<p>完整內容見文章頁。</p>"
+        },
+        "ja": {
+          "title": "GitとGitHubを使いこなす：初心者向け実用チュートリアル",
+          "excerpt": "GitとGitHubの違い、日常のワークフロー、commitの習慣、branchとPR、.gitignore、README、Actions、Pages。",
+          "content": "<p>全文は記事ページをご覧ください。</p>"
+        },
+        "en": {
+          "title": "Using Git and GitHub well: a practical beginner tutorial",
+          "excerpt": "Git vs GitHub, the daily workflow, commit habits, branches and PRs, .gitignore, README, Actions and Pages.",
+          "content": "<p>See the article page for the full text.</p>"
+        },
+        "ko": {
+          "title": "Git과 GitHub 잘 쓰기: 초보자를 위한 실용 튜토리얼",
+          "excerpt": "Git과 GitHub의 차이, 일상 워크플로, commit 습관, branch와 PR, .gitignore, README, Actions, Pages.",
+          "content": "<p>전체 내용은 기사 페이지를 참조하세요.</p>"
+        },
+        "es": {
+          "title": "Usar bien Git y GitHub: tutorial práctico para principiantes",
+          "excerpt": "Git frente a GitHub, el flujo de trabajo diario, hábitos de commit, ramas y PR, .gitignore, README, Actions y Pages.",
+          "content": "<p>Consulta la página del artículo para ver el texto completo.</p>"
+        }
+      }
     },
-    "en": {
-      "title": "Using AI agents on projects without losing control",
-      "excerpt": "Small tasks, clear limits, Git as a safety net, and verifying everything yourself.",
-      "content": "<p>See the article page for the full text.</p>"
-    }
-  }
-},
-{
-  "date": "2026-12-22",
-  "cat": "tutorial",
-  "detail": "articles/git-and-github.html",
-  "i18n": {
-    "zh-TW": {
-      "title": "如何用好 Git 和 GitHub：初學者實用教學",
-      "excerpt": "Git 和 GitHub 的分別、日常流程、commit 習慣、branch 和 PR、.gitignore、README、Actions 和 Pages。",
-      "content": "<p>完整內容見文章頁。</p>"
+    {
+      "date": "2026-12-22",
+      "cat": "notes",
+      "detail": "articles/about-alan-chan.html",
+      "i18n": {
+        "zh-CN": {
+          "title": "开源小工具怎样开始：由一个小问题做起",
+          "excerpt": "由一个小问题开始做本地优先小工具、学习项目和 AI/WebGPU 实验的笔记。",
+          "content": "<p>完整内容见文章页。</p>"
+        },
+        "zh-TW": {
+          "title": "開源小工具如何開始：從一個小問題做起",
+          "excerpt": "由一個小問題開始做本地優先小工具、學習項目和 AI/WebGPU 實驗的筆記。",
+          "content": "<p>完整內容見文章頁。</p>"
+        },
+        "ja": {
+          "title": "オープンソースの小さなツールの始め方：小さな問題から",
+          "excerpt": "小さな問題からローカル優先ツール、学習プロジェクト、AI/WebGPU実験を始めるメモ。",
+          "content": "<p>全文は記事ページをご覧ください。</p>"
+        },
+        "en": {
+          "title": "Starting an open-source tool from one small problem",
+          "excerpt": "Notes on starting local-first tools, learning projects and AI/WebGPU experiments from one small problem.",
+          "content": "<p>See the article page for the full text.</p>"
+        },
+        "ko": {
+          "title": "오픈소스 작은 도구 시작하기: 작은 문제 하나에서",
+          "excerpt": "작은 문제 하나에서 로컬 우선 도구, 학습 프로젝트, AI/WebGPU 실험을 시작하는 메모.",
+          "content": "<p>전체 내용은 기사 페이지를 참조하세요.</p>"
+        },
+        "es": {
+          "title": "Cómo empezar una herramienta de código abierto: desde un problema pequeño",
+          "excerpt": "Notas sobre empezar herramientas locales, proyectos de aprendizaje y experimentos de IA/WebGPU desde un problema pequeño.",
+          "content": "<p>Consulta la página del artículo para ver el texto completo.</p>"
+        }
+      }
     },
-    "zh-CN": {
-      "title": "如何用好 Git 和 GitHub：初学者实用教学",
-      "excerpt": "Git 和 GitHub 的分别、日常流程、commit 习惯、branch 和 PR、.gitignore、README、Actions 和 Pages。",
-      "content": "<p>完整内容见文章页。</p>"
+    {
+      "date": "2026-12-22",
+      "cat": "notes",
+      "detail": "articles/webgpu-notes.html",
+      "i18n": {
+        "zh-CN": {
+          "title": "WebGPU 入门笔记：浏览器里面的即时图形",
+          "excerpt": "WGSL、compute shader 和浏览器即时图形的基础概念笔记。",
+          "content": "<p>完整内容见文章页。</p>"
+        },
+        "zh-TW": {
+          "title": "WebGPU 入門筆記：瀏覽器中的即時圖形",
+          "excerpt": "WGSL、compute shader 和瀏覽器即時圖形的基礎概念筆記。",
+          "content": "<p>完整內容見文章頁。</p>"
+        },
+        "ja": {
+          "title": "WebGPU入門ノート：ブラウザ内のリアルタイムグラフィックス",
+          "excerpt": "WGSL、compute shader、ブラウザ内リアルタイムグラフィックスの基礎概念メモ。",
+          "content": "<p>全文は記事ページをご覧ください。</p>"
+        },
+        "en": {
+          "title": "WebGPU notes: real-time graphics in the browser",
+          "excerpt": "Notes on WGSL, compute shaders and real-time graphics basics in the browser.",
+          "content": "<p>See the article page for the full text.</p>"
+        },
+        "ko": {
+          "title": "WebGPU 입문 노트: 브라우저 속 실시간 그래픽",
+          "excerpt": "WGSL, compute shader, 브라우저 실시간 그래픽의 기초 개념 메모.",
+          "content": "<p>전체 내용은 기사 페이지를 참조하세요.</p>"
+        },
+        "es": {
+          "title": "Notas introductorias sobre WebGPU: gráficos en tiempo real en el navegador",
+          "excerpt": "Notas sobre conceptos básicos de WGSL, compute shaders y gráficos en tiempo real en el navegador.",
+          "content": "<p>Consulta la página del artículo para ver el texto completo.</p>"
+        }
+      }
     },
-    "en": {
-      "title": "Using Git and GitHub well: a practical beginner tutorial",
-      "excerpt": "Git vs GitHub, the daily workflow, commit habits, branches and PRs, .gitignore, README, Actions and Pages.",
-      "content": "<p>See the article page for the full text.</p>"
-    }
-  }
-},
-  {
-    "date": "2026-12-22",
-    "cat": "notes",
-    "detail": "articles/about-alan-chan.html",
-    "i18n": {
-      "zh-TW": {
-        "title": "開源小工具如何開始：從一個小問題做起",
-        "excerpt": "由一個小問題開始做本地優先小工具、學習項目和 AI/WebGPU 實驗的筆記。",
-        "content": "<p>完整內容見文章頁。</p>",
-      "ja": {"title": "GitとGitHubの活用法：初心者向け実践ガイド", "excerpt": "GitとGitHubの活用法：初心者向け実践ガイド", "content": "<p></p>"},
-      "ko": {"title": "Git과 GitHub를 효과적으로 활용하는 법: 초보자를 위한 실용 가이드", "excerpt": "Git과 GitHub를 효과적으로 활용하는 법: 초보자를 위한 실용 가이드", "content": "<p></p>"},
-      "es": {"title": "Cómo sacar el máximo partido a Git y GitHub: guía práctica para principiantes", "excerpt": "Cómo sacar el máximo partido a Git y GitHub: guía práctica para principiantes", "content": "<p></p>"},
-      "ja": {"title": "AIエージェントを活用したプロジェクトで暴走を防ぐ：実用的なガイドライン", "excerpt": "AIエージェントを活用したプロジェクトで暴走を防ぐ：実用的なガイドライン", "content": "<p></p>"},
-      "ko": {"title": "AI 에이전트를 활용해 프로젝트를 진행할 때 통제력을 잃지 않는 법: 실용적인 지침", "excerpt": "AI 에이전트를 활용해 프로젝트를 진행할 때 통제력을 잃지 않는 법: 실용적인 지침", "content": "<p></p>"},
-      "es": {"title": "Cómo evitar que el uso de agentes de IA en los proyectos se salga de control: consejos prácticos", "excerpt": "Cómo evitar que el uso de agentes de IA en los proyectos se salga de control: consejos prácticos", "content": "<p></p>"}
-      },
-      "zh-CN": {
-        "title": "开源小工具怎样开始：由一个小问题做起",
-        "excerpt": "由一个小问题开始做本地优先小工具、学习项目和 AI/WebGPU 实验的笔记。",
-        "content": "<p>完整内容见文章页。</p>"
-      },
-      "en": {
-        "title": "Starting an open-source tool from one small problem",
-        "excerpt": "Notes on starting local-first tools, learning projects and AI/WebGPU experiments from one small problem.",
-        "content": "<p>See the article page for the full text.</p>",
-      "ja": {"title": "オープンソースのガジェットを始めるには：小さな問題から始めよう", "excerpt": "オープンソースのガジェットを始めるには：小さな問題から始めよう", "content": "<p></p>"},
-      "ko": {"title": "오픈소스 도구 시작하기: 사소한 문제부터 시작하기", "excerpt": "오픈소스 도구 시작하기: 사소한 문제부터 시작하기", "content": "<p></p>"},
-      "es": {"title": "Cómo iniciarse en las herramientas de código abierto: empieza por un pequeño problema", "excerpt": "Cómo iniciarse en las herramientas de código abierto: empieza por un pequeño problema", "content": "<p></p>"}
+    {
+      "date": "2026-12-22",
+      "cat": "notes",
+      "detail": "articles/what-is-axima.html",
+      "i18n": {
+        "zh-CN": {
+          "title": "Axima 是什么？上下文压缩、AI agent 和 WebGPU 实验",
+          "excerpt": "Axima 是上下文压缩、AI agent 和 PrismRT WebGPU 渲染的实验，只是我众多项目其中一个。",
+          "content": "<p>完整内容见文章页。</p>"
+        },
+        "zh-TW": {
+          "title": "Axima 是什麼？上下文壓縮、AI agent 與 WebGPU 實驗",
+          "excerpt": "Axima 是上下文壓縮、AI agent 和 PrismRT WebGPU 渲染的實驗，只是我眾多項目其中一個。",
+          "content": "<p>完整內容見文章頁。</p>"
+        },
+        "ja": {
+          "title": "Aximaとは？コンテキスト圧縮、AIエージェント、WebGPUの実験",
+          "excerpt": "Aximaはコンテキスト圧縮、AIエージェント、PrismRT WebGPUレンダリングの実験で、数あるプロジェクトの一つです。",
+          "content": "<p>全文は記事ページをご覧ください。</p>"
+        },
+        "en": {
+          "title": "What is Axima? Context compression, AI agents and WebGPU experiments",
+          "excerpt": "Axima is my experiment in context compression, AI agents and PrismRT WebGPU rendering — one project among many.",
+          "content": "<p>See the article page for the full text.</p>"
+        },
+        "ko": {
+          "title": "Axima란 무엇인가? 컨텍스트 압축, AI 에이전트, WebGPU 실험",
+          "excerpt": "Axima는 컨텍스트 압축, AI 에이전트, PrismRT WebGPU 렌더링 실험으로, 여러 프로젝트 중 하나입니다.",
+          "content": "<p>전체 내용은 기사 페이지를 참조하세요.</p>"
+        },
+        "es": {
+          "title": "¿Qué es Axima? Compresión de contexto, agentes de IA y experimentos WebGPU",
+          "excerpt": "Axima es un experimento de compresión de contexto, agentes de IA y renderizado WebGPU PrismRT, uno entre muchos proyectos.",
+          "content": "<p>Consulta la página del artículo para ver el texto completo.</p>"
+        }
       }
     }
-  },
-  {
-    "date": "2026-12-22",
-    "cat": "notes",
-    "detail": "articles/webgpu-notes.html",
-    "i18n": {
-      "zh-TW": {
-        "title": "WebGPU 入門筆記：瀏覽器中的即時圖形",
-        "excerpt": "WGSL、compute shader 和瀏覽器即時圖形的基礎概念筆記。",
-        "content": "<p>完整內容見文章頁。</p>"
-      },
-      "zh-CN": {
-        "title": "WebGPU 入门笔记：浏览器里面的即时图形",
-        "excerpt": "WGSL、compute shader 和浏览器即时图形的基础概念笔记。",
-        "content": "<p>完整内容见文章页。</p>"
-      },
-      "en": {
-        "title": "WebGPU notes: real-time graphics in the browser",
-        "excerpt": "Notes on WGSL, compute shaders and real-time graphics basics in the browser.",
-        "content": "<p>See the article page for the full text.</p>",
-      "ja": {"title": "WebGPU 入門ノート：ブラウザ内のリアルタイムグラフィックス", "excerpt": "WebGPU 入門ノート：ブラウザ内のリアルタイムグラフィックス", "content": "<p></p>"},
-      "ko": {"title": "WebGPU 입문 노트: 브라우저 내의 실시간 그래픽", "excerpt": "WebGPU 입문 노트: 브라우저 내의 실시간 그래픽", "content": "<p></p>"},
-      "es": {"title": "Notas introductorias sobre WebGPU: gráficos en tiempo real en el navegador", "excerpt": "Notas introductorias sobre WebGPU: gráficos en tiempo real en el navegador", "content": "<p></p>"}
-      }
-    }
-  },
-  {
-    "date": "2026-12-22",
-    "cat": "notes",
-    "detail": "articles/what-is-axima.html",
-    "i18n": {
-      "zh-TW": {
-        "title": "Axima 是什麼？上下文壓縮、AI agent 與 WebGPU 實驗",
-        "excerpt": "Axima 是上下文壓縮、AI agent 和 PrismRT WebGPU 渲染的實驗，只是我眾多項目其中一個。",
-        "content": "<p>完整內容見文章頁。</p>"
-      },
-      "zh-CN": {
-        "title": "Axima 是什么？上下文压缩、AI agent 和 WebGPU 实验",
-        "excerpt": "Axima 是上下文压缩、AI agent 和 PrismRT WebGPU 渲染的实验，只是我众多项目其中一个。",
-        "content": "<p>完整内容见文章页。</p>"
-      },
-      "en": {
-        "title": "What is Axima? Context compression, AI agents and WebGPU experiments",
-        "excerpt": "Axima is my experiment in context compression, AI agents and PrismRT WebGPU rendering — one project among many.",
-        "content": "<p>See the article page for the full text.</p>",
-      "ja": {"title": "Aximaとは？コンテキスト圧縮、AIエージェント、WebGPUの実験", "excerpt": "Aximaとは？コンテキスト圧縮、AIエージェント、WebGPUの実験", "content": "<p></p>"},
-      "ko": {"title": "Axima란 무엇인가? 컨텍스트 압축, AI 에이전트 및 WebGPU 실험", "excerpt": "Axima란 무엇인가? 컨텍스트 압축, AI 에이전트 및 WebGPU 실험", "content": "<p></p>"},
-      "es": {"title": "¿Qué es Axima? Compresión contextual, agentes de IA y experimentos con WebGPU", "excerpt": "¿Qué es Axima? Compresión contextual, agentes de IA y experimentos con WebGPU", "content": "<p></p>"}
-      }
-    }
-  }
-]
+  ]
 };
 DATA.projects.forEach(p => {
   /* Axima 系列已搬入 axima-io 團體，其餘項目仍在個人帳號 */

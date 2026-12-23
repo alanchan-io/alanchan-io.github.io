@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Alan Chan (alanchan-io) — Independent Developer | Open-Source Tools, AI & WebGPU</title>
-<meta name="description" content="Alan Chan (@alanchan-io) is an independent developer in Macau, still learning with just the basics. Portfolio of 120+ open-source projects: local-first tools, learning projects, articles, and AI/WebGPU experiments including the Axima series (verifiable context compression, agents, PrismRT)." />
+<meta name="description" content="Alan Chan (@alanchan-io) is an independent developer in Macau, still learning with just the basics. Portfolio of 100 open-source projects: local-first tools, learning projects, articles, and AI/WebGPU experiments including the Axima series (verifiable context compression, agents, PrismRT)." />
 <link rel="canonical" href="https://alanchan-io.github.io/" />
 <meta property="og:type" content="profile" />
 <meta property="og:title" content="Alan Chan (alanchan-io) — Independent Developer" />
@@ -39,7 +39,7 @@
     <section class="page hero" id="home">
       <div class="hello" id="hello"></div>
       <h1><span id="heroName">Alan Chan (@alanchan-io)</span></h1>
-      <p class="hero-bio" id="heroBio">Independent developer in Macau, still learning — open-source tools, learning projects, articles, and AI/WebGPU experiments including Axima. 120+ projects on GitHub.</p>
+      <p class="hero-bio" id="heroBio">Independent developer in Macau, still learning — open-source tools, learning projects, articles, and AI/WebGPU experiments including Axima. 100 projects on GitHub.</p>
       <div class="socials" id="socials"></div>
 
       <div class="stats" id="stats">
@@ -275,7 +275,7 @@ function countUp(el) {
     el.textContent = n;
   }, 50);
 }
-$("countProjects").dataset.count = DATA.projects.length;
+$("countProjects").dataset.count = 100; /* 26 personal + 74 in axima-io org; site lists curated cards */
 $("countLangs").dataset.count = LANGS.length;
 $("countArticles").dataset.count = DATA.articles.length;
 
