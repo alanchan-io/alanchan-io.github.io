@@ -3187,7 +3187,10 @@ const DATA = {
             "HTML"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/Axima-DOCS",
+      "detail": "detail.html?id=Axima-DOCS",
+      "download": "https://github.com/axima-io/Axima-DOCS/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-workflow",
@@ -3236,7 +3239,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-workflow",
+      "detail": "detail.html?id=axima-workflow",
+      "download": "https://github.com/axima-io/axima-workflow/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-suite",
@@ -3285,7 +3291,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-suite",
+      "detail": "detail.html?id=axima-suite",
+      "download": "https://github.com/axima-io/axima-suite/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-stream",
@@ -3334,7 +3343,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-stream",
+      "detail": "detail.html?id=axima-stream",
+      "download": "https://github.com/axima-io/axima-stream/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-standard",
@@ -3383,7 +3395,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-standard",
+      "detail": "detail.html?id=axima-standard",
+      "download": "https://github.com/axima-io/axima-standard/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-reversible",
@@ -3432,7 +3447,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-reversible",
+      "detail": "detail.html?id=axima-reversible",
+      "download": "https://github.com/axima-io/axima-reversible/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-rag",
@@ -3481,7 +3499,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-rag",
+      "detail": "detail.html?id=axima-rag",
+      "download": "https://github.com/axima-io/axima-rag/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-proof",
@@ -3530,7 +3551,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-proof",
+      "detail": "detail.html?id=axima-proof",
+      "download": "https://github.com/axima-io/axima-proof/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-os",
@@ -3579,7 +3603,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-os",
+      "detail": "detail.html?id=axima-os",
+      "download": "https://github.com/axima-io/axima-os/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-opt",
@@ -3628,7 +3655,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-opt",
+      "detail": "detail.html?id=axima-opt",
+      "download": "https://github.com/axima-io/axima-opt/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-mcp",
@@ -3677,7 +3707,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-mcp",
+      "detail": "detail.html?id=axima-mcp",
+      "download": "https://github.com/axima-io/axima-mcp/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-linalg",
@@ -3726,7 +3759,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-linalg",
+      "detail": "detail.html?id=axima-linalg",
+      "download": "https://github.com/axima-io/axima-linalg/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-kb",
@@ -3775,7 +3811,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-kb",
+      "detail": "detail.html?id=axima-kb",
+      "download": "https://github.com/axima-io/axima-kb/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-hierarchical",
@@ -3824,7 +3863,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-hierarchical",
+      "detail": "detail.html?id=axima-hierarchical",
+      "download": "https://github.com/axima-io/axima-hierarchical/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-ds",
@@ -3873,7 +3915,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-ds",
+      "detail": "detail.html?id=axima-ds",
+      "download": "https://github.com/axima-io/axima-ds/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-diff",
@@ -3922,7 +3967,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-diff",
+      "detail": "detail.html?id=axima-diff",
+      "download": "https://github.com/axima-io/axima-diff/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-db",
@@ -3971,7 +4019,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-db",
+      "detail": "detail.html?id=axima-db",
+      "download": "https://github.com/axima-io/axima-db/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-corpus",
@@ -4020,7 +4071,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-corpus",
+      "detail": "detail.html?id=axima-corpus",
+      "download": "https://github.com/axima-io/axima-corpus/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-compress-quality",
@@ -4069,7 +4123,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-compress-quality",
+      "detail": "detail.html?id=axima-compress-quality",
+      "download": "https://github.com/axima-io/axima-compress-quality/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-compress-doc",
@@ -4118,7 +4175,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-compress-doc",
+      "detail": "detail.html?id=axima-compress-doc",
+      "download": "https://github.com/axima-io/axima-compress-doc/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-compress-data",
@@ -4167,7 +4227,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-compress-data",
+      "detail": "detail.html?id=axima-compress-data",
+      "download": "https://github.com/axima-io/axima-compress-data/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-compress-code",
@@ -4216,7 +4279,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-compress-code",
+      "detail": "detail.html?id=axima-compress-code",
+      "download": "https://github.com/axima-io/axima-compress-code/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-compress",
@@ -4265,7 +4331,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-compress",
+      "detail": "detail.html?id=axima-compress",
+      "download": "https://github.com/axima-io/axima-compress/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-compiler",
@@ -4314,7 +4383,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-compiler",
+      "detail": "detail.html?id=axima-compiler",
+      "download": "https://github.com/axima-io/axima-compiler/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-cli",
@@ -4363,7 +4435,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-cli",
+      "detail": "detail.html?id=axima-cli",
+      "download": "https://github.com/axima-io/axima-cli/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-cjk",
@@ -4412,7 +4487,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-cjk",
+      "detail": "detail.html?id=axima-cjk",
+      "download": "https://github.com/axima-io/axima-cjk/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-bpe",
@@ -4461,7 +4539,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-bpe",
+      "detail": "detail.html?id=axima-bpe",
+      "download": "https://github.com/axima-io/axima-bpe/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-benchmark",
@@ -4510,7 +4591,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-benchmark",
+      "detail": "detail.html?id=axima-benchmark",
+      "download": "https://github.com/axima-io/axima-benchmark/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-automata",
@@ -4559,7 +4643,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-automata",
+      "detail": "detail.html?id=axima-automata",
+      "download": "https://github.com/axima-io/axima-automata/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-audit",
@@ -4608,7 +4695,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-audit",
+      "detail": "detail.html?id=axima-audit",
+      "download": "https://github.com/axima-io/axima-audit/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-trace",
@@ -4657,7 +4747,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-trace",
+      "detail": "detail.html?id=axima-agent-trace",
+      "download": "https://github.com/axima-io/axima-agent-trace/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-redact",
@@ -4706,7 +4799,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-redact",
+      "detail": "detail.html?id=axima-agent-redact",
+      "download": "https://github.com/axima-io/axima-agent-redact/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-prompt",
@@ -4755,7 +4851,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-prompt",
+      "detail": "detail.html?id=axima-agent-prompt",
+      "download": "https://github.com/axima-io/axima-agent-prompt/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-plan",
@@ -4804,7 +4903,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-plan",
+      "detail": "detail.html?id=axima-agent-plan",
+      "download": "https://github.com/axima-io/axima-agent-plan/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-harness",
@@ -4853,7 +4955,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-harness",
+      "detail": "detail.html?id=axima-agent-harness",
+      "download": "https://github.com/axima-io/axima-agent-harness/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-flow",
@@ -4902,7 +5007,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-flow",
+      "detail": "detail.html?id=axima-agent-flow",
+      "download": "https://github.com/axima-io/axima-agent-flow/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-eval",
@@ -4951,7 +5059,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-eval",
+      "detail": "detail.html?id=axima-agent-eval",
+      "download": "https://github.com/axima-io/axima-agent-eval/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-cost",
@@ -5000,7 +5111,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-cost",
+      "detail": "detail.html?id=axima-agent-cost",
+      "download": "https://github.com/axima-io/axima-agent-cost/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-agent-cache",
@@ -5049,7 +5163,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-agent-cache",
+      "detail": "detail.html?id=axima-agent-cache",
+      "download": "https://github.com/axima-io/axima-agent-cache/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-info",
@@ -5098,7 +5215,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-info",
+      "detail": "detail.html?id=axima-info",
+      "download": "https://github.com/axima-io/axima-info/archive/refs/heads/main.zip"
     }
   ],
   "articles": [
