@@ -4015,8 +4015,12 @@ const DATA = {
 ]
 };
 DATA.projects.forEach(p => {
-  p.github = G + "/" + p.repo;
+  /* Axima 系列已搬入 axima-io 團體，其餘項目仍在個人帳號 */
+  const owner = /^axima/i.test(p.repo) ? "https://github.com/axima-io" : G;
+  p.github = owner + "/" + p.repo;
   p.detail = "detail.html?id=" + encodeURIComponent(p.repo);
-  p.download = p.tag ? DL(p.repo, p.tag, p.file) : ZIP(p.repo);
+  p.download = p.tag
+    ? owner + "/" + p.repo + "/releases/download/" + p.tag + "/" + p.file
+    : owner + "/" + p.repo + "/archive/refs/heads/main.zip";
 });
 DATA.articles.forEach((a, i) => { if (!a.detail) a.detail = "article.html?i=" + i; });
