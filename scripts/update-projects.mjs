@@ -64,14 +64,11 @@ const added = scanned
 DATA.projects = [...kept, ...added];
 DATA.projectCount = scanned.length;
 
-// 重寫 data.js：頭部常數 + DATA JSON + 連結生成邏輯（同原本一致）
-const head = `/* 數據文件 —— projects 由 scripts/update-projects.mjs 自動掃描 GitHub 更新，唔好手改清單；已有項目嘅六語描述會保留 */
-const USER = "alanchan-io";
-const G = "https://github.com/" + USER;
-const DL = (repo, tag, file) => G + "/" + repo + "/releases/download/" + tag + "/" + file;
-const ZIP = (repo, branch) => G + "/" + repo + "/archive/refs/heads/" + (branch || "main") + ".zip";
-const LANGS = ${JSON.stringify(SITE_LANGS, null, 2)};
-const DATA = `;
+// 重寫 data.js：保留 const DATA 之前嘅全部內容（LANGS/UI/SITE 等介面文字，
+// 唔可以唔見，唔係首頁會空白）+ DATA JSON + 連結生成邏輯
+const dataStart = src.indexOf("const DATA");
+if (dataStart < 0) throw new Error("data.js: const DATA not found");
+const head = src.slice(0, dataStart) + "const DATA = ";
 const tail = `;
 DATA.projects.forEach(p => {
   /* Axima 系列已搬入 axima-io 團體，其餘項目仍在個人帳號 */
