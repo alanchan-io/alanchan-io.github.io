@@ -377,56 +377,10 @@ const DATA = {
             "Astro"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-agent-flux",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-flux",
-          "desc": "可验证的零模型上下文压缩 — Compact-Bench 官方数据默认配置下实测 63.1% 细节保留（5888/9330，可复现）",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-flux",
-          "desc": "可驗證的零模型脈絡壓縮 — Compact-Bench 官方數據默認配置下實測 63.1% 細節保留（5888/9330，可復現）",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-flux",
-          "desc": "検証可能なゼロモデル・コンテキスト圧縮 — Compact-Bench 公式データのデフォルト設定で実測 63.1% の詳細を保持（5888/9330、再現可能）",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-flux",
-          "desc": "Verifiable zero-model context compression — 63.1% detail retention on Compact-Bench under default config (measured 5888/9330, reproducible)",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-flux",
-          "desc": "검증 가능한 제로 모델 컨텍스트 압축 — Compact-Bench 공식 데이터 기본 설정에서 세부 정보 63.1% 유지 실측 (5888/9330, 재현 가능)",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-flux",
-          "desc": "Compresión de contexto sin modelo verificable — 63.1% de retención de detalles en Compact-Bench con la configuración predeterminada (medido 5888/9330, reproducible)",
-          "tags": [
-            "HTML"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/bitstudy",
+      "detail": "detail.html?id=bitstudy",
+      "download": "https://github.com/alanchan-io/bitstudy/archive/refs/heads/main.zip"
     },
     {
       "repo": "kotoba-dojo",
@@ -475,7 +429,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/kotoba-dojo",
+      "detail": "detail.html?id=kotoba-dojo",
+      "download": "https://github.com/alanchan-io/kotoba-dojo/archive/refs/heads/main.zip"
     },
     {
       "repo": "Axima",
@@ -524,7 +481,10 @@ const DATA = {
             "Tool"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/Axima",
+      "detail": "detail.html?id=Axima",
+      "download": "https://github.com/axima-io/Axima/archive/refs/heads/main.zip"
     },
     {
       "repo": "Toolbox",
@@ -579,7 +539,10 @@ const DATA = {
             "Caja de herramientas"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/Toolbox",
+      "detail": "detail.html?id=Toolbox",
+      "download": "https://github.com/alanchan-io/Toolbox/releases/download/exe/Toolbox-Setup-1.0.6.exe"
     },
     {
       "repo": "Axima-RT",
@@ -628,7 +591,10 @@ const DATA = {
             "JavaScript"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/Axima-RT",
+      "detail": "detail.html?id=Axima-RT",
+      "download": "https://github.com/axima-io/Axima-RT/archive/refs/heads/main.zip"
     },
     {
       "repo": "PixelPet",
@@ -689,7 +655,10 @@ const DATA = {
             "Juego"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/PixelPet",
+      "detail": "detail.html?id=PixelPet",
+      "download": "https://github.com/alanchan-io/PixelPet/releases/download/v1.0.0/PixelPet-zh-CN.exe"
     },
     {
       "repo": "Axima-Agent",
@@ -738,7 +707,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/Axima-Agent",
+      "detail": "detail.html?id=Axima-Agent",
+      "download": "https://github.com/axima-io/Axima-Agent/archive/refs/heads/main.zip"
     },
     {
       "repo": "nanotimer",
@@ -799,154 +771,10 @@ const DATA = {
             "Temporizador"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rt-texture-atlas",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 纹理图集：shelf 打包、CPU mip 链和手动 4-tap 双线性 WGSL 采样（零依赖 JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 紋理圖集：shelf 打包、CPU mip 鏈同手動 4-tap 雙線性 WGSL 採樣（零依賴 JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 テクスチャアトラス：shelf パッキング、CPU mip チェーン、手動 4-tap バイリニア WGSL サンプリング（依存なし JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 shelf-packing texture atlas with CPU mip chain + manual 4-tap bilinear WGSL sampling (zero-dep JS + WGSL).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-texture-atlas",
-          "desc": "RGBA8 텍스처 아틀라스: shelf 패킹, CPU mip 체인, 수동 4-tap 바이리니어 WGSL 샘플링 (의존성 없는 JS + WGSL).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-texture-atlas",
-          "desc": "Atlas de texturas RGBA8: empaquetado shelf, cadena mip en CPU y muestreo WGSL bilineal manual de 4 taps (JS + WGSL sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-temporal-reprojection",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18：渐进路径追踪的时间重投影（历史 UBO、世界坐标重投影、深度拒绝、启发式混合，WGSL + JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18：漸進路徑追蹤嘅時間重投影（歷史 UBO、世界座標重投影、深度拒絕、啟發式混合，WGSL + JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18：プログレッシブ・パストレーシングの時間的再投影（履歴 UBO、ワールド座標再投影、深度棄却、ヒューリスティック合成、WGSL + JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18: temporal reprojection for progressive path tracing (history UBO, world-pos reprojection, depth rejection, heuristic blend, WGSL + JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18: 프로그레시브 패스 트레이싱의 시간적 재투영 (히스토리 UBO, 월드 좌표 재투영, 깊이 거부, 휴리스틱 블렌드, WGSL + JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-temporal-reprojection",
-          "desc": "PrismRT M18: reproyección temporal para trazado de caminos progresivo (UBO de historial, reproyección en coordenadas del mundo, rechazo por profundidad, mezcla heurística, WGSL + JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-single-file-bundler",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-single-file-bundler",
-          "desc": "WebGPU ES 模块应用的零依赖单文件打包器：import 图拓扑排序、WGSL 内嵌、独立 HTML 输出。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-single-file-bundler",
-          "desc": "WebGPU ES 模組應用嘅零依賴單檔打包器：import 圖拓撲排序、WGSL 內嵌、獨立 HTML 輸出。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-single-file-bundler",
-          "desc": "WebGPU ES モジュールアプリ向け依存なし単一ファイルバンドラ：import グラフのトポロジカルソート、WGSL インライン化、単体 HTML 出力。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-single-file-bundler",
-          "desc": "Zero-dependency single-file bundler for WebGPU ES module apps: import graph topo sort, WGSL inlining, standalone HTML, --html general packing.",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-single-file-bundler",
-          "desc": "WebGPU ES 모듈 앱용 의존성 없는 단일 파일 번들러: import 그래프 위상 정렬, WGSL 인라인, 독립 HTML 출력.",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-single-file-bundler",
-          "desc": "Empaquetador de archivo único sin dependencias para apps WebGPU con módulos ES: orden topológico del grafo de imports, WGSL en línea, HTML independiente.",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/nanotimer",
+      "detail": "detail.html?id=nanotimer",
+      "download": "https://github.com/alanchan-io/nanotimer/releases/download/v1.1.8/nanotimer-1.1.8-portable.exe"
     },
     {
       "repo": "corpus-canvas",
@@ -1007,154 +835,10 @@ const DATA = {
             "Local-first"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rt-scene-tools",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-scene-tools",
-          "desc": "场景图工具包：射线检测（BVH 缓存）、视锥剔除、碰撞（AABB／球／胶囊）、距离 LOD 和 OrbitControls（零依赖 JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-scene-tools",
-          "desc": "場景圖工具包：射線檢測（BVH 快取）、視錐剔除、碰撞（AABB／球／膠囊）、距離 LOD 同 OrbitControls（零依賴 JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-scene-tools",
-          "desc": "シーングラフ・ツールキット：レイキャスト（BVH キャッシュ）、視錐台カリング、衝突判定（AABB／球／カプセル）、距離 LOD、OrbitControls（依存なし JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-scene-tools",
-          "desc": "Scene graph toolkit: raycaster (BVH cache), frustum culling, collision (AABB/sphere/capsule + sweep/resolve), distance LOD and OrbitControls (zero-dep JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-scene-tools",
-          "desc": "씬 그래프 툴킷: 레이캐스트(BVH 캐시), 절두체 컬링, 충돌(AABB/구/캡슐), 거리 LOD, OrbitControls (의존성 없는 JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-scene-tools",
-          "desc": "Kit de grafo de escena: raycasting (caché BVH), culling de frustum, colisiones (AABB/esfera/cápsula), LOD por distancia y OrbitControls (JS sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-procedural-materials",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR 材质系统 + 13 个程序化微纹理 WGSL shader + 3D 噪声体积 + 风化参数（零依赖 JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR 材質系統 + 13 個程序化微紋理 WGSL shader + 3D 噪聲體積 + 風化參數（零依賴 JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR マテリアルシステム + 13 種のプロシージャル・マイクロテクスチャ WGSL シェーダ + 3D ノイズボリューム + 風化パラメータ（依存なし JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR material system + 13 procedural micro-texture WGSL shaders + 3D noise volume + weathering params (zero-dep JS + WGSL).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-procedural-materials",
-          "desc": "Uber PBR 머티리얼 시스템 + 13가지 프로시저럴 마이크로 텍스처 WGSL 셰이더 + 3D 노이즈 볼륨 + 풍화 파라미터 (의존성 없는 JS + WGSL).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-procedural-materials",
-          "desc": "Sistema de materiales Uber PBR + 13 shaders WGSL de microtexturas procedurales + volumen de ruido 3D + parámetros de envejecimiento (JS + WGSL sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-procedural-geometry",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-procedural-geometry",
-          "desc": "WebGPU 场景参数化几何生成器：斜角盒、车削、扫掠／管道、带孔斜角挤出、地形、曲率和切线工具（零依赖 JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-procedural-geometry",
-          "desc": "WebGPU 場景參數化幾何生成器：斜角盒、車削、掃掠／管道、帶孔斜角擠出、地形、曲率同切線工具（零依賴 JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-procedural-geometry",
-          "desc": "WebGPU シーン向けパラメトリック形状生成：面取りボックス、旋盤、スイープ／チューブ、穴付き面取り押し出し、地形、曲率・接線ツール（依存なし JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-procedural-geometry",
-          "desc": "Parametric geometry generators for WebGPU scenes: beveled box, lathe, sweep/tube, beveled extrude with holes, terrain, curvature & tangent helpers (zero-dep JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-procedural-geometry",
-          "desc": "WebGPU 씬용 파라메트릭 지오메트리 생성기: 베벨 박스, 선반, 스윕/튜브, 구멍 있는 베벨 돌출, 지형, 곡률·접선 도구 (의존성 없는 JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-procedural-geometry",
-          "desc": "Generadores de geometría paramétrica para escenas WebGPU: caja biselada, torno, barrido/tubo, extrusión biselada con agujeros, terreno, utilidades de curvatura y tangentes (JS sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/corpus-canvas",
+      "detail": "detail.html?id=corpus-canvas",
+      "download": "https://github.com/alanchan-io/corpus-canvas/releases/download/v1.5.8/CorpusCanvas-Portable-1.5.8.exe"
     },
     {
       "repo": "claude-notify",
@@ -1203,154 +887,10 @@ const DATA = {
             "PowerShell"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rt-procedural-builders",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-procedural-builders",
-          "desc": "程序化场景生成器：建筑凉亭／楼梯／窗／墙、植物树木／樱花／叶、东亚宝塔／鸟居／桥、城市高楼／街灯、山景（零依赖 JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-procedural-builders",
-          "desc": "程序化場景生成器：建築涼亭／樓梯／窗／牆、植物樹木／櫻花／葉、東亞寶塔／鳥居／橋、城市高樓／街燈、山景（零依賴 JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-procedural-builders",
-          "desc": "プロシージャル・シーンビルダー：建築（東屋／階段／窓／壁）、植物（木／桜／葉）、東アジア（塔／鳥居／橋）、都市（高層ビル／街灯）、山の景観（依存なし JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-procedural-builders",
-          "desc": "Procedural scene builders: architecture pavilion/staircase/window/wall, botany trees/sakura/leaves, East-Asian pagoda/torii/bridge, city towers/buildings/lamps, landscape mountain (zero-dep JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-procedural-builders",
-          "desc": "프로시저럴 씬 빌더: 건축(정자/계단/창문/벽), 식물(나무/벚꽃/잎), 동아시아(탑/도리이/다리), 도시(고층 건물/가로등), 산 풍경 (의존성 없는 JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-procedural-builders",
-          "desc": "Constructores procedurales de escenas: arquitectura (pabellón/escaleras/ventanas/muros), botánica (árboles/sakura/hojas), Asia oriental (pagoda/torii/puente), ciudad (torres/farolas), paisaje montañoso (JS sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-postfx",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-postfx",
-          "desc": "统一后期处理 WGSL：AgX／Khronos PBR Neutral 色调映射 + sRGB、柔边 bloom（可分离高斯）、屏幕空间镜头光晕。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-postfx",
-          "desc": "統一後期處理 WGSL：AgX／Khronos PBR Neutral 色調映射 + sRGB、柔邊 bloom（可分離高斯）、螢幕空間鏡頭光暈。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-postfx",
-          "desc": "統一ポストプロセス WGSL：AgX／Khronos PBR Neutral トーンマッピング + sRGB、ソフトニー bloom（分離ガウス）、スクリーンスペース・レンズフレア。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-postfx",
-          "desc": "Unified post-processing WGSL: AgX / Khronos PBR Neutral tone mapping + sRGB, soft-knee bloom (separable Gaussian), screen-space lens flare.",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-postfx",
-          "desc": "통합 후처리 WGSL: AgX/Khronos PBR Neutral 톤 매핑 + sRGB, 소프트 니 bloom(분리 가우스), 스크린 공간 렌즈 플레어.",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-postfx",
-          "desc": "Postprocesado WGSL unificado: mapeo de tonos AgX / Khronos PBR Neutral + sRGB, bloom de rodilla suave (gaussiano separable), destello de lente en espacio de pantalla.",
-          "tags": [
-            "WGSL"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-pathtracer",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-pathtracer",
-          "desc": "渐进式 WebGPU compute 路径追踪器：Uber BSDF、NEE+MIS、解析天空和太阳盘、薄透镜景深（WGSL + 零依赖 JS）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-pathtracer",
-          "desc": "漸進式 WebGPU compute 路徑追蹤器：Uber BSDF、NEE+MIS、解析天空同太陽盤、薄透鏡景深（WGSL + 零依賴 JS）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-pathtracer",
-          "desc": "プログレッシブ WebGPU compute パストレーサ：Uber BSDF、NEE+MIS、解析的空と太陽円盤、薄レンズ被写界深度（WGSL + 依存なし JS）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-pathtracer",
-          "desc": "Progressive WebGPU compute path tracer: Uber BSDF (GGX/aniso/clearcoat/sheen/transmission/dispersion/SSS), NEE+MIS, analytic sky + sun disc, thin-lens DOF (WGSL + zero-dep JS).",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-pathtracer",
-          "desc": "프로그레시브 WebGPU compute 패스 트레이서: Uber BSDF, NEE+MIS, 해석적 하늘과 태양 원반, 얇은 렌즈 피사계 심도 (WGSL + 의존성 없는 JS).",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-pathtracer",
-          "desc": "Trazador de caminos progresivo con compute de WebGPU: Uber BSDF, NEE+MIS, cielo analítico y disco solar, profundidad de campo de lente delgada (WGSL + JS sin dependencias).",
-          "tags": [
-            "WGSL"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/claude-notify",
+      "detail": "detail.html?id=claude-notify",
+      "download": "https://github.com/alanchan-io/claude-notify/archive/refs/heads/main.zip"
     },
     {
       "repo": "Password-Generator",
@@ -1411,154 +951,10 @@ const DATA = {
             "Sin conexión"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rt-light-cdf",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21：功率加权 Light CDF，O(log n) 二分搜索选择，最多 256 盏解析灯光（WGSL + JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21：功率加權 Light CDF，O(log n) 二分搜尋揀選，最多 256 盞解析燈光（WGSL + JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21：電力加重 Light CDF、O(log n) 二分探索選択、最大 256 個の解析ライト（WGSL + JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21: power-weighted Light CDF with O(log n) binary search selection for up to 256 analytic lights (WGSL + JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21: 전력 가중 Light CDF, O(log n) 이진 탐색 선택, 최대 256개의 해석적 라이트 (WGSL + JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-light-cdf",
-          "desc": "PrismRT M21: CDF de luces ponderada por potencia, selección por búsqueda binaria O(log n), hasta 256 luces analíticas (WGSL + JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-ibl-prefilter",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-ibl-prefilter",
-          "desc": "等距柱状 GGX 镜面预过滤（多 mip）+ 解析天空余弦辐照度（WGSL compute，零依赖）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-ibl-prefilter",
-          "desc": "等距柱狀 GGX 鏡面預過濾（多 mip）+ 解析天空餘弦輻照度（WGSL compute，零依賴）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-ibl-prefilter",
-          "desc": "正距円筒 GGX スペキュラ・プリフィルタ（マルチ mip）+ 解析的空からのコサイン放射照度（WGSL compute、依存なし）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-ibl-prefilter",
-          "desc": "Equirectangular GGX specular prefilter (multi-mip) + cosine irradiance from analytic sky (WGSL compute, zero-dep).",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-ibl-prefilter",
-          "desc": "정거원통 GGX 스페큘러 프리필터(멀티 mip) + 해석적 하늘의 코사인 복사조도 (WGSL compute, 의존성 없음).",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-ibl-prefilter",
-          "desc": "Prefiltro especular GGX equirrectangular (multi-mip) + irradiancia coseno desde cielo analítico (compute WGSL, sin dependencias).",
-          "tags": [
-            "WGSL"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-hybrid-renderer",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU 实例化前向 WebGPU 渲染器：阴影贴图（PCF）、聚光灯透视阴影、SSAO、视锥剔除、MSAA HDR、共用 Uber BSDF。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU 實例化前向 WebGPU 渲染器：陰影貼圖（PCF）、聚光燈透視陰影、SSAO、視錐剔除、MSAA HDR、共用 Uber BSDF。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU インスタンシング前方 WebGPU レンダラ：シャドウマップ（PCF）、スポット透視シャドウ、SSAO、視錐台カリング、MSAA HDR、共有 Uber BSDF。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU-instanced forward WebGPU renderer: shadow maps (PCF), spot perspective shadows, SSAO, frustum culling, MSAA HDR, shared Uber BSDF.",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-hybrid-renderer",
-          "desc": "GPU 인스턴싱 포워드 WebGPU 렌더러: 섀도우 맵(PCF), 스포트 원근 그림자, SSAO, 절두체 컬링, MSAA HDR, 공유 Uber BSDF.",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-hybrid-renderer",
-          "desc": "Renderizador WebGPU forward con instancing en GPU: mapas de sombras (PCF), sombras de foco en perspectiva, SSAO, culling de frustum, MSAA HDR, Uber BSDF compartido.",
-          "tags": [
-            "WGSL"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/Password-Generator",
+      "detail": "detail.html?id=Password-Generator",
+      "download": "https://github.com/alanchan-io/Password-Generator/releases/download/windows/Secure-Password-Generator-Portable-ZH.exe"
     },
     {
       "repo": "Note-app",
@@ -1619,154 +1015,10 @@ const DATA = {
             "Notas"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rt-heterogeneous-fog",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17：路径追踪的噪声调制非均匀雾（3D 噪声密度、数值透射率和自由飞行反演，WGSL）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17：路徑追蹤嘅噪聲調制非均勻霧（3D 噪聲密度、數值透射率同自由飛行反演，WGSL）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17：パストレーシング向けノイズ変調の不均一フォグ（3D ノイズ密度、数値透過率、自由行程反転、WGSL）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17: noise-modulated heterogeneous fog for path tracing (3D-noise density, numeric transmittance & free-flight inversion, WGSL).",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17: 패스 트레이싱용 노이즈 변조 비균질 안개 (3D 노이즈 밀도, 수치 투과율, 자유 비행 역산, WGSL).",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-heterogeneous-fog",
-          "desc": "PrismRT M17: niebla heterogénea modulada por ruido para trazado de caminos (densidad de ruido 3D, transmitancia numérica e inversión de vuelo libre, WGSL).",
-          "tags": [
-            "WGSL"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-hdri-environment",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16：Radiance .hdr（RGBE）解码器 + 半浮点转换，用于 WebGPU HDRI 天空／IBL（零依赖 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16：Radiance .hdr（RGBE）解碼器 + 半浮點轉換，用於 WebGPU HDRI 天空／IBL（零依賴 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16：Radiance .hdr（RGBE）デコーダ + 半精度浮動小数点変換、WebGPU HDRI 空／IBL 用（依存なし ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16: Radiance .hdr (RGBE) decoder + half-float conversion for WebGPU HDRI sky/IBL (zero-dep ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16: Radiance .hdr(RGBE) 디코더 + 반정밀도 변환, WebGPU HDRI 하늘/IBL용 (의존성 없는 ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-hdri-environment",
-          "desc": "PrismRT M16: decodificador Radiance .hdr (RGBE) + conversión a media precisión para cielo HDRI/IBL en WebGPU (ESM sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-gpu-contract",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU 内存布局合约：字节精确的 CPU／WGSL 结构步幅、偏移、BufferWriter 和 buffer 注册表（零依赖 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU 記憶體佈局合約：位元組精確嘅 CPU／WGSL 結構步幅、偏移、BufferWriter 同 buffer 登記表（零依賴 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU メモリレイアウト契約：バイト正確な CPU／WGSL 構造体ストライド、オフセット、BufferWriter、バッファレジストリ（依存なし ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU memory-layout contract: byte-exact CPU/WGSL struct strides, offsets, BufferWriter & buffer registry (zero-dep ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-gpu-contract",
-          "desc": "PrismRT GPU 메모리 레이아웃 계약: 바이트 정확한 CPU/WGSL 구조체 스트라이드, 오프셋, BufferWriter, 버퍼 레지스트리 (의존성 없는 ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-gpu-contract",
-          "desc": "Contrato de diseño de memoria GPU de PrismRT: strides de estructuras CPU/WGSL exactos al byte, offsets, BufferWriter y registro de buffers (ESM sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/Note-app",
+      "detail": "detail.html?id=Note-app",
+      "download": "https://github.com/alanchan-io/Note-app/releases/download/Windows/NoteApp-V1.0.0.exe"
     },
     {
       "repo": "ModelWorkbench",
@@ -1815,154 +1067,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rt-fft-ocean",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24：FFT 海洋波浪高度场（Phillips 谱 + radix-2 二维逆 FFT，纯 CPU，零依赖 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24：FFT 海洋波浪高度場（Phillips 譜 + radix-2 二維逆 FFT，純 CPU，零依賴 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24：FFT 海洋波高さ場（Phillips スペクトル + radix-2 二次元逆 FFT、純 CPU、依存なし ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24: FFT ocean wave height field (Phillips spectrum + radix-2 2D inverse FFT, pure CPU, zero-dep ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24: FFT 해양 파도 높이 필드 (Phillips 스펙트럼 + radix-2 2D 역 FFT, 순수 CPU, 의존성 없는 ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-fft-ocean",
-          "desc": "PrismRT M24: campo de altura de olas oceánicas por FFT (espectro de Phillips + FFT inversa 2D radix-2, CPU puro, ESM sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-dual-mode-textures",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20：双模式纹理加载——同一场景开发时加载外部图片，单文件构建时内嵌 data URI（ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20：雙模式紋理載入——同一場景開發時載入外部圖片，單檔建置時內嵌 data URI（ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20：デュアルモード・テクスチャ読み込み——同じシーンが開発時は外部画像、単一ファイルビルド時は data URI 内嵌（ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20: dual-mode texture loading — same scene loads external images in dev and inlined data: URIs in single-file builds (ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20: 듀얼 모드 텍스처 로딩 — 같은 씬이 개발 시 외부 이미지, 단일 파일 빌드 시 data URI 내장 (ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-dual-mode-textures",
-          "desc": "PrismRT M20: carga de texturas en modo dual — la misma escena carga imágenes externas en desarrollo y data URI integrados en compilaciones de un solo archivo (ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-catmull-clark",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22：三角形网格的 Catmull-Clark 细分曲面（纯 CPU，零依赖 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22：三角形網格嘅 Catmull-Clark 細分曲面（純 CPU，零依賴 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22：三角形メッシュの Catmull-Clark 細分割曲面（純 CPU、依存なし ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22: Catmull-Clark subdivision surface for triangle meshes (pure CPU, zero-dep ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22: 삼각형 메시의 Catmull-Clark 세분화 곡면 (순수 CPU, 의존성 없는 ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-catmull-clark",
-          "desc": "PrismRT M22: superficie de subdivisión Catmull-Clark para mallas de triángulos (CPU puro, ESM sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/ModelWorkbench",
+      "detail": "detail.html?id=ModelWorkbench",
+      "download": "https://github.com/alanchan-io/ModelWorkbench/archive/refs/heads/main.zip"
     },
     {
       "repo": "LocalMetaClean",
@@ -2011,154 +1119,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rt-bvh",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS，节点布局与 GPU 一致，WGSL 堆栈遍历（零依赖 JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS，節點佈局同 GPU 一致，WGSL 堆疊遍歷（零依賴 JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS、GPU と一致するノードレイアウト、WGSL スタック走査（依存なし JS + WGSL）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS with GPU-identical node layout and WGSL stack traversal (zero-dep JS + WGSL).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-bvh",
-          "desc": "CPU binned-SAH BVH + TLAS, GPU와 동일한 노드 레이아웃, WGSL 스택 순회 (의존성 없는 JS + WGSL).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-bvh",
-          "desc": "BVH binned-SAH en CPU + TLAS, diseño de nodos idéntico al de GPU, recorrido con pila en WGSL (JS + WGSL sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-blue-noise",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23：用 Ulichney void-and-cluster 生成可平铺蓝噪声抖动图块（纯 CPU，零依赖 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23：用 Ulichney void-and-cluster 生成可平鋪藍噪聲抖動圖塊（純 CPU，零依賴 ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23：Ulichney void-and-cluster によるタイル可能なブルーノイズ・ディザタイル生成（純 CPU、依存なし ESM）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23: tileable blue-noise dither tiles via Ulichney void-and-cluster (pure CPU, zero-dep ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23: Ulichney void-and-cluster로 타일링 가능한 블루 노이즈 디더 타일 생성 (순수 CPU, 의존성 없는 ESM).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-blue-noise",
-          "desc": "PrismRT M23: mosaicos de dithering de ruido azul repetibles mediante Ulichney void-and-cluster (CPU puro, ESM sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-rt-atrous-denoiser",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-atrous-denoiser",
-          "desc": "路径追踪图像的保边 À-Trous 小波降噪器（WGSL compute；世界法线 + 线性深度 + albedo + 方差引导）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-atrous-denoiser",
-          "desc": "路徑追蹤影像嘅保邊 À-Trous 小波降噪器（WGSL compute；世界法線 + 線性深度 + albedo + 方差引導）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-atrous-denoiser",
-          "desc": "パストレーシング画像向けエッジ保持 À-Trous ウェーブレット・デノイザ（WGSL compute；ワールド法線 + 線形深度 + albedo + 分散ガイド）。",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-atrous-denoiser",
-          "desc": "Edge-stopping À-Trous wavelet denoiser for path-traced images (WGSL compute; world normal + linear depth + albedo + variance guided).",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-atrous-denoiser",
-          "desc": "패스 트레이싱 이미지용 에지 보존 À-Trous 웨이블릿 디노이저 (WGSL compute; 월드 노멀 + 선형 깊이 + albedo + 분산 가이드).",
-          "tags": [
-            "WGSL"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-atrous-denoiser",
-          "desc": "Reductor de ruido wavelet À-Trous que preserva bordes para imágenes de trazado de caminos (compute WGSL; normal del mundo + profundidad lineal + albedo + guía de varianza).",
-          "tags": [
-            "WGSL"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/LocalMetaClean",
+      "detail": "detail.html?id=LocalMetaClean",
+      "download": "https://github.com/alanchan-io/LocalMetaClean/archive/refs/heads/main.zip"
     },
     {
       "repo": "GhostNote",
@@ -2219,154 +1183,10 @@ const DATA = {
             "Widget de escritorio"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rt-asset-io",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB 解析／写入 + OBJ／MTL 加载，支持纹理、动画、蒙皮、变形目标和 KHR 扩展（零依赖 JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB 解析／寫入 + OBJ／MTL 載入，支援紋理、動畫、蒙皮、變形目標同 KHR 擴充（零依賴 JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ja": {
-          "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB パーサ／ライタ + OBJ／MTL ローダ、テクスチャ、アニメーション、スキニング、モーフターゲット、KHR 拡張対応（依存なし JS）。",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "en": {
-          "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB parser/writer + OBJ/MTL loader with textures, animations, skinning, morph targets and KHR_* material/light extensions (zero-dep JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "ko": {
-          "title": "axima-rt-asset-io",
-          "desc": "glTF 2.0 GLB 파서/라이터 + OBJ/MTL 로더, 텍스처·애니메이션·스키닝·모프 타깃·KHR 확장 지원 (의존성 없는 JS).",
-          "tags": [
-            "JavaScript"
-          ]
-        },
-        "es": {
-          "title": "axima-rt-asset-io",
-          "desc": "Analizador/escritor GLB de glTF 2.0 + cargador OBJ/MTL con texturas, animaciones, skinning, morph targets y extensiones KHR (JS sin dependencias).",
-          "tags": [
-            "JavaScript"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-spec",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-spec",
-          "desc": "跨语言规格书 — 纯文档零代码，定义 Axima 系列的行为契约",
-          "tags": [
-            "Tool"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-spec",
-          "desc": "跨語言規格書 — 純文件零程式碼，定義 Axima 系列的行為契約",
-          "tags": [
-            "Tool"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-spec",
-          "desc": "クロス言語仕様書 — ドキュメントのみ・コードなし、Axima シリーズの動作契約を定義",
-          "tags": [
-            "Tool"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-spec",
-          "desc": "Cross-language specification — docs only, zero code, defining the behavioral contract of the Axima series",
-          "tags": [
-            "Tool"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-spec",
-          "desc": "언어 간 사양서 — 문서만, 코드 없음, Axima 시리즈의 행동 계약 정의",
-          "tags": [
-            "Tool"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-spec",
-          "desc": "Especificación entre lenguajes — solo documentación, sin código, que define el contrato de comportamiento de la serie Axima",
-          "tags": [
-            "Tool"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-bench",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-bench",
-          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-bench",
-          "desc": "可重放軌跡評測 — Token/正確率基準，證明壓縮真的有效",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-bench",
-          "desc": "再生可能な軌跡評価 — Token／正確率ベンチマーク、圧縮が本当に効くことを示す",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-bench",
-          "desc": "可重放轨迹评测 — Token/正确率基准，证明压缩真的有效",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-bench",
-          "desc": "재생 가능한 궤적 평가 — Token/정확도 벤치마크, 압축이 실제로 효과 있음을 보여줌",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-bench",
-          "desc": "Evaluación de trayectorias reproducibles — referencia de tokens/precisión que muestra que la compresión funciona de verdad",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/GhostNote",
+      "detail": "detail.html?id=GhostNote",
+      "download": "https://github.com/alanchan-io/GhostNote/releases/download/v1.1.0/GhostNote-zh-cn-v1.1.0-win-x64.exe"
     },
     {
       "repo": "GestureOS",
@@ -2415,154 +1235,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-agent-guard",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-guard",
-          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-guard",
-          "desc": "隔離、安全與容錯層 — 路徑沙箱、命令黑名單、權限確認、白名單",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-guard",
-          "desc": "隔離・安全・フォールトトレランス層 — パスサンドボックス、コマンドブラックリスト、権限確認、ホワイトリスト",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-guard",
-          "desc": "隔离、安全与容错层 — 路径沙箱、命令黑名单、权限确认、白名单",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-guard",
-          "desc": "격리·안전·내결함성 계층 — 경로 샌드박스, 명령 블랙리스트, 권한 확인, 화이트리스트",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-guard",
-          "desc": "Capa de aislamiento, seguridad y tolerancia a fallos — sandbox de rutas, lista negra de comandos, confirmación de permisos, lista blanca",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-map",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-map",
-          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-map",
-          "desc": "代碼理解層 — 讓 Agent 看懂代碼結構與依賴關係",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-map",
-          "desc": "コード理解層 — Agent がコード構造と依存関係を理解できるようにする",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-map",
-          "desc": "代码理解层 — 让 Agent 看懂代码结构与依赖关系",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-map",
-          "desc": "코드 이해 계층 — Agent가 코드 구조와 의존 관계를 이해하도록 도움",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-map",
-          "desc": "Capa de comprensión de código — ayuda al agente a entender la estructura y las dependencias del código",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-evolve",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-evolve",
-          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-evolve",
-          "desc": "AI 自動進化與 Skill 自創建 — 從成功軌跡沉澱可重用技能",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-evolve",
-          "desc": "AI 自動進化と Skill 自己作成 — 成功軌跡から再利用可能なスキルを蓄積",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-evolve",
-          "desc": "AI 自动进化与 Skill 自创建 — 从成功轨迹沉淀可复用技能",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-evolve",
-          "desc": "AI 자동 진화와 Skill 자체 생성 — 성공 궤적에서 재사용 가능한 스킬 축적",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-evolve",
-          "desc": "Autoevolución de IA y creación propia de Skills — acumula habilidades reutilizables desde trayectorias exitosas",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/GestureOS",
+      "detail": "detail.html?id=GestureOS",
+      "download": "https://github.com/alanchan-io/GestureOS/archive/refs/heads/main.zip"
     },
     {
       "repo": "FileBox",
@@ -2611,154 +1287,10 @@ const DATA = {
             "C#"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-agent-kit",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-kit",
-          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-kit",
-          "desc": "通用工具與 MCP 插槽 — 工具註冊表、SSRF 防護、並發調度",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-kit",
-          "desc": "汎用ツールと MCP スロット — ツールレジストリ、SSRF 防護、並行スケジューリング",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-kit",
-          "desc": "通用工具与 MCP 插槽 — 工具注册表、SSRF 防护、并发调度",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-kit",
-          "desc": "범용 도구와 MCP 슬롯 — 도구 레지스트리, SSRF 방어, 동시성 스케줄링",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-kit",
-          "desc": "Herramientas generales y ranuras MCP — registro de herramientas, protección SSRF, planificación concurrente",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-mem",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-mem",
-          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-mem",
-          "desc": "跨項目長期記憶庫 — 語義搜索、分層記憶、持久化為 JSON",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-mem",
-          "desc": "プロジェクト横断の長期記憶庫 — 意味検索、階層記憶、JSON への永続化",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-mem",
-          "desc": "跨项目长期记忆库 — 语义搜索、分层记忆、持久化为 JSON",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-mem",
-          "desc": "프로젝트 간 장기 기억 저장소 — 의미 검색, 계층 기억, JSON 영속화",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-mem",
-          "desc": "Memoria a largo plazo entre proyectos — búsqueda semántica, memoria por capas, persistencia en JSON",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-wire",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-wire",
-          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-wire",
-          "desc": "模型 API 統一封裝 — 格式差異、串流解析、超時重試、速率限制",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-wire",
-          "desc": "モデル API 統一ラッパー — 形式差異、ストリーミング解析、タイムアウト再試行、レート制限",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-wire",
-          "desc": "模型 API 统一封装 — 格式差异、串流解析、超时重试、速率限制",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-wire",
-          "desc": "모델 API 통합 래퍼 — 형식 차이, 스트리밍 파싱, 타임아웃 재시도, 속도 제한",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-wire",
-          "desc": "Envoltura unificada de API de modelos — diferencias de formato, análisis en streaming, reintentos por timeout, límites de velocidad",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/FileBox",
+      "detail": "detail.html?id=FileBox",
+      "download": "https://github.com/alanchan-io/FileBox/archive/refs/heads/main.zip"
     },
     {
       "repo": "File-Transfer",
@@ -2819,154 +1351,10 @@ const DATA = {
             "Transferencia de archivos"
           ]
         }
-      }
-    },
-    {
-      "repo": "Axima-DOCS",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "zh-TW": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "ja": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "en": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "ko": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        },
-        "es": {
-          "title": "Axima-DOCS",
-          "desc": "Axima 项目文档 / Documentation for the Axima open-source project series",
-          "tags": [
-            "HTML"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-workflow",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-workflow",
-          "desc": "Verifiable workflow engine: hash-chained receipts and atomic rollback",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-workflow",
-          "desc": "Verifiable workflow engine: hash-chained receipts and atomic rollback",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-workflow",
-          "desc": "Verifiable workflow engine: hash-chained receipts and atomic rollback",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-workflow",
-          "desc": "Verifiable workflow engine: hash-chained receipts and atomic rollback",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-workflow",
-          "desc": "Verifiable workflow engine: hash-chained receipts and atomic rollback",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-workflow",
-          "desc": "Verifiable workflow engine: hash-chained receipts and atomic rollback",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-suite",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-suite",
-          "desc": "End-to-end reproducible benchmark for all Axima compression modules",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-suite",
-          "desc": "End-to-end reproducible benchmark for all Axima compression modules",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-suite",
-          "desc": "End-to-end reproducible benchmark for all Axima compression modules",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-suite",
-          "desc": "End-to-end reproducible benchmark for all Axima compression modules",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-suite",
-          "desc": "End-to-end reproducible benchmark for all Axima compression modules",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-suite",
-          "desc": "End-to-end reproducible benchmark for all Axima compression modules",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/File-Transfer",
+      "detail": "detail.html?id=File-Transfer",
+      "download": "https://github.com/alanchan-io/File-Transfer/releases/download/windows/LANQuickShare-ZH-Portable.exe"
     },
     {
       "repo": "CustomTrigger",
@@ -3015,154 +1403,10 @@ const DATA = {
             "C#"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-stream",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-stream",
-          "desc": "Axima 流式可验证压缩",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-stream",
-          "desc": "Axima 流式可验证压缩",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-stream",
-          "desc": "Axima 流式可验证压缩",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-stream",
-          "desc": "Axima 流式可验证压缩",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-stream",
-          "desc": "Axima 流式可验证压缩",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-stream",
-          "desc": "Axima 流式可验证压缩",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-standard",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-standard",
-          "desc": "Axima 可验证压缩标准：契约、评分规范、兼容性检查、证书",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-standard",
-          "desc": "Axima 可验证压缩标准：契约、评分规范、兼容性检查、证书",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-standard",
-          "desc": "Axima 可验证压缩标准：契约、评分规范、兼容性检查、证书",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-standard",
-          "desc": "Axima 可验证压缩标准：契约、评分规范、兼容性检查、证书",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-standard",
-          "desc": "Axima 可验证压缩标准：契约、评分规范、兼容性检查、证书",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-standard",
-          "desc": "Axima 可验证压缩标准：契约、评分规范、兼容性检查、证书",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-reversible",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-reversible",
-          "desc": "字典编码 + 差分编码 + varint，压缩后 100% 还原——逐字可验证，零信息损失。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-reversible",
-          "desc": "字典编码 + 差分编码 + varint，压缩后 100% 还原——逐字可验证，零信息损失。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-reversible",
-          "desc": "字典编码 + 差分编码 + varint，压缩后 100% 还原——逐字可验证，零信息损失。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-reversible",
-          "desc": "字典编码 + 差分编码 + varint，压缩后 100% 还原——逐字可验证，零信息损失。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-reversible",
-          "desc": "字典编码 + 差分编码 + varint，压缩后 100% 还原——逐字可验证，零信息损失。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-reversible",
-          "desc": "字典编码 + 差分编码 + varint，压缩后 100% 还原——逐字可验证，零信息损失。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/CustomTrigger",
+      "detail": "detail.html?id=CustomTrigger",
+      "download": "https://github.com/alanchan-io/CustomTrigger/archive/refs/heads/main.zip"
     },
     {
       "repo": "ClipHist",
@@ -3223,154 +1467,10 @@ const DATA = {
             "Windows"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-rag",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-rag",
-          "desc": "Axima 核心技术 - 零成本可验证检索（BM25、文档切块、可解释贡献、无 embedding）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-rag",
-          "desc": "Axima 核心技术 - 零成本可验证检索（BM25、文档切块、可解释贡献、无 embedding）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-rag",
-          "desc": "Axima 核心技术 - 零成本可验证检索（BM25、文档切块、可解释贡献、无 embedding）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-rag",
-          "desc": "Axima 核心技术 - 零成本可验证检索（BM25、文档切块、可解释贡献、无 embedding）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-rag",
-          "desc": "Axima 核心技术 - 零成本可验证检索（BM25、文档切块、可解释贡献、无 embedding）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-rag",
-          "desc": "Axima 核心技术 - 零成本可验证检索（BM25、文档切块、可解释贡献、无 embedding）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-proof",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-proof",
-          "desc": "Axima 可验证证据链：hash 承诺+语料/算法指纹+Merkle 链，防篡改",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-proof",
-          "desc": "Axima 可验证证据链：hash 承诺+语料/算法指纹+Merkle 链，防篡改",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-proof",
-          "desc": "Axima 可验证证据链：hash 承诺+语料/算法指纹+Merkle 链，防篡改",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-proof",
-          "desc": "Axima 可验证证据链：hash 承诺+语料/算法指纹+Merkle 链，防篡改",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-proof",
-          "desc": "Axima 可验证证据链：hash 承诺+语料/算法指纹+Merkle 链，防篡改",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-proof",
-          "desc": "Axima 可验证证据链：hash 承诺+语料/算法指纹+Merkle 链，防篡改",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-os",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-os",
-          "desc": "OS core and Agent task scheduler with real workflow data",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-os",
-          "desc": "OS core and Agent task scheduler with real workflow data",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-os",
-          "desc": "OS core and Agent task scheduler with real workflow data",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-os",
-          "desc": "OS core and Agent task scheduler with real workflow data",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-os",
-          "desc": "OS core and Agent task scheduler with real workflow data",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-os",
-          "desc": "OS core and Agent task scheduler with real workflow data",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/ClipHist",
+      "detail": "detail.html?id=ClipHist",
+      "download": "https://github.com/alanchan-io/ClipHist/releases/download/v1.0.0/ClipHist-zh-CN.exe"
     },
     {
       "repo": "Chinese-English-bilingual-translation",
@@ -3431,154 +1531,10 @@ const DATA = {
             "Archivo único"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-opt",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-opt",
-          "desc": "梯度下降/模拟退火/遗传算法/贪心+动态规划——AI 嘅「求解」引擎，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-opt",
-          "desc": "梯度下降/模拟退火/遗传算法/贪心+动态规划——AI 嘅「求解」引擎，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-opt",
-          "desc": "梯度下降/模拟退火/遗传算法/贪心+动态规划——AI 嘅「求解」引擎，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-opt",
-          "desc": "梯度下降/模拟退火/遗传算法/贪心+动态规划——AI 嘅「求解」引擎，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-opt",
-          "desc": "梯度下降/模拟退火/遗传算法/贪心+动态规划——AI 嘅「求解」引擎，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-opt",
-          "desc": "梯度下降/模拟退火/遗传算法/贪心+动态规划——AI 嘅「求解」引擎，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-mcp",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-mcp",
-          "desc": "Axima MCP server: compression as a service over Model Context Protocol",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-mcp",
-          "desc": "Axima MCP server: compression as a service over Model Context Protocol",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-mcp",
-          "desc": "Axima MCP server: compression as a service over Model Context Protocol",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-mcp",
-          "desc": "Axima MCP server: compression as a service over Model Context Protocol",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-mcp",
-          "desc": "Axima MCP server: compression as a service over Model Context Protocol",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-mcp",
-          "desc": "Axima MCP server: compression as a service over Model Context Protocol",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-linalg",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-linalg",
-          "desc": "向量/矩阵运算 + TF-IDF 向量化，纯标准库自研，支撑检索同相似度计算。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-linalg",
-          "desc": "向量/矩阵运算 + TF-IDF 向量化，纯标准库自研，支撑检索同相似度计算。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-linalg",
-          "desc": "向量/矩阵运算 + TF-IDF 向量化，纯标准库自研，支撑检索同相似度计算。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-linalg",
-          "desc": "向量/矩阵运算 + TF-IDF 向量化，纯标准库自研，支撑检索同相似度计算。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-linalg",
-          "desc": "向量/矩阵运算 + TF-IDF 向量化，纯标准库自研，支撑检索同相似度计算。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-linalg",
-          "desc": "向量/矩阵运算 + TF-IDF 向量化，纯标准库自研，支撑检索同相似度计算。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/Chinese-English-bilingual-translation",
+      "detail": "detail.html?id=Chinese-English-bilingual-translation",
+      "download": "https://github.com/alanchan-io/Chinese-English-bilingual-translation/archive/refs/heads/main.zip"
     },
     {
       "repo": "downloads-organizer",
@@ -3627,154 +1583,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-kb",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-kb",
-          "desc": "实体识别 + 关系抽取 + 三元组图谱 + 图查询，纯标准库自研，无需模型/API。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-kb",
-          "desc": "实体识别 + 关系抽取 + 三元组图谱 + 图查询，纯标准库自研，无需模型/API。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-kb",
-          "desc": "实体识别 + 关系抽取 + 三元组图谱 + 图查询，纯标准库自研，无需模型/API。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-kb",
-          "desc": "实体识别 + 关系抽取 + 三元组图谱 + 图查询，纯标准库自研，无需模型/API。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-kb",
-          "desc": "实体识别 + 关系抽取 + 三元组图谱 + 图查询，纯标准库自研，无需模型/API。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-kb",
-          "desc": "实体识别 + 关系抽取 + 三元组图谱 + 图查询，纯标准库自研，无需模型/API。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-hierarchical",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-hierarchical",
-          "desc": "按重要性分层（骨架→要点→细节），budget 决定展开到哪一层。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-hierarchical",
-          "desc": "按重要性分层（骨架→要点→细节），budget 决定展开到哪一层。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-hierarchical",
-          "desc": "按重要性分层（骨架→要点→细节），budget 决定展开到哪一层。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-hierarchical",
-          "desc": "按重要性分层（骨架→要点→细节），budget 决定展开到哪一层。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-hierarchical",
-          "desc": "按重要性分层（骨架→要点→细节），budget 决定展开到哪一层。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-hierarchical",
-          "desc": "按重要性分层（骨架→要点→细节），budget 决定展开到哪一层。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-ds",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-ds",
-          "desc": "四个计算机科学经典数据结构，纯标准库自研：Merkle Tree / Bloom Filter / 一致性哈希 / HyperLogLog。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-ds",
-          "desc": "四个计算机科学经典数据结构，纯标准库自研：Merkle Tree / Bloom Filter / 一致性哈希 / HyperLogLog。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-ds",
-          "desc": "四个计算机科学经典数据结构，纯标准库自研：Merkle Tree / Bloom Filter / 一致性哈希 / HyperLogLog。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-ds",
-          "desc": "四个计算机科学经典数据结构，纯标准库自研：Merkle Tree / Bloom Filter / 一致性哈希 / HyperLogLog。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-ds",
-          "desc": "四个计算机科学经典数据结构，纯标准库自研：Merkle Tree / Bloom Filter / 一致性哈希 / HyperLogLog。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-ds",
-          "desc": "四个计算机科学经典数据结构，纯标准库自研：Merkle Tree / Bloom Filter / 一致性哈希 / HyperLogLog。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/downloads-organizer",
+      "detail": "detail.html?id=downloads-organizer",
+      "download": "https://github.com/alanchan-io/downloads-organizer/archive/refs/heads/main.zip"
     },
     {
       "repo": "KeyVault",
@@ -3823,154 +1635,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-diff",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-diff",
-          "desc": "Myers 最少编辑脚本 + 可验证 patch——代码/文档版本对比，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-diff",
-          "desc": "Myers 最少编辑脚本 + 可验证 patch——代码/文档版本对比，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-diff",
-          "desc": "Myers 最少编辑脚本 + 可验证 patch——代码/文档版本对比，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-diff",
-          "desc": "Myers 最少编辑脚本 + 可验证 patch——代码/文档版本对比，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-diff",
-          "desc": "Myers 最少编辑脚本 + 可验证 patch——代码/文档版本对比，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-diff",
-          "desc": "Myers 最少编辑脚本 + 可验证 patch——代码/文档版本对比，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-db",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-db",
-          "desc": "B+树索引 + 表存储 + 查询 + 事务 + 持久化——「再高一层」嘅系统级技术，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-db",
-          "desc": "B+树索引 + 表存储 + 查询 + 事务 + 持久化——「再高一层」嘅系统级技术，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-db",
-          "desc": "B+树索引 + 表存储 + 查询 + 事务 + 持久化——「再高一层」嘅系统级技术，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-db",
-          "desc": "B+树索引 + 表存储 + 查询 + 事务 + 持久化——「再高一层」嘅系统级技术，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-db",
-          "desc": "B+树索引 + 表存储 + 查询 + 事务 + 持久化——「再高一层」嘅系统级技术，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-db",
-          "desc": "B+树索引 + 表存储 + 查询 + 事务 + 持久化——「再高一层」嘅系统级技术，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-corpus",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-corpus",
-          "desc": "固定真实语料（分场景）+ 跨模块对比协议：所有压缩模块用同一份语料、同一把尺，数字真正可比。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-corpus",
-          "desc": "固定真实语料（分场景）+ 跨模块对比协议：所有压缩模块用同一份语料、同一把尺，数字真正可比。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-corpus",
-          "desc": "固定真实语料（分场景）+ 跨模块对比协议：所有压缩模块用同一份语料、同一把尺，数字真正可比。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-corpus",
-          "desc": "固定真实语料（分场景）+ 跨模块对比协议：所有压缩模块用同一份语料、同一把尺，数字真正可比。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-corpus",
-          "desc": "固定真实语料（分场景）+ 跨模块对比协议：所有压缩模块用同一份语料、同一把尺，数字真正可比。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-corpus",
-          "desc": "固定真实语料（分场景）+ 跨模块对比协议：所有压缩模块用同一份语料、同一把尺，数字真正可比。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/KeyVault",
+      "detail": "detail.html?id=KeyVault",
+      "download": "https://github.com/alanchan-io/KeyVault/archive/refs/heads/main.zip"
     },
     {
       "repo": "LocalPicPress",
@@ -4019,154 +1687,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-compress-quality",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-compress-quality",
-          "desc": "用确定性算法提高保真度：语义去重 + 贪心最大覆盖，真实对比、数字不虚报。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-compress-quality",
-          "desc": "用确定性算法提高保真度：语义去重 + 贪心最大覆盖，真实对比、数字不虚报。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-compress-quality",
-          "desc": "用确定性算法提高保真度：语义去重 + 贪心最大覆盖，真实对比、数字不虚报。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-compress-quality",
-          "desc": "用确定性算法提高保真度：语义去重 + 贪心最大覆盖，真实对比、数字不虚报。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-compress-quality",
-          "desc": "用确定性算法提高保真度：语义去重 + 贪心最大覆盖，真实对比、数字不虚报。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-compress-quality",
-          "desc": "用确定性算法提高保真度：语义去重 + 贪心最大覆盖，真实对比、数字不虚报。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-compress-doc",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-compress-doc",
-          "desc": "Axima 结构感知文档压缩：保留标题/列表，丢弃正文",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-compress-doc",
-          "desc": "Axima 结构感知文档压缩：保留标题/列表，丢弃正文",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-compress-doc",
-          "desc": "Axima 结构感知文档压缩：保留标题/列表，丢弃正文",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-compress-doc",
-          "desc": "Axima 结构感知文档压缩：保留标题/列表，丢弃正文",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-compress-doc",
-          "desc": "Axima 结构感知文档压缩：保留标题/列表，丢弃正文",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-compress-doc",
-          "desc": "Axima 结构感知文档压缩：保留标题/列表，丢弃正文",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-compress-data",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-compress-data",
-          "desc": "Axima 类型保真结构化数据压缩：list 不变 dict 键",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-compress-data",
-          "desc": "Axima 类型保真结构化数据压缩：list 不变 dict 键",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-compress-data",
-          "desc": "Axima 类型保真结构化数据压缩：list 不变 dict 键",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-compress-data",
-          "desc": "Axima 类型保真结构化数据压缩：list 不变 dict 键",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-compress-data",
-          "desc": "Axima 类型保真结构化数据压缩：list 不变 dict 键",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-compress-data",
-          "desc": "Axima 类型保真结构化数据压缩：list 不变 dict 键",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/LocalPicPress",
+      "detail": "detail.html?id=LocalPicPress",
+      "download": "https://github.com/alanchan-io/LocalPicPress/archive/refs/heads/main.zip"
     },
     {
       "repo": "CoreFactory",
@@ -4227,154 +1751,10 @@ const DATA = {
             "Supervivencia"
           ]
         }
-      }
-    },
-    {
-      "repo": "axima-compress-code",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-compress-code",
-          "desc": "Axima 符号感知代码压缩：保留签名/依赖，函数体用 ... 替代",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-compress-code",
-          "desc": "Axima 符号感知代码压缩：保留签名/依赖，函数体用 ... 替代",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-compress-code",
-          "desc": "Axima 符号感知代码压缩：保留签名/依赖，函数体用 ... 替代",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-compress-code",
-          "desc": "Axima 符号感知代码压缩：保留签名/依赖，函数体用 ... 替代",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-compress-code",
-          "desc": "Axima 符号感知代码压缩：保留签名/依赖，函数体用 ... 替代",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-compress-code",
-          "desc": "Axima 符号感知代码压缩：保留签名/依赖，函数体用 ... 替代",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-compress",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-compress",
-          "desc": "Axima 统一可验证压缩：Flux 机制 + 代码/文档/数据适配器",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-compress",
-          "desc": "Axima 统一可验证压缩：Flux 机制 + 代码/文档/数据适配器",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-compress",
-          "desc": "Axima 统一可验证压缩：Flux 机制 + 代码/文档/数据适配器",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-compress",
-          "desc": "Axima 统一可验证压缩：Flux 机制 + 代码/文档/数据适配器",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-compress",
-          "desc": "Axima 统一可验证压缩：Flux 机制 + 代码/文档/数据适配器",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-compress",
-          "desc": "Axima 统一可验证压缩：Flux 机制 + 代码/文档/数据适配器",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-compiler",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-compiler",
-          "desc": "词法分析 → Pratt 解析 → AST → 字节码 → 栈式 VM——跳出 AI 嘅编译原理核心，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-compiler",
-          "desc": "词法分析 → Pratt 解析 → AST → 字节码 → 栈式 VM——跳出 AI 嘅编译原理核心，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-compiler",
-          "desc": "词法分析 → Pratt 解析 → AST → 字节码 → 栈式 VM——跳出 AI 嘅编译原理核心，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-compiler",
-          "desc": "词法分析 → Pratt 解析 → AST → 字节码 → 栈式 VM——跳出 AI 嘅编译原理核心，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-compiler",
-          "desc": "词法分析 → Pratt 解析 → AST → 字节码 → 栈式 VM——跳出 AI 嘅编译原理核心，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-compiler",
-          "desc": "词法分析 → Pratt 解析 → AST → 字节码 → 栈式 VM——跳出 AI 嘅编译原理核心，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
+      },
+      "github": "https://github.com/alanchan-io/CoreFactory",
+      "detail": "detail.html?id=CoreFactory",
+      "download": "https://github.com/alanchan-io/CoreFactory/releases/download/v0.4.0/CoreFactory2D.exe"
     },
     {
       "repo": "TopMostPin",
@@ -4435,51 +1815,54 @@ const DATA = {
             "Productividad"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/TopMostPin",
+      "detail": "detail.html?id=TopMostPin",
+      "download": "https://github.com/alanchan-io/TopMostPin/releases/download/window/TopMostPin.exe"
     },
     {
-      "repo": "axima-cli",
+      "repo": "axima-ops",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "axima-cli",
-          "desc": "Axima 统一命令行入口（命令注册表、分发、内置命令、插件发现）",
+          "title": "axima-ops",
+          "desc": "运维与工程（config/rotate/retry/sync/prop，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
-          "title": "axima-cli",
-          "desc": "Axima 统一命令行入口（命令注册表、分发、内置命令、插件发现）",
+          "title": "axima-ops",
+          "desc": "运维与工程（config/rotate/retry/sync/prop，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "ja": {
-          "title": "axima-cli",
-          "desc": "Axima 统一命令行入口（命令注册表、分发、内置命令、插件发现）",
+          "title": "axima-ops",
+          "desc": "运维与工程（config/rotate/retry/sync/prop，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "en": {
-          "title": "axima-cli",
-          "desc": "Axima 统一命令行入口（命令注册表、分发、内置命令、插件发现）",
+          "title": "axima-ops",
+          "desc": "运维与工程（config/rotate/retry/sync/prop，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "ko": {
-          "title": "axima-cli",
-          "desc": "Axima 统一命令行入口（命令注册表、分发、内置命令、插件发现）",
+          "title": "axima-ops",
+          "desc": "运维与工程（config/rotate/retry/sync/prop，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "es": {
-          "title": "axima-cli",
-          "desc": "Axima 统一命令行入口（命令注册表、分发、内置命令、插件发现）",
+          "title": "axima-ops",
+          "desc": "运维与工程（config/rotate/retry/sync/prop，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
@@ -4487,48 +1870,48 @@ const DATA = {
       }
     },
     {
-      "repo": "axima-cjk",
+      "repo": "axima-core",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "axima-cjk",
-          "desc": "Axima 核心技术 - CJK 分词与压缩优化（词典分词、n-gram、频率统计、CJK 切分）",
+          "title": "axima-core",
+          "desc": "核心技术 + 计算机基础（47 模块合并，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
-          "title": "axima-cjk",
-          "desc": "Axima 核心技术 - CJK 分词与压缩优化（词典分词、n-gram、频率统计、CJK 切分）",
+          "title": "axima-core",
+          "desc": "核心技术 + 计算机基础（47 模块合并，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "ja": {
-          "title": "axima-cjk",
-          "desc": "Axima 核心技术 - CJK 分词与压缩优化（词典分词、n-gram、频率统计、CJK 切分）",
+          "title": "axima-core",
+          "desc": "核心技术 + 计算机基础（47 模块合并，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "en": {
-          "title": "axima-cjk",
-          "desc": "Axima 核心技术 - CJK 分词与压缩优化（词典分词、n-gram、频率统计、CJK 切分）",
+          "title": "axima-core",
+          "desc": "核心技术 + 计算机基础（47 模块合并，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "ko": {
-          "title": "axima-cjk",
-          "desc": "Axima 核心技术 - CJK 分词与压缩优化（词典分词、n-gram、频率统计、CJK 切分）",
+          "title": "axima-core",
+          "desc": "核心技术 + 计算机基础（47 模块合并，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
         },
         "es": {
-          "title": "axima-cjk",
-          "desc": "Axima 核心技术 - CJK 分词与压缩优化（词典分词、n-gram、频率统计、CJK 切分）",
+          "title": "axima-core",
+          "desc": "核心技术 + 计算机基础（47 模块合并，含 TEST_DATA.md）",
           "tags": [
             "Python"
           ]
@@ -4536,48 +1919,48 @@ const DATA = {
       }
     },
     {
-      "repo": "axima-bpe",
+      "repo": "LogLens",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "axima-bpe",
-          "desc": "真正的 Byte-Pair Encoding：从语料学合并规则，encode/decode 100% 可逆。",
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
-          "title": "axima-bpe",
-          "desc": "真正的 Byte-Pair Encoding：从语料学合并规则，encode/decode 100% 可逆。",
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
           "tags": [
             "Python"
           ]
         },
         "ja": {
-          "title": "axima-bpe",
-          "desc": "真正的 Byte-Pair Encoding：从语料学合并规则，encode/decode 100% 可逆。",
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
           "tags": [
             "Python"
           ]
         },
         "en": {
-          "title": "axima-bpe",
-          "desc": "真正的 Byte-Pair Encoding：从语料学合并规则，encode/decode 100% 可逆。",
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
           "tags": [
             "Python"
           ]
         },
         "ko": {
-          "title": "axima-bpe",
-          "desc": "真正的 Byte-Pair Encoding：从语料学合并规则，encode/decode 100% 可逆。",
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
           "tags": [
             "Python"
           ]
         },
         "es": {
-          "title": "axima-bpe",
-          "desc": "真正的 Byte-Pair Encoding：从语料学合并规则，encode/decode 100% 可逆。",
+          "title": "LogLens",
+          "desc": "程序员日志分析工作台（GUI + CLI，繁中/简中/英文/日文，纯标准库独立软件）",
           "tags": [
             "Python"
           ]
@@ -4585,48 +1968,48 @@ const DATA = {
       }
     },
     {
-      "repo": "axima-benchmark",
+      "repo": "phone-mic-cam-share",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "axima-benchmark",
-          "desc": "Axima 真实可复现压缩基准：独立计算保真率、不接受自报数字",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
-          "title": "axima-benchmark",
-          "desc": "Axima 真实可复现压缩基准：独立计算保真率、不接受自报数字",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
             "Python"
           ]
         },
         "ja": {
-          "title": "axima-benchmark",
-          "desc": "Axima 真实可复现压缩基准：独立计算保真率、不接受自报数字",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
             "Python"
           ]
         },
         "en": {
-          "title": "axima-benchmark",
-          "desc": "Axima 真实可复现压缩基准：独立计算保真率、不接受自报数字",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
             "Python"
           ]
         },
         "ko": {
-          "title": "axima-benchmark",
-          "desc": "Axima 真实可复现压缩基准：独立计算保真率、不接受自报数字",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
             "Python"
           ]
         },
         "es": {
-          "title": "axima-benchmark",
-          "desc": "Axima 真实可复现压缩基准：独立计算保真率、不接受自报数字",
+          "title": "phone-mic-cam-share",
+          "desc": "phone-mic-cam-share",
           "tags": [
             "Python"
           ]
@@ -4634,587 +2017,48 @@ const DATA = {
       }
     },
     {
-      "repo": "axima-automata",
+      "repo": "easy-tools",
       "tag": "",
       "file": "",
       "i18n": {
         "zh-CN": {
-          "title": "axima-automata",
-          "desc": "Axima 自动机引擎：DFA/NFA/子集构造/最小化",
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
           "tags": [
             "Python"
           ]
         },
         "zh-TW": {
-          "title": "axima-automata",
-          "desc": "Axima 自动机引擎：DFA/NFA/子集构造/最小化",
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
           "tags": [
             "Python"
           ]
         },
         "ja": {
-          "title": "axima-automata",
-          "desc": "Axima 自动机引擎：DFA/NFA/子集构造/最小化",
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
           "tags": [
             "Python"
           ]
         },
         "en": {
-          "title": "axima-automata",
-          "desc": "Axima 自动机引擎：DFA/NFA/子集构造/最小化",
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
           "tags": [
             "Python"
           ]
         },
         "ko": {
-          "title": "axima-automata",
-          "desc": "Axima 自动机引擎：DFA/NFA/子集构造/最小化",
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
           "tags": [
             "Python"
           ]
         },
         "es": {
-          "title": "axima-automata",
-          "desc": "Axima 自动机引擎：DFA/NFA/子集构造/最小化",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-audit",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-audit",
-          "desc": "append-only 事件日志：每条 Agent 行为带 hash 链，篡改或删除都会断链。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-audit",
-          "desc": "append-only 事件日志：每条 Agent 行为带 hash 链，篡改或删除都会断链。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-audit",
-          "desc": "append-only 事件日志：每条 Agent 行为带 hash 链，篡改或删除都会断链。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-audit",
-          "desc": "append-only 事件日志：每条 Agent 行为带 hash 链，篡改或删除都会断链。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-audit",
-          "desc": "append-only 事件日志：每条 Agent 行为带 hash 链，篡改或删除都会断链。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-audit",
-          "desc": "append-only 事件日志：每条 Agent 行为带 hash 链，篡改或删除都会断链。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-trace",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-trace",
-          "desc": "Axima 系列 - Agent 执行轨迹记录（LLM/工具调用、token、耗时、JSONL 导出）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-trace",
-          "desc": "Axima 系列 - Agent 执行轨迹记录（LLM/工具调用、token、耗时、JSONL 导出）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-trace",
-          "desc": "Axima 系列 - Agent 执行轨迹记录（LLM/工具调用、token、耗时、JSONL 导出）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-trace",
-          "desc": "Axima 系列 - Agent 执行轨迹记录（LLM/工具调用、token、耗时、JSONL 导出）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-trace",
-          "desc": "Axima 系列 - Agent 执行轨迹记录（LLM/工具调用、token、耗时、JSONL 导出）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-trace",
-          "desc": "Axima 系列 - Agent 执行轨迹记录（LLM/工具调用、token、耗时、JSONL 导出）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-redact",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-redact",
-          "desc": "Axima 确定性脱敏：送 LLM 前脱敏密钥/token/PII，可验证",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-redact",
-          "desc": "Axima 确定性脱敏：送 LLM 前脱敏密钥/token/PII，可验证",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-redact",
-          "desc": "Axima 确定性脱敏：送 LLM 前脱敏密钥/token/PII，可验证",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-redact",
-          "desc": "Axima 确定性脱敏：送 LLM 前脱敏密钥/token/PII，可验证",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-redact",
-          "desc": "Axima 确定性脱敏：送 LLM 前脱敏密钥/token/PII，可验证",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-redact",
-          "desc": "Axima 确定性脱敏：送 LLM 前脱敏密钥/token/PII，可验证",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-prompt",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-prompt",
-          "desc": "Axima 系列 - 提示词管理（版本化、变量插值、A/B 分流、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-prompt",
-          "desc": "Axima 系列 - 提示词管理（版本化、变量插值、A/B 分流、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-prompt",
-          "desc": "Axima 系列 - 提示词管理（版本化、变量插值、A/B 分流、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-prompt",
-          "desc": "Axima 系列 - 提示词管理（版本化、变量插值、A/B 分流、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-prompt",
-          "desc": "Axima 系列 - 提示词管理（版本化、变量插值、A/B 分流、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-prompt",
-          "desc": "Axima 系列 - 提示词管理（版本化、变量插值、A/B 分流、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-plan",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-plan",
-          "desc": "Axima 系列 - 任务分解与规划（DAG、拓扑排序、环检测、就绪步骤、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-plan",
-          "desc": "Axima 系列 - 任务分解与规划（DAG、拓扑排序、环检测、就绪步骤、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-plan",
-          "desc": "Axima 系列 - 任务分解与规划（DAG、拓扑排序、环检测、就绪步骤、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-plan",
-          "desc": "Axima 系列 - 任务分解与规划（DAG、拓扑排序、环检测、就绪步骤、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-plan",
-          "desc": "Axima 系列 - 任务分解与规划（DAG、拓扑排序、环检测、就绪步骤、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-plan",
-          "desc": "Axima 系列 - 任务分解与规划（DAG、拓扑排序、环检测、就绪步骤、JSON 持久化）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-harness",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-harness",
-          "desc": "补现有 `eval_harness.py` 两个真实缺口：CJK 感知 token 计数 + 可验证评测结果。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-harness",
-          "desc": "补现有 `eval_harness.py` 两个真实缺口：CJK 感知 token 计数 + 可验证评测结果。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-harness",
-          "desc": "补现有 `eval_harness.py` 两个真实缺口：CJK 感知 token 计数 + 可验证评测结果。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-harness",
-          "desc": "补现有 `eval_harness.py` 两个真实缺口：CJK 感知 token 计数 + 可验证评测结果。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-harness",
-          "desc": "补现有 `eval_harness.py` 两个真实缺口：CJK 感知 token 计数 + 可验证评测结果。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-harness",
-          "desc": "补现有 `eval_harness.py` 两个真实缺口：CJK 感知 token 计数 + 可验证评测结果。",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-flow",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-flow",
-          "desc": "Axima 系列 - 工作流编排（顺序执行、失败停止、检查点、断点续跑）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-flow",
-          "desc": "Axima 系列 - 工作流编排（顺序执行、失败停止、检查点、断点续跑）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-flow",
-          "desc": "Axima 系列 - 工作流编排（顺序执行、失败停止、检查点、断点续跑）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-flow",
-          "desc": "Axima 系列 - 工作流编排（顺序执行、失败停止、检查点、断点续跑）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-flow",
-          "desc": "Axima 系列 - 工作流编排（顺序执行、失败停止、检查点、断点续跑）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-flow",
-          "desc": "Axima 系列 - 工作流编排（顺序执行、失败停止、检查点、断点续跑）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-eval",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-eval",
-          "desc": "Axima 系列 - 在线评估与质量门禁（规则化输出检查、结构化结果）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-eval",
-          "desc": "Axima 系列 - 在线评估与质量门禁（规则化输出检查、结构化结果）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-eval",
-          "desc": "Axima 系列 - 在线评估与质量门禁（规则化输出检查、结构化结果）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-eval",
-          "desc": "Axima 系列 - 在线评估与质量门禁（规则化输出检查、结构化结果）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-eval",
-          "desc": "Axima 系列 - 在线评估与质量门禁（规则化输出检查、结构化结果）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-eval",
-          "desc": "Axima 系列 - 在线评估与质量门禁（规则化输出检查、结构化结果）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-cost",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-cost",
-          "desc": "Axima 系列 - Token 成本预算控制（模型定价、用量跟踪、预算限额）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-cost",
-          "desc": "Axima 系列 - Token 成本预算控制（模型定价、用量跟踪、预算限额）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-cost",
-          "desc": "Axima 系列 - Token 成本预算控制（模型定价、用量跟踪、预算限额）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-cost",
-          "desc": "Axima 系列 - Token 成本预算控制（模型定价、用量跟踪、预算限额）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-cost",
-          "desc": "Axima 系列 - Token 成本预算控制（模型定价、用量跟踪、预算限额）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-cost",
-          "desc": "Axima 系列 - Token 成本预算控制（模型定价、用量跟踪、预算限额）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-agent-cache",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-agent-cache",
-          "desc": "Axima 系列 - LLM 响应缓存（确定性 key、TTL、内存/文件缓存、无 pickle）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-agent-cache",
-          "desc": "Axima 系列 - LLM 响应缓存（确定性 key、TTL、内存/文件缓存、无 pickle）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-agent-cache",
-          "desc": "Axima 系列 - LLM 响应缓存（确定性 key、TTL、内存/文件缓存、无 pickle）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-agent-cache",
-          "desc": "Axima 系列 - LLM 响应缓存（确定性 key、TTL、内存/文件缓存、无 pickle）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-agent-cache",
-          "desc": "Axima 系列 - LLM 响应缓存（确定性 key、TTL、内存/文件缓存、无 pickle）",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-agent-cache",
-          "desc": "Axima 系列 - LLM 响应缓存（确定性 key、TTL、内存/文件缓存、无 pickle）",
-          "tags": [
-            "Python"
-          ]
-        }
-      }
-    },
-    {
-      "repo": "axima-info",
-      "tag": "",
-      "file": "",
-      "i18n": {
-        "zh-CN": {
-          "title": "axima-info",
-          "desc": "熵/互信息/KL 散度/交叉熵——Axima「可验证压缩」嘅数学根基，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "zh-TW": {
-          "title": "axima-info",
-          "desc": "熵/互信息/KL 散度/交叉熵——Axima「可验证压缩」嘅数学根基，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ja": {
-          "title": "axima-info",
-          "desc": "熵/互信息/KL 散度/交叉熵——Axima「可验证压缩」嘅数学根基，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "en": {
-          "title": "axima-info",
-          "desc": "熵/互信息/KL 散度/交叉熵——Axima「可验证压缩」嘅数学根基，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "ko": {
-          "title": "axima-info",
-          "desc": "熵/互信息/KL 散度/交叉熵——Axima「可验证压缩」嘅数学根基，纯标准库自研。",
-          "tags": [
-            "Python"
-          ]
-        },
-        "es": {
-          "title": "axima-info",
-          "desc": "熵/互信息/KL 散度/交叉熵——Axima「可验证压缩」嘅数学根基，纯标准库自研。",
+          "title": "easy-tools",
+          "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
           "tags": [
             "Python"
           ]
@@ -5409,12 +2253,15 @@ const DATA = {
       }
     }
   ],
-  "projectCount": 97
+  "projectCount": 31
 };
 DATA.projects.forEach(p => {
+  /* Axima 系列已搬入 axima-io 團體，其餘項目仍在個人帳號 */
   const owner = /^axima/i.test(p.repo) ? "https://github.com/axima-io" : G;
   p.github = owner + "/" + p.repo;
   p.detail = "detail.html?id=" + encodeURIComponent(p.repo);
-  p.download = p.tag ? owner + "/" + p.repo + "/releases/download/" + p.tag + "/" + p.file : owner + "/" + p.repo + "/archive/refs/heads/main.zip";
+  p.download = p.tag
+    ? owner + "/" + p.repo + "/releases/download/" + p.tag + "/" + p.file
+    : owner + "/" + p.repo + "/archive/refs/heads/main.zip";
 });
 DATA.articles.forEach((a, i) => { if (!a.detail) a.detail = "article.html?i=" + i; });
