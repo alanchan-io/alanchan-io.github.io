@@ -1867,7 +1867,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-ops",
+      "detail": "detail.html?id=axima-ops",
+      "download": "https://github.com/axima-io/axima-ops/archive/refs/heads/main.zip"
     },
     {
       "repo": "axima-core",
@@ -1916,7 +1919,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/axima-io/axima-core",
+      "detail": "detail.html?id=axima-core",
+      "download": "https://github.com/axima-io/axima-core/archive/refs/heads/main.zip"
     },
     {
       "repo": "LogLens",
@@ -1965,7 +1971,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/LogLens",
+      "detail": "detail.html?id=LogLens",
+      "download": "https://github.com/alanchan-io/LogLens/archive/refs/heads/main.zip"
     },
     {
       "repo": "phone-mic-cam-share",
@@ -2014,7 +2023,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/phone-mic-cam-share",
+      "detail": "detail.html?id=phone-mic-cam-share",
+      "download": "https://github.com/alanchan-io/phone-mic-cam-share/archive/refs/heads/main.zip"
     },
     {
       "repo": "easy-tools",
@@ -2059,6 +2071,205 @@ const DATA = {
         "es": {
           "title": "easy-tools",
           "desc": "新手向本地小工具：一鍵整理 & 交檔小幫手，四語（繁中・簡中・日文・英文），單檔 EXE",
+          "tags": [
+            "Python"
+          ]
+        }
+      },
+      "github": "https://github.com/alanchan-io/easy-tools",
+      "detail": "detail.html?id=easy-tools",
+      "download": "https://github.com/alanchan-io/easy-tools/archive/refs/heads/main.zip"
+    },
+    {
+      "repo": "PaperMill",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "PaperMill",
+          "desc": "PaperMill — 本地 Markdown 排版器：一鍵出 Word .docx / HTML / EPUB，支援 [@citekey] 引證（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "authored",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "authored",
+          "desc": "Attribution-preserving context for AI agents — only what the user actually said counts (inspired by arXiv:2611.32194)",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "RefShelf",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "RefShelf",
+          "desc": "RefShelf — 本地 Zotero 文獻歸檔器：把 zotero.sqlite 整理成 refs.bib + PDF（四語、純標準庫、離線、單檔 EXE）",
+          "tags": [
+            "Python"
+          ]
+        }
+      }
+    },
+    {
+      "repo": "SafeShot",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "SafeShot",
+          "desc": "Redact secrets & PII before you share — 100% local, offline, four-language UI (zh-TW / zh-CN / en / ja)",
           "tags": [
             "Python"
           ]
@@ -2253,7 +2464,7 @@ const DATA = {
       }
     }
   ],
-  "projectCount": 31
+  "projectCount": 35
 };
 DATA.projects.forEach(p => {
   /* Axima 系列已搬入 axima-io 團體，其餘項目仍在個人帳號 */
