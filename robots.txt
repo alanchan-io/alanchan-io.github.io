@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alanchan-io.github.io/sitemap.xml
+Sitemap: https://alanchan.is-a.dev/sitemap.xml
