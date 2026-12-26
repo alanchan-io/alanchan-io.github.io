@@ -2127,7 +2127,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/PaperMill",
+      "detail": "detail.html?id=PaperMill",
+      "download": "https://github.com/alanchan-io/PaperMill/archive/refs/heads/main.zip"
     },
     {
       "repo": "authored",
@@ -2176,7 +2179,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/authored",
+      "detail": "detail.html?id=authored",
+      "download": "https://github.com/alanchan-io/authored/archive/refs/heads/main.zip"
     },
     {
       "repo": "RefShelf",
@@ -2225,7 +2231,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/RefShelf",
+      "detail": "detail.html?id=RefShelf",
+      "download": "https://github.com/alanchan-io/RefShelf/archive/refs/heads/main.zip"
     },
     {
       "repo": "SafeShot",
@@ -2274,7 +2283,10 @@ const DATA = {
             "Python"
           ]
         }
-      }
+      },
+      "github": "https://github.com/alanchan-io/SafeShot",
+      "detail": "detail.html?id=SafeShot",
+      "download": "https://github.com/alanchan-io/SafeShot/archive/refs/heads/main.zip"
     }
   ],
   "articles": [
