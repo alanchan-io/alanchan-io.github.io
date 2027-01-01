@@ -83,5 +83,19 @@ DATA.articles.forEach((a, i) => { if (!a.detail) a.detail = "article.html?i=" + 
 `;
 const rest = DATA;
 writeFileSync("data.js", head + JSON.stringify(rest, null, 2) + tail);
+
+// 同步 index.html 靜態計數器（無 JS／搜尋引擎直接見到正確數字，唔好顯示 0）
+const counters = {
+  countProjects: DATA.projectCount,
+  countLangs: SITE_LANGS.length,
+  countArticles: DATA.articles.length,
+};
+let html = readFileSync("index.html", "utf8");
+for (const [id, value] of Object.entries(counters)) {
+  const re = new RegExp(`(<b data-count=")\\d+(" id="${id}">)\\d+(</b>)`);
+  if (!re.test(html)) throw new Error(`index.html: counter ${id} not found`);
+  html = html.replace(re, `$1${value}$2${value}$3`);
+}
+writeFileSync("index.html", html);
 console.log(`scanned=${scanned.length} kept=${kept.length} added=${added.length} total=${DATA.projects.length}`);
 if (added.length) console.log("added:", added.map((p) => p.repo).join(", "));
