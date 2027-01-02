@@ -2335,6 +2335,58 @@ const DATA = {
             "C#"
           ]
         }
+      },
+      "github": "https://github.com/alanchan-io/StormwatchSAR",
+      "detail": "detail.html?id=StormwatchSAR",
+      "download": "https://github.com/alanchan-io/StormwatchSAR/archive/refs/heads/main.zip"
+    },
+    {
+      "repo": "WireDock",
+      "tag": "",
+      "file": "",
+      "i18n": {
+        "zh-CN": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "zh-TW": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ja": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "en": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "ko": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        },
+        "es": {
+          "title": "WireDock",
+          "desc": "WireDock",
+          "tags": [
+            "Python"
+          ]
+        }
       }
     }
   ],
@@ -2525,7 +2577,7 @@ const DATA = {
       }
     }
   ],
-  "projectCount": 36
+  "projectCount": 37
 };
 DATA.projects.forEach(p => {
   /* Axima 系列已搬入 axima-io 團體，其餘項目仍在個人帳號 */
